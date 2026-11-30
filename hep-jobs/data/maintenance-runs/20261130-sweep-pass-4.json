@@ -1,0 +1,38 @@
+{
+  "runId": "hep-jobs-20261130-sweep-pass-4",
+  "startedAt": "2026-11-30T10:33:50+00:00",
+  "finishedAt": "2026-11-30T10:40:28+00:00",
+  "checks": [
+    {
+      "sourceId": "source-bfda4ef37627",
+      "checkedAt": "2026-11-30T10:33:50+00:00",
+      "sourceReadAt": "2026-11-30T10:33:50+00:00",
+      "timestampBasis": "actual-web-search-result-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/e39262d4"
+      ],
+      "summary": "Web search returned full indexed JHU employer advertisement: body confirms December 16 review until filled, while metadata says December 15. Existing correct body-based date retained.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-3"
+    },
+    {
+      "sourceId": "aas-job-register",
+      "checkedAt": "2026-11-30T10:40:28+00:00",
+      "sourceReadAt": "2026-11-30T10:40:28+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "summary": "Web reader recovered current faculty and non-tenure faculty tables. Followed new Tampa, Florida, Tübingen and Zhejiang ads; ordinary postdoctoral/student roles excluded.",
+      "coverage": "Current visible faculty tables screened and selected employer ads followed. Older archive and all linked advertisements not exhaustively verified.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-web-1"
+    }
+  ],
+  "summary": "Completed bounded partial source sweep; failures and subsequent recoveries retained. No exhaustive global coverage claim."
+}

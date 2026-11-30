@@ -1,0 +1,83 @@
+{
+  "runId": "hep-jobs-20261130-sweep-pass-3",
+  "startedAt": "2026-11-30T10:30:53.989582+00:00",
+  "finishedAt": "2026-11-30T10:40:28+00:00",
+  "checks": [
+    {
+      "sourceId": "inspire-jobs",
+      "checkedAt": "2026-11-30T10:30:53.989582+00:00",
+      "sourceReadAt": "2026-11-30T10:30:53.989582+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "evidenceUrls": [
+        "https://inspirehep.net/api/jobs/?sort=mostrecent&q=&size=100&page=5"
+      ],
+      "outcome": "partial",
+      "summary": "Read and screened the returned INSPIRE structured job records as discovery evidence; employer advertisements require separate verification.",
+      "coverage": "Unfiltered most-recent page 5: 100 records, created September 8–October 1, 2026, of 32,189 total. This is the prior bounded archival continuation; next unfiltered continuation is page 6. Pages 2–4 were not reread in this attempt.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-http-3"
+    },
+    {
+      "sourceId": "source-172cc15b03df",
+      "checkedAt": "2026-11-30T10:30:54.125005+00:00",
+      "sourceReadAt": "2026-11-30T10:30:54.125005+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "evidenceUrls": [
+        "https://inspirehep.net/api/jobs/?sort=mostrecent&q=ranks%3AJUNIOR+OR+ranks%3ASENIOR&size=100&page=5"
+      ],
+      "outcome": "partial",
+      "summary": "Read and screened the returned INSPIRE structured job records as discovery evidence; employer advertisements require separate verification.",
+      "coverage": "JUNIOR OR SENIOR rank-filtered page 5: 100 records, created November 11, 2024–May 12, 2025, of 5,185 total. This slice is already historical relative to the requested 2026–2027 cycle; no cycle rollover or promotion based solely on old indexing. The primary continuation remains unfiltered page 6.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-http-4"
+    },
+    {
+      "sourceId": "aas-job-register",
+      "checkedAt": "2026-11-30T10:33:37+00:00",
+      "sourceReadAt": "2026-11-30T10:33:37+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "summary": "Read bounded faculty tables to follow Southern Connecticut, Tampa, Florida lecturer and JHU leads; no exhaustive source scan.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-bfda4ef37627",
+      "checkedAt": "2026-11-30T10:33:43+00:00",
+      "sourceReadAt": "2026-11-30T10:33:43+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/e39262d4"
+      ],
+      "summary": "JHU AAS click returned HTTP 403; prior December 16 employer text retained.",
+      "coverage": "Retrieval failed; no vacancy or closure conclusion.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-2"
+    },
+    {
+      "sourceId": "source-a3cb874e429b",
+      "checkedAt": "2026-11-30T10:40:28+00:00",
+      "sourceReadAt": "2026-11-30T10:40:28+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/336dd705"
+      ],
+      "summary": "Repeated readable AAS employer ad confirms January 5 review start rather than hard cutoff; until-filled policy retained.",
+      "coverage": "One employer advertisement read through web retrieval; not a complete institutional scan.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-web-2"
+    }
+  ],
+  "summary": "Completed bounded partial source sweep; failures and subsequent recoveries retained. No exhaustive global coverage claim."
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "jobId": "cornell-astrophysics-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-4aaaf536ea0c"
+    ],
+    "summary": "Explicit new-application cutoff recorded separately from the existing review policy; superseded listed date preserved."
+  },
+  {
+    "jobId": "ufabc-astrophysics-cosmology-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-23a3d6e6bca8",
+      "source-0212fe9e0d08",
+      "source-bf83c7d3e2b6",
+      "source-4f512ee00020",
+      "source-c6f3a29c0e2c"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "ufabc-neutrinos-dark-matter-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-23a3d6e6bca8",
+      "source-0212fe9e0d08",
+      "source-bf83c7d3e2b6",
+      "source-4f512ee00020",
+      "source-c6f3a29c0e2c"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "naoj-gwsp-associate-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-42e7a599a4fd"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "penn-state-astronomy-head-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-7dc77c4ca691",
+      "source-a3cb874e429b"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "tel-aviv-qft-string-theory-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-f16c899bc6e3"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "tampa-physics-astronomy-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-e373999d09de",
+      "source-d46d4acd6f90"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "cape-town-atlas-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-2dacb2da7a42"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "florida-astronomy-lecturer-542010",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-a0dbe8d81c2b",
+      "source-429df7371393"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "tokyo-yamazaki-particle-theory-assistant-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-71d80c1125a8"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "tokyo-resceu-project-assistant-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-61f5738c068f"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "tubingen-high-energy-astrophysics-w3-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-ad73d3470d5e"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "western-cape-astronomy-lecturer-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-e6f4aeae8f4e"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  },
+  {
+    "jobId": "zhejiang-c3a-astrophysics-2027",
+    "checkedOn": "2026-11-30",
+    "sourceIds": [
+      "source-b137a9f39f0f"
+    ],
+    "summary": "Verified current-cycle faculty advertisement, appointment type, deadline meanings and location; source evidence retained."
+  }
+]

@@ -7935,5 +7935,384 @@
     "discoveredOn": "2026-11-23",
     "cadenceDays": 7,
     "lastFullScan": null
+  },
+  {
+    "id": "source-e373999d09de",
+    "url": "https://aas.org/jobregister/ad/55a13219",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-of-tampa"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-d46d4acd6f90",
+    "url": "https://www.ut.edu/jobs",
+    "kind": "recruitment",
+    "institutionIds": [
+      "university-of-tampa"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-a0dbe8d81c2b",
+    "url": "https://explore.jobs.ufl.edu/en-us/job/542010/lecturer",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-of-florida"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-429df7371393",
+    "url": "https://aas.org/jobregister/ad/4b4a6355",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-of-florida"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-f16c899bc6e3",
+    "url": "https://academicjobsonline.org/ajo/jobs/32629",
+    "kind": "advertisement",
+    "institutionIds": [
+      "tel-aviv-university"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-42e7a599a4fd",
+    "url": "https://www.nao.ac.jp/en/contents/careers/jobs/20261110-gwsp-en.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "naoj-mitaka"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-71d80c1125a8",
+    "url": "https://www.s.u-tokyo.ac.jp/ja/recruit/?id=2023",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-tokyo-hongo"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-61f5738c068f",
+    "url": "https://www.s.u-tokyo.ac.jp/en/recruit/?id=2021",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-tokyo-hongo"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-23a3d6e6bca8",
+    "url": "https://www.ufabc.edu.br/concursos/docentes/professor-assistente/edital-053-2026",
+    "kind": "advertisement",
+    "institutionIds": [
+      "federal-university-abc"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-0212fe9e0d08",
+    "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_53_2026_assistente_unificado_nov_2026",
+    "kind": "advertisement",
+    "institutionIds": [
+      "federal-university-abc"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-bf83c7d3e2b6",
+    "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_96_2013_compilado_ingles_final_16112026.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "federal-university-abc"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-4f512ee00020",
+    "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/resultado_do_ranqueamento.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "federal-university-abc"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-c6f3a29c0e2c",
+    "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_54_2026_primeiro_termo_de_retificao_edital_n.53_2026.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "federal-university-abc"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-2dacb2da7a42",
+    "url": "https://jobs.uct.ac.za/job/Cape-Town-LecturerSenior-Lecturer-Physics/1458940733/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-cape-town"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-7dc77c4ca691",
+    "url": "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-University-Park/Department-Head---Astronomy---Astrophysics_REQ_0000083665-2",
+    "kind": "advertisement",
+    "institutionIds": [
+      "penn-state-university-park"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-a3cb874e429b",
+    "url": "https://aas.org/jobregister/ad/336dd705",
+    "kind": "advertisement",
+    "institutionIds": [
+      "penn-state-university-park"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-e6f4aeae8f4e",
+    "url": "https://uwc.hua.hrsmart.com/hr/ats/Posting/view/2257",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-western-cape"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-11c22a3c5fce",
+    "url": "https://uwc.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
+    "kind": "recruitment",
+    "institutionIds": [
+      "university-western-cape"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-ad73d3470d5e",
+    "url": "https://uni-tuebingen.de/universitaet/karriere/newsfullview-stellenangebote/article/w3-professur-fuer-hochenergie-astrophysik-m-w-d/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-tubingen"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-704c2dd46d78",
+    "url": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/fachbereich/stellen/",
+    "kind": "department",
+    "institutionIds": [
+      "university-tubingen"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-b137a9f39f0f",
+    "url": "https://aas.org/jobregister/ad/5ece8e9b",
+    "kind": "advertisement",
+    "institutionIds": [
+      "zhejiang-university-c3a"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-5eb775835fd4",
+    "url": "https://astro.zju.edu.cn/asen/81048/list.htm",
+    "kind": "department",
+    "institutionIds": [
+      "zhejiang-university-c3a"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-8ab3d6801bcb",
+    "url": "https://astro.zju.edu.cn/asen/81054/list.htm",
+    "kind": "recruitment",
+    "institutionIds": [
+      "zhejiang-university-c3a"
+    ],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-0855315275db",
+    "url": "https://www.sbfisica.org.br/v1/sbf/concurso-publico-para-a-area-de-fisica-computacional/",
+    "kind": "announcement-source",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-5994c9a72525",
+    "url": "https://aas.org/jobregister/ad/8cd2e216",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-65e0f3b6cc11",
+    "url": "https://apptrkr.com/9959539",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-ca10fab83399",
+    "url": "https://www.schooljobs.com/jobs/5548546-0/assistant-or-associate-professor-physics",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-dd8aa75e46c8",
+    "url": "https://binghamton.interviewexchange.com/jobofferdetails.jsp?JOBID=205777",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-f0874550ee99",
+    "url": "https://apptracker.jobelephant.com/redirect.php?id=9959539",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-26292bd37421",
+    "url": "https://www.jaxa.jp/about/employ/pdf/edu_20261008_03.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-084dc61efd3d",
+    "url": "https://www.jaxa.jp/about/employ/pdf/edu_20261008_04.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-9212c7bb9ef5",
+    "url": "https://www.jaxa.jp/about/employ/pdf/edu_20261008_05.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-660ae2c49296",
+    "url": "https://download.geonames.org/export/dump/JP.zip",
+    "kind": "location",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-3d00073fd2e1",
+    "url": "https://download.geonames.org/export/dump/ZA.zip",
+    "kind": "location",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-86d4cc791985",
+    "url": "https://careers.msu.edu/jobs/scientist-frib-nscl-continuing-east-lansing-michigan-united-states-9a67654a-2ab8-4488-94ca-13366b1ff222",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-db6aff234574",
+    "url": "https://aas.org/jobregister/ad/958b1d05",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
+  },
+  {
+    "id": "source-99617c09347c",
+    "url": "https://aas.org/jobregister/jobs/query",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-11-30",
+    "cadenceDays": 7,
+    "lastFullScan": null
   }
 ]

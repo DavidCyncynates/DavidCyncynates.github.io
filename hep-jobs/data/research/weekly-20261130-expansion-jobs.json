@@ -1,0 +1,262 @@
+[
+  {
+    "id": "cape-town-atlas-2027",
+    "institutionId": "university-cape-town",
+    "institutionName": "University of Cape Town",
+    "countryCode": "ZA",
+    "city": "Cape Town",
+    "title": "Lecturer / Senior Lecturer — experimental particle physics",
+    "rank": [
+      "Lecturer",
+      "Senior Lecturer"
+    ],
+    "fields": [
+      "experimental high-energy physics",
+      "ATLAS",
+      "top-quark physics",
+      "detector instrumentation"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Current employer recruitment page gives January 10, 2027 as the closing date for this 2026–27 call.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-10",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://jobs.uct.ac.za/job/Cape-Town-LecturerSenior-Lecturer-Physics/1458940733/",
+        "description": "Employer portal closing date; no exact time or timezone stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://jobs.uct.ac.za/job/Cape-Town-LecturerSenior-Lecturer-Physics/1458940733/"
+    ],
+    "summary": "Permanent faculty search in ATLAS physics, including top-quark measurements, rare processes and detector upgrades.",
+    "notes": [
+      "The current recruitment portal explicitly gives 2027; an older indexed PDF shows 2026 and is not used to set the deadline.",
+      "Lecturer and Senior Lecturer have different experience requirements; the call also welcomes links to quantum technology."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; current application cycle and deadline meanings checked.",
+    "institutionSources": []
+  },
+  {
+    "id": "penn-state-astronomy-head-2027",
+    "institutionId": "penn-state-university-park",
+    "institutionName": "Pennsylvania State University",
+    "countryCode": "US",
+    "city": "University Park",
+    "title": "Department Head — Astronomy and Astrophysics",
+    "rank": [
+      "Professor"
+    ],
+    "fields": [
+      "astrophysics",
+      "cosmology",
+      "gravitational waves",
+      "multimessenger astronomy"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer posting dated November 2, 2026; review begins January 5, 2027 for an anticipated July 2027 appointment.",
+    "startDate": "2027-07-01",
+    "deadlines": [
+      {
+        "date": "2027-01-05",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-University-Park/Department-Head---Astronomy---Astrophysics_REQ_0000083665-2",
+        "description": "Review starts on this date and continues until the position is filled."
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://psu.wd1.myworkdayjobs.com/PSU_Academic/job/Penn-State-University-Park/Department-Head---Astronomy---Astrophysics_REQ_0000083665-2",
+      "https://aas.org/jobregister/ad/336dd705"
+    ],
+    "summary": "Senior faculty search for a department head who maintains an active astronomy or astrophysics research programme.",
+    "notes": [
+      "Appointment at Professor rank; qualified candidates may receive tenure.",
+      "The AAS date field is January 5, but the advertisement body identifies it as a review-start date."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; current application cycle and deadline meanings checked.",
+    "institutionSources": []
+  },
+  {
+    "id": "western-cape-astronomy-lecturer-2027",
+    "institutionId": "university-western-cape",
+    "institutionName": "University of the Western Cape",
+    "countryCode": "ZA",
+    "city": "Bellville",
+    "title": "Lecturer — astronomy",
+    "rank": [
+      "Lecturer"
+    ],
+    "fields": [
+      "astronomy",
+      "cosmology",
+      "large-scale structure",
+      "computational astrophysics",
+      "radio astronomy"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Current official vacancy T321 closes December 20, 2026.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2026-12-20",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://uwc.hua.hrsmart.com/hr/ats/Posting/view/2257",
+        "description": "Official closing date; no exact time or timezone stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://uwc.hua.hrsmart.com/hr/ats/Posting/view/2257"
+    ],
+    "summary": "Permanent astronomy faculty position spanning cosmology, galaxy evolution and radio or optical surveys.",
+    "notes": [
+      "Minimum qualification is an MSc plus registration toward a relevant PhD and a clear completion plan; a completed PhD is not stated as mandatory at application.",
+      "Bellville city marker is approximate; not a building entrance."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; current application cycle and deadline meanings checked.",
+    "institutionSources": [
+      {
+        "url": "https://uwc.hua.hrsmart.com/hr/ats/JobSearch/viewAll",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "tubingen-high-energy-astrophysics-w3-2027",
+    "institutionId": "university-tubingen",
+    "institutionName": "University of Tübingen",
+    "countryCode": "DE",
+    "city": "Tübingen",
+    "title": "W3 Professor — high-energy astrophysics",
+    "rank": [
+      "Professor"
+    ],
+    "fields": [
+      "experimental high-energy astrophysics",
+      "observational astrophysics",
+      "astroparticle physics",
+      "instrumentation"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Official advertisement published November 19, 2026 sets January 31, 2027 as the application deadline.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-31",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://uni-tuebingen.de/universitaet/karriere/newsfullview-stellenangebote/article/w3-professur-fuer-hochenergie-astrophysik-m-w-d/",
+        "description": "Submit through the university appointment portal by this date; no time or timezone stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://uni-tuebingen.de/universitaet/karriere/newsfullview-stellenangebote/article/w3-professur-fuer-hochenergie-astrophysik-m-w-d/"
+    ],
+    "summary": "W3 professorship in experimental and observational high-energy astrophysics, including instrument development and Kepler Center collaboration.",
+    "notes": [
+      "Appointment starts as soon as possible.",
+      "Habilitation or equivalent qualifications and teaching experience required; sufficient German for undergraduate teaching and administration is expected after a reasonable period."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; current application cycle and deadline meanings checked.",
+    "institutionSources": [
+      {
+        "url": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/fachbereich/stellen/",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "zhejiang-c3a-astrophysics-2027",
+    "institutionId": "zhejiang-university-c3a",
+    "institutionName": "Zhejiang University — C3A",
+    "countryCode": "CN",
+    "city": "Hangzhou",
+    "title": "Open-rank faculty — cosmology and astrophysics",
+    "rank": [
+      "Assistant Professor",
+      "Associate Professor",
+      "Professor"
+    ],
+    "fields": [
+      "cosmology",
+      "fundamental physics",
+      "dark matter",
+      "astrophysics",
+      "black holes"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer AAS advertisement published November 23, 2026 for a target July 1, 2027 appointment.",
+    "startDate": "2027-07-01",
+    "deadlines": [
+      {
+        "date": "2026-12-25",
+        "time": null,
+        "timezone": null,
+        "kind": "listed",
+        "sourceUrl": "https://aas.org/jobregister/ad/5ece8e9b",
+        "description": "AAS metadata date; the body explicitly states rolling review and applications until filled, so this is not treated as a hard cutoff."
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/5ece8e9b"
+    ],
+    "summary": "C3A seeks faculty in cosmology and astrophysics, including fundamental physics, galaxy evolution, cosmic magnetism and compact objects.",
+    "notes": [
+      "One advertised search covers three positions: tenure-track Assistant Professor or tenured Associate/Full Professor.",
+      "C3A at IASZ is distinct from the separate Zhejiang Institute for Astronomy call.",
+      "Employer advertisement text was available through the web index; direct HTTP access was blocked."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; current application cycle and deadline meanings checked.",
+    "institutionSources": [
+      {
+        "url": "https://astro.zju.edu.cn/asen/81048/list.htm",
+        "kind": "department",
+        "verified": true
+      },
+      {
+        "url": "https://astro.zju.edu.cn/asen/81054/list.htm",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  }
+]

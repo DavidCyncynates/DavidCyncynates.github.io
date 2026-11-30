@@ -1,0 +1,338 @@
+{
+  "runId": "hep-jobs-20261130-sweep-pass-2",
+  "startedAt": "2026-11-30T10:30:53.950637+00:00",
+  "finishedAt": "2026-11-30T10:35:23+00:00",
+  "checks": [
+    {
+      "sourceId": "inspire-jobs",
+      "checkedAt": "2026-11-30T10:30:53.950637+00:00",
+      "sourceReadAt": "2026-11-30T10:30:53.950637+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "evidenceUrls": [
+        "https://inspirehep.net/api/jobs/?sort=mostrecent&q=&size=100&page=1"
+      ],
+      "outcome": "partial",
+      "summary": "Read and screened the returned INSPIRE structured job records as discovery evidence; employer advertisements require separate verification.",
+      "coverage": "Unfiltered most-recent page 1: 100 records, created November 12–25, 2026, of 32,189 total; recent-refresh slice only. Next new-page continuation is page 2, while the separately carried archival continuation advances from page 5 to page 6.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-http-2"
+    },
+    {
+      "sourceId": "source-172cc15b03df",
+      "checkedAt": "2026-11-30T10:30:54.027260+00:00",
+      "sourceReadAt": "2026-11-30T10:30:54.027260+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "evidenceUrls": [
+        "https://inspirehep.net/api/jobs/?sort=mostrecent&q=ranks%3AJUNIOR+OR+ranks%3ASENIOR&size=100&page=1"
+      ],
+      "outcome": "partial",
+      "summary": "Read and screened the returned INSPIRE structured job records as discovery evidence; employer advertisements require separate verification.",
+      "coverage": "JUNIOR OR SENIOR rank-filtered page 1: 100 records, created August 3–November 24, 2026, of 5,185 total. Screening includes non-faculty records despite the rank filter; employer scope must still be verified.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-http-3"
+    },
+    {
+      "sourceId": "academic-jobs-online",
+      "checkedAt": "2026-11-30T10:30:54.162394+00:00",
+      "sourceReadAt": "2026-11-30T10:30:54.162394+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo?joblst-0-0-0-0------"
+      ],
+      "outcome": "partial",
+      "summary": "Screened the returned 1,128 AJO listing titles for faculty and relevant physics leads; advertisement bodies were followed selectively.",
+      "coverage": "One all-listings title index, including broad physics and non-faculty entries. Title screening is not complete verification of 1,128 advertisements; unresolved leads remain.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-http-4"
+    },
+    {
+      "sourceId": "source-1f81a82e3778",
+      "checkedAt": "2026-11-30T10:32:01+00:00",
+      "sourceReadAt": "2026-11-30T10:32:01+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/ebe9db3c"
+      ],
+      "summary": "CMU astrophysics/AI employer ad recovered through web reader; November 8 rolling review retained.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-702548789c63",
+      "checkedAt": "2026-11-30T10:32:01+00:00",
+      "sourceReadAt": "2026-11-30T10:32:01+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/a5ed92fc"
+      ],
+      "summary": "CMU McWilliams director employer ad recovered through web reader; November 8 rolling review retained.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-96474dc3f22f",
+      "checkedAt": "2026-11-30T10:32:01+00:00",
+      "sourceReadAt": "2026-11-30T10:32:01+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/210c5bdf"
+      ],
+      "summary": "Web retry returned HTTP 403; existing facts retained.",
+      "coverage": "Retrieval failed; no vacancy or closure conclusion.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-bfda4ef37627",
+      "checkedAt": "2026-11-30T10:32:01+00:00",
+      "sourceReadAt": "2026-11-30T10:32:01+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/e39262d4"
+      ],
+      "summary": "Web retry returned HTTP 403; existing facts retained.",
+      "coverage": "Retrieval failed; no vacancy or closure conclusion.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-e62ac87e5143",
+      "checkedAt": "2026-11-30T10:32:01+00:00",
+      "sourceReadAt": "2026-11-30T10:32:01+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/2702ed17"
+      ],
+      "summary": "Web retry returned HTTP 403; existing facts retained.",
+      "coverage": "Retrieval failed; no vacancy or closure conclusion.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-f3f2af2d0966",
+      "checkedAt": "2026-11-30T10:32:01+00:00",
+      "sourceReadAt": "2026-11-30T10:32:01+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/8852332e"
+      ],
+      "summary": "Chicago Extreme Universe employer ad recovered; November 16 review until filled retained.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-fbd0cce5ef6d",
+      "checkedAt": "2026-11-30T10:32:01+00:00",
+      "sourceReadAt": "2026-11-30T10:32:01+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "complete",
+      "evidenceUrls": [
+        "https://physics.mit.edu/about-physics/employment-opportunities/"
+      ],
+      "summary": "Read entire department faculty-opportunity list: theoretical physics and experimental quantum science. The latter remains a scope-review lead; no other faculty entries on this page.",
+      "coverage": "Complete visible MIT Physics department faculty listing, two faculty entries, no pagination. Separate MIT HR site and other departments outside this scope.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": true,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-37b33c2de390",
+      "checkedAt": "2026-11-30T10:32:52+00:00",
+      "sourceReadAt": "2026-11-30T10:32:52+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32607"
+      ],
+      "summary": "Kentucky full employer-posted AJO advertisement rechecked; official portal retains until-filled wording, so no hard closure imposed.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-4aaaf536ea0c",
+      "checkedAt": "2026-11-30T10:32:52+00:00",
+      "sourceReadAt": "2026-11-30T10:32:52+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32678"
+      ],
+      "summary": "Cornell full AJO advertisement explicitly restricts new applications after November 30, 2026 11:59 PM; review-until-filled body retained and distinction proposed.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-8e92f6ea73e6",
+      "checkedAt": "2026-11-30T10:32:52+00:00",
+      "sourceReadAt": "2026-11-30T10:32:52+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://trasparenza.uniroma1.it/page/75/details/38748/2026pae010-procedura-selettiva-di-chiamata-per-n-1-posto-prof-di-ii-fascia-ai-sensi-dellart-18-comma-4-l-2402010-gsd-02phys-01-ssd-phys-01a-dipartimento-fisica-facolta-scienze-matematiche-fisiche-e-naturali.html"
+      ],
+      "summary": "Official Sapienza metadata recovered through web reader (crawl reported last week): December 17, 2026 at 23:59 deadline retained; no timezone stated.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-ca1372f393d9",
+      "checkedAt": "2026-11-30T10:32:52+00:00",
+      "sourceReadAt": "2026-11-30T10:32:52+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://binghamton.interviewexchange.com/jobofferdetails.jsp?JOBID=204910"
+      ],
+      "summary": "Web retry reports URL inaccessible; no changed vacancy facts.",
+      "coverage": "Retrieval failed; no vacancy or closure conclusion.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "source-209c7e441f91",
+      "checkedAt": "2026-11-30T10:33:03+00:00",
+      "sourceReadAt": "2026-11-30T10:33:03+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://ukjobs.uky.edu/postings/648332"
+      ],
+      "summary": "Official Kentucky employer ad confirms December 1 application date and explicitly open-until-filled policy; existing catalog interpretation retained.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-1"
+    },
+    {
+      "sourceId": "aas-job-register",
+      "checkedAt": "2026-11-30T10:33:03.292328+00:00",
+      "sourceReadAt": "2026-11-30T10:33:03.292328+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "outcome": "failed",
+      "summary": "The actual HTTP request failed: HTTP Error 403: Forbidden. No advertisement content or closure was established.",
+      "coverage": "This URL was attempted but no substantive page was read; prior verified facts and successful checks remain unchanged.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-http-4"
+    },
+    {
+      "sourceId": "euraxess",
+      "checkedAt": "2026-11-30T10:33:03.357344+00:00",
+      "sourceReadAt": "2026-11-30T10:33:03.357344+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "evidenceUrls": [
+        "https://euraxess.ec.europa.eu/jobs/search?keywords=particle+physics"
+      ],
+      "outcome": "failed",
+      "summary": "The actual HTTP request failed: HTTP Error 403: Forbidden. No advertisement content or closure was established.",
+      "coverage": "This URL was attempted but no substantive page was read; prior verified facts and successful checks remain unchanged.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-http-4"
+    },
+    {
+      "sourceId": "source-a0dbe8d81c2b",
+      "checkedAt": "2026-11-30T10:34:05+00:00",
+      "sourceReadAt": "2026-11-30T10:34:05+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://explore.jobs.ufl.edu/en-us/job/542010/lecturer"
+      ],
+      "summary": "Full Florida employer ad confirms annual renewable lecturer, December 20 full consideration, December 21 rolling review, December 27 letters, and final portal close May 1, 2027 Eastern Daylight Time; no numeric time stated.",
+      "coverage": "One public source read; no complete institutional vacancy sweep.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-2"
+    },
+    {
+      "sourceId": "source-65e0f3b6cc11",
+      "checkedAt": "2026-11-30T10:34:51.763543+00:00",
+      "sourceReadAt": "2026-11-30T10:34:51.763543+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://apptrkr.com/9959539"
+      ],
+      "summary": "Application redirect returned a short redirect page pointing to apptracker.jobelephant.com; no vacancy body.",
+      "coverage": "Retrieval failed; no vacancy or closure conclusion.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-2"
+    },
+    {
+      "sourceId": "source-86d4cc791985",
+      "checkedAt": "2026-11-30T10:34:53+00:00",
+      "sourceReadAt": "2026-11-30T10:34:53+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://careers.msu.edu/jobs/scientist-frib-nscl-continuing-east-lansing-michigan-united-states-9a67654a-2ab8-4488-94ca-13366b1ff222"
+      ],
+      "summary": "Full MSU employer ad recovered: radioactive-molecule scientist, continuing-system academic staff; December 18, 2026 review until filled. Retained for faculty-scope review, not promoted.",
+      "coverage": "One employer advertisement read through web retrieval; not a complete institutional scan.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-web-1"
+    },
+    {
+      "sourceId": "source-a3cb874e429b",
+      "checkedAt": "2026-11-30T10:34:53+00:00",
+      "sourceReadAt": "2026-11-30T10:34:53+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/336dd705"
+      ],
+      "summary": "Penn State department-head advertisement body confirms January 5 review start and until-filled recruitment; July 1, 2027 target start.",
+      "coverage": "One employer advertisement read through web retrieval; not a complete institutional scan.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-web-1"
+    },
+    {
+      "sourceId": "source-b137a9f39f0f",
+      "checkedAt": "2026-11-30T10:35:23+00:00",
+      "sourceReadAt": "2026-11-30T10:35:23+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/5ece8e9b"
+      ],
+      "summary": "Full indexed employer C3A advertisement read: November 23 publication, July 2027 target, open-rank faculty, rolling review until filled. December 25 metadata retained as listed, not hard. Direct access failure retained separately.",
+      "coverage": "Full employer ad body returned by exact-title web search; indexed retrieval, not a successful direct HTTP request or exhaustive source survey.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-root-web-1"
+    }
+  ],
+  "summary": "Completed bounded partial source sweep; failures and subsequent recoveries retained. No exhaustive global coverage claim."
+}

@@ -1,0 +1,89 @@
+{
+  "runDate": "2026-11-30",
+  "cycle": "2026-2027",
+  "scope": "Completed partial source sweep; not exhaustive global coverage.",
+  "checkedSourceAttempts": 493,
+  "uniqueSources": 463,
+  "attemptOutcomes": {
+    "partial": 315,
+    "failed": 176,
+    "complete": 2
+  },
+  "latestSourceOutcomes": {
+    "failed": 157,
+    "partial": 304,
+    "complete": 2
+  },
+  "weeklyRequired": 193,
+  "weeklyRequiredAttempted": 193,
+  "rotationPlanned": 170,
+  "rotationAttempted": 170,
+  "retryPlanned": 121,
+  "retryAttempted": 121,
+  "institutionReviews": 111,
+  "newJobs": [
+    "ufabc-astrophysics-cosmology-2027",
+    "ufabc-neutrinos-dark-matter-2027",
+    "naoj-gwsp-associate-2027",
+    "penn-state-astronomy-head-2027",
+    "tel-aviv-qft-string-theory-2027",
+    "tampa-physics-astronomy-2027",
+    "cape-town-atlas-2027",
+    "florida-astronomy-lecturer-542010",
+    "tokyo-yamazaki-particle-theory-assistant-2027",
+    "tokyo-resceu-project-assistant-2027",
+    "tubingen-high-energy-astrophysics-w3-2027",
+    "western-cape-astronomy-lecturer-2027",
+    "zhejiang-c3a-astrophysics-2027"
+  ],
+  "revisedJobs": [
+    "cornell-astrophysics-2027"
+  ],
+  "preservedPriorJobs": 139,
+  "catalogCounts": {
+    "jobs": 152,
+    "verifiedJobs": 133,
+    "reviewJobs": 19,
+    "defaultEligibleAtSnapshot": 96,
+    "institutions": 113,
+    "sources": 814,
+    "jobCountries": 24,
+    "institutionCountries": 24,
+    "institutionScans": {
+      "stale": 1,
+      "partial": 103,
+      "blocked": 7,
+      "complete": 2
+    },
+    "jobsByScope": {
+      "broad-physics": 30,
+      "core": 78,
+      "adjacent": 44
+    }
+  },
+  "coverageLimits": [
+    "All 193 required, 170 rotating and 121 retry sources in the starting plan were attempted (overlap counted once in the 463 unique sources). 157 sources remain inaccessible on their latest attempt. Failures do not change prior verified facts.",
+    "Only two bounded vacancy-list scans were completed: MIT physics faculty (two entries) and University of the Western Cape (eight entries). All other successful checks are partial. The post-run plan has 807 sources without a full scan in 28 days and 431 remaining rotation sources after selecting the next 170.",
+    "INSPIRE newest page 1 and prior page 5 continuation were read for unfiltered and faculty-filtered feeds, 100 results per page. Revisit page 1 and continue at unfiltered page 6; the faculty-filtered page 5 has already reached 2024 and must not be mistaken for current-cycle evidence. Feeds were not exhausted.",
+    "AJO all-jobs titles were screened for physics and astronomy faculty headings, with selected advertisements followed. AAS current faculty tables were recovered by the web reader; archive advertisements and all pagination remain incomplete. Targeted EURAXESS access failed.",
+    "Newly included means newly added to this map, not necessarily newly advertised. Expansion adds experimental ATLAS and neutrino/dark-matter searches in South Africa and Brazil, Japanese theory/cosmology/GW faculty, and further China, Germany, Israel and US faculty opportunities.",
+    "Cornell now explicitly cuts off new applications November 30, 2026 at 23:59; no timezone is given. Review of submitted applications can continue until filled. Earlier review and superseded listed milestones are preserved.",
+    "MSU FRIB continuing-system academic staff, JAXA solar-system particle instrumentation, Tokyo computational/statistical physics and other unresolved leads remain outside the default map pending scope or source clarification. No ordinary postdoctoral appointments were promoted.",
+    "UCT current employer portal explicitly says January 10, 2027; an older indexed PDF says 2026. The current portal controls the recorded date. Zhejiang C3A metadata December 25 is kept as listed because the full employer body explicitly says open until filled."
+  ],
+  "rumorDirectory": {
+    "checkedOn": "2026-11-30",
+    "changes": "North American theory and UK/Ireland resources show explicit November 29 footer updates; experiment resource explicitly says November 30. Current cycle labels retained.",
+    "limitations": "Germanic/Nordic resource remains unverified after certificate failure and timeout; Asia archive retains explicit July 2024 cessation. No individual rumors or hiring outcomes copied."
+  },
+  "validation": {
+    "catalog": "Passed --require-map-ready",
+    "pythonTests": 45,
+    "javascriptTests": 39,
+    "history": "All 139 prior jobs, prior ledger job versions, source attempts, runs and synchronization history preserved. Cornell is the sole revised prior factual record; unchanged records only receive recalculated snapshot states.",
+    "mapData": "All 13 additions have verified coordinates and are eligible at the build timestamp. Full Python/JavaScript catalog status parity passed.",
+    "visualPreview": "Desktop and 390px mobile in-app preview checked: new Brazil cluster, search results, keyboard-opened job detail, source links, deadline/timezone and Escape dismissal. No console errors; no UI code changed; Safari was not used.",
+    "reproducibleBuild": "Six generated JSON/SQLite/HTML artifacts match byte for byte when rebuilt at the committed timestamp.",
+    "independentReview": "All 13 additions checked for duplicates and existing institution IDs; source and historical evidence audited separately."
+  }
+}
