@@ -328,19 +328,29 @@
         "timezone": null,
         "kind": "listed",
         "sourceUrl": "https://academicjobsonline.org/ajo/jobs/32678",
-        "description": "Current AJO deadline field; the body retains an until-filled review policy."
+        "description": "Current AJO deadline field; the body retains an until-filled review policy. Superseded as an application cutoff by the explicit no-new-applications notice read November 30, 2026.",
+        "active": false
+      },
+      {
+        "date": "2026-11-30",
+        "time": "23:59",
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://academicjobsonline.org/ajo/jobs/32678",
+        "description": "AJO explicitly states that no new applications will be accepted after November 30, 2026 at 11:59 PM; timezone not stated. Review of submitted applications may continue until filled."
       }
     ],
     "openUntilFilled": true,
     "verification": "verified",
-    "checkedOn": "2026-10-28",
+    "checkedOn": "2026-11-30",
     "sourceUrls": [
       "https://academicjobsonline.org/ajo/jobs/32678"
     ],
     "summary": "Open-rank astrophysics search emphasizing extreme environments and cosmic evolution. The advertisement also seeks a senior researcher willing to serve a term as department chair.",
     "notes": [
       "Current AJO metadata displays November 30, superseding the November 13 date reported in the earlier chat.",
-      "October 30 is the review-start date, not a hard closing date."
+      "October 30 is the review-start date, not a hard closing date.",
+      "AJO now explicitly says new applications will not be accepted after November 30, 2026 at 11:59 PM; no timezone is supplied. The older until-filled language describes ongoing review and does not override that application-channel cutoff."
     ],
     "discovery": "daily-search-chat",
     "institutionSources": [

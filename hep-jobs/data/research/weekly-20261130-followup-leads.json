@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Southern Connecticut State University quantum faculty",
+    "url": "https://www.schooljobs.com/jobs/5548546-0/assistant-or-associate-professor-physics",
+    "secondaryUrl": "https://aas.org/jobregister/ad/8cd2e216",
+    "checkedOn": "2026-11-30",
+    "verification": "needs-review",
+    "reason": "Excluded from proposed HEP additions: specifically quantum materials, quantum optics and quantum systems engineering; no explicit HEP or broad unrestricted-physics remit. Portal closes January 12, 2027 at 17:00 Eastern, but body says January 12, 2026 best consideration and until filled. Preserve discrepancy rather than silently correcting employer typo."
+  },
+  {
+    "title": "Binghamton Lecturer in Physics",
+    "url": "https://binghamton.interviewexchange.com/jobofferdetails.jsp?JOBID=205777",
+    "discoveryUrl": "https://www.binghamton.edu/academics/provost/faculty-resources/employment.html",
+    "checkedOn": "2026-11-30",
+    "verification": "needs-review",
+    "reason": "Official faculty directory links this lecturer vacancy, but the advertisement was inaccessible; cycle, appointment continuity and teaching scope unresolved. No public map promotion."
+  },
+  {
+    "title": "University of Tokyo permanent assistant professor in computational/statistical physics and quantum information",
+    "url": "https://www.s.u-tokyo.ac.jp/ja/recruit/?id=2014",
+    "checkedOn": "2026-11-30",
+    "verification": "needs-review",
+    "reason": "Official call is current, permanent and has December 18, 2026 receipt deadline with February 1, 2027 earliest start, but HEP relevance is not explicit. Prior research field is unrestricted while future work must be computational/statistical physics or quantum information. Retain scope-review lead rather than expand category automatically."
+  },
+  {
+    "title": "Associate Professor — space charged-particle instrumentation",
+    "url": "https://www.jaxa.jp/about/employ/pdf/edu_20261008_03.pdf",
+    "checkedOn": "2026-11-30",
+    "verification": "needs-review",
+    "reason": "Permanent JAXA solar-system instrumentation call, December 9 noon JST and May 1 start. High-energy charged-particle detectors are explicit, but remit emphasizes local space weather, planetary radiation environments and spacecraft radiation protection; no wider HEP/cosmology linkage established. Retain scope-review lead.",
+    "candidateFacts": {
+      "id": "jaxa-charged-particle-instrumentation-associate-2027",
+      "institutionId": "jaxa-isas-sagamihara",
+      "institutionName": "JAXA Institute of Space and Astronautical Science",
+      "countryCode": "JP",
+      "city": "Sagamihara",
+      "title": "Associate Professor — space charged-particle instrumentation",
+      "rank": [
+        "Associate Professor"
+      ],
+      "fields": [
+        "space instrumentation",
+        "high-energy charged-particle detectors",
+        "radiation environments",
+        "solar-system science"
+      ],
+      "scope": "adjacent",
+      "kind": "formal-vacancy",
+      "cycle": "2026-2027",
+      "cycleEvidence": "Current official call explicitly requires application receipt by 2026-12-09 for a 2027 appointment.",
+      "startDate": "2027-05-01",
+      "deadlines": [
+        {
+          "date": "2026-12-09",
+          "time": "12:00",
+          "timezone": "Asia/Tokyo",
+          "kind": "hard",
+          "sourceUrl": "https://www.jaxa.jp/about/employ/pdf/edu_20261008_03.pdf",
+          "description": "Receipt deadline for application materials and required references; explicitly noon Japan Standard Time."
+        }
+      ],
+      "openUntilFilled": null,
+      "verification": "verified",
+      "checkedOn": "2026-11-30",
+      "sourceUrls": [
+        "https://www.jaxa.jp/about/employ/pdf/edu_20261008_03.pdf"
+      ],
+      "summary": "Permanent associate professor to lead satellite high-energy charged-particle detector development and research on space radiation environments.",
+      "notes": [
+        "Adjacent solar-system instrumentation opportunity, rather than a dedicated particle-physics or cosmology search.",
+        "Requires experience of in-situ planetary observations and high-energy charged-particle instruments or similar detector development.",
+        "Starts May 1, 2027 or as soon as possible thereafter, at JAXA Sagamihara."
+      ],
+      "discovery": "weekly-public-source-sweep",
+      "verificationBasis": "Full official employer advertisement read; application cycle, appointment type and deadline meaning checked."
+    }
+  },
+  {
+    "title": "Federal University of Jatai computational physics",
+    "url": "https://www.sbfisica.org.br/v1/sbf/concurso-publico-para-a-area-de-fisica-computacional/",
+    "employerUrl": "https://selecoes.ufj.edu.br/",
+    "checkedOn": "2026-11-30",
+    "verification": "needs-review",
+    "reason": "Society listing and indexed official-call excerpts show one computational-physics/numerical-AI faculty search in call 05/2026, applications ended November 27. Employer document and exact location/eligibility not yet verified; retain as expired-scope lead, not a current map vacancy."
+  },
+  {
+    "title": "MSU FRIB radioactive-molecule Scientist — continuing appointment track",
+    "url": "https://careers.msu.edu/jobs/scientist-frib-nscl-continuing-east-lansing-michigan-united-states-9a67654a-2ab8-4488-94ca-13366b1ff222",
+    "checkedOn": "2026-11-30",
+    "verification": "needs-review",
+    "reason": "Career-track academic staff position, distinct from faculty. Posted November 24, 2026; December 18 review until filled. Continuing status follows probation and review, not an already-permanent appointment. Retained pending faculty-map scope decision; not on default map."
+  },
+  {
+    "title": "University of Chicago X-ray astrophysics Research Scientist",
+    "url": "https://inspirehep.net/api/jobs/3232712",
+    "checkedOn": "2026-11-30",
+    "verification": "needs-review",
+    "reason": "Three-year project research-staff appointment with possible one-year extension; faculty status not established. Retained as out-of-scope lead, not promoted."
+  },
+  {
+    "title": "AAS archive continuation",
+    "url": "https://aas.org/jobregister/jobs/query",
+    "checkedOn": "2026-11-30",
+    "verification": "needs-review",
+    "reason": "Visible older faculty listings include LSU gravity/astrophysics and a separate Zhejiang Institute for Astronomy call. This run screened titles but did not verify every linked advertisement or all archive pagination. Continue from these archive entries next week."
+  }
+]

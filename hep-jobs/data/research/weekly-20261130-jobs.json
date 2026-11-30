@@ -1,0 +1,509 @@
+[
+  {
+    "id": "tampa-physics-astronomy-2027",
+    "institutionId": "university-of-tampa",
+    "institutionName": "The University of Tampa",
+    "countryCode": "US",
+    "city": "Tampa",
+    "title": "Assistant Professor of Physics and Astronomy",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "astronomy",
+      "computational physics",
+      "non-laboratory physics",
+      "physics education"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer-posted November 19, 2026 advertisement gives January 5, 2027 review start and August 2027 appointment.",
+    "startDate": "2027-08",
+    "deadlines": [
+      {
+        "date": "2027-01-05",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://aas.org/jobregister/ad/55a13219",
+        "description": "Application review begins; no final application closing date, exact time or timezone stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/55a13219",
+      "https://www.ut.edu/jobs"
+    ],
+    "summary": "Tenure-track appointment combining undergraduate physics/astronomy teaching with research involving students; welcomes astronomy, computational and other non-laboratory physics.",
+    "notes": [
+      "Broad-physics teaching and research search, not a dedicated HEP search.",
+      "Teaching load is 12 contact hours per semester, typically three lecture courses.",
+      "No explicit open-until-filled statement or hard deadline was established."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Read full official employer or employer-posted advertisement; explicit current-cycle timing and deadline meanings retained.",
+    "institutionSources": [
+      {
+        "url": "https://www.ut.edu/jobs",
+        "label": "Faculty employment opportunities",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "florida-astronomy-lecturer-542010",
+    "institutionId": "university-of-florida",
+    "institutionName": "University of Florida",
+    "countryCode": "US",
+    "city": "Gainesville",
+    "title": "Lecturer in Astronomy",
+    "rank": [
+      "Lecturer"
+    ],
+    "fields": [
+      "astronomy",
+      "astrophysics",
+      "physics education"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Official employer advertisement posted November 16, 2026 specifies December 2026 application milestones and August 16, 2027 start.",
+    "startDate": "2027-08-16",
+    "deadlines": [
+      {
+        "date": "2026-12-20",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://explore.jobs.ufl.edu/en-us/job/542010/lecturer",
+        "description": "Full consideration for complete applications submitted by this date; later applications may be considered."
+      },
+      {
+        "date": "2026-12-21",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://explore.jobs.ufl.edu/en-us/job/542010/lecturer",
+        "description": "Complete applications reviewed on a rolling basis starting this date."
+      },
+      {
+        "date": "2027-05-01",
+        "time": null,
+        "timezone": "America/New_York",
+        "kind": "hard",
+        "sourceUrl": "https://explore.jobs.ufl.edu/en-us/job/542010/lecturer",
+        "description": "Official employer portal states applications close May 1, 2027 Eastern Daylight Time; no numeric time stated."
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://explore.jobs.ufl.edu/en-us/job/542010/lecturer",
+      "https://aas.org/jobregister/ad/4b4a6355"
+    ],
+    "summary": "Full-time annual-renewable teaching faculty appointment with undergraduate astronomy courses and experiential learning projects.",
+    "notes": [
+      "Nine-month, non-tenure-accruing appointment renewable annually; three courses each in fall and spring.",
+      "The employer requires all reference letters by December 27, 2026. This is a reference-material deadline, separate from the application review and final portal closing dates.",
+      "The final portal closing date limits the otherwise rolling, until-filled application period."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Read full official employer or employer-posted advertisement; explicit current-cycle timing and deadline meanings retained.",
+    "institutionSources": [
+      {
+        "url": "https://explore.jobs.ufl.edu/en-us/job/542010/lecturer",
+        "label": "Astronomy lecturer vacancy",
+        "kind": "advertisement",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "tel-aviv-qft-string-theory-2027",
+    "institutionId": "tel-aviv-university",
+    "institutionName": "Tel Aviv University",
+    "countryCode": "IL",
+    "city": "Tel Aviv",
+    "title": "Tenure-track Faculty in Theoretical High-Energy Physics",
+    "rank": [
+      "Tenure-track faculty",
+      "Senior rank may be considered"
+    ],
+    "fields": [
+      "high-energy theory",
+      "quantum field theory",
+      "string theory"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer-posted September 8, 2026 advertisement specifies December 1, 2026 full consideration and continued recruitment until filled.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2026-12-01",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://academicjobsonline.org/ajo/jobs/32629",
+        "description": "Full consideration; later applications may be reviewed subject to availability, and the search remains open until filled."
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/32629"
+    ],
+    "summary": "Faculty search focused on quantum field theory and string theory; candidates with appropriate experience may be considered at senior rank.",
+    "notes": [
+      "Distinct QFT/string-theory call AJO 32629, separate from the HEP/AI search AJO 33199.",
+      "No specific appointment date stated; the application cycle is established by the dated 2026 advertisement."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Read full official employer or employer-posted advertisement; explicit current-cycle timing and deadline meanings retained.",
+    "institutionSources": [
+      {
+        "url": "https://academicjobsonline.org/ajo/jobs/32629",
+        "label": "QFT and string-theory faculty search",
+        "kind": "advertisement",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "naoj-gwsp-associate-2027",
+    "institutionId": "naoj-mitaka",
+    "institutionName": "National Astronomical Observatory of Japan",
+    "countryCode": "JP",
+    "city": "Mitaka",
+    "title": "Associate Professor — gravitational-wave instrumentation",
+    "rank": [
+      "Associate Professor"
+    ],
+    "fields": [
+      "gravitational-wave experiment",
+      "KAGRA",
+      "optics",
+      "instrumentation"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Official November 2026 recruitment call sets an application deadline of January 14, 2027; appointment starts as soon as reasonably possible after acceptance.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "time": "12:00",
+        "timezone": "Asia/Tokyo",
+        "kind": "hard",
+        "sourceUrl": "https://www.nao.ac.jp/en/contents/careers/jobs/20261110-gwsp-en.pdf",
+        "description": "Receipt deadline for application materials and required references; explicitly noon Japan Standard Time."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://www.nao.ac.jp/en/contents/careers/jobs/20261110-gwsp-en.pdf"
+    ],
+    "summary": "Permanent faculty appointment to lead KAGRA auxiliary optics and Output Mode Cleaner development, with a concurrent Advanced Technology Center appointment.",
+    "notes": [
+      "Primary location Mitaka; the call allows later work at the Kamioka branch depending on project needs.",
+      "Appointment continues to the end of the Japanese academic year in which the appointee reaches age 65; start as soon as reasonably possible after acceptance.",
+      "Requires PhD or equivalent, gravitational-wave telescope instrumentation experience and fluent English communication."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full official employer advertisement read; application cycle, appointment type and deadline meaning checked.",
+    "institutionSources": [
+      {
+        "url": "https://www.nao.ac.jp/en/contents/careers/jobs/20261110-gwsp-en.pdf",
+        "label": "Associate Professor — gravitational-wave instrumentation",
+        "kind": "advertisement",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "tokyo-yamazaki-particle-theory-assistant-2027",
+    "institutionId": "university-tokyo-hongo",
+    "institutionName": "University of Tokyo — Hongo",
+    "countryCode": "JP",
+    "city": "Tokyo",
+    "title": "Assistant Professor — theoretical particle physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "high-energy theory",
+      "string theory",
+      "quantum gravity",
+      "quantum field theory",
+      "mathematical physics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Current official call explicitly requires application receipt by 2026-12-21 for a 2027 appointment.",
+    "startDate": "2027-04-01",
+    "deadlines": [
+      {
+        "date": "2026-12-21",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://www.s.u-tokyo.ac.jp/ja/recruit/?id=2023",
+        "description": "Application must be received by this date; no numeric time or timezone stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://www.s.u-tokyo.ac.jp/ja/recruit/?id=2023"
+    ],
+    "summary": "Permanent assistant-professor appointment for theoretical particle physics research with Masahito Yamazaki, including undergraduate and graduate teaching.",
+    "notes": [
+      "Official workplace is Hongo, Bunkyo-ku, Tokyo; not the ICRR Kashiwa campus.",
+      "Start April 1, 2027 or as soon as possible thereafter; PhD required by appointment.",
+      "Review proceeds as applications arrive; December 21 remains the stated receipt cutoff."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full official employer advertisement read; application cycle, appointment type and deadline meaning checked.",
+    "institutionSources": [
+      {
+        "url": "https://www.s.u-tokyo.ac.jp/ja/recruit/?id=2023",
+        "label": "Assistant Professor — theoretical particle physics",
+        "kind": "advertisement",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "tokyo-resceu-project-assistant-2027",
+    "institutionId": "university-tokyo-hongo",
+    "institutionName": "University of Tokyo — Hongo",
+    "countryCode": "JP",
+    "city": "Tokyo",
+    "title": "Project Assistant Professor — cosmology and gravitational physics",
+    "rank": [
+      "Project Assistant Professor"
+    ],
+    "fields": [
+      "cosmology",
+      "gravitational theory",
+      "gravitational-wave experiment",
+      "multimessenger astronomy"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Current official call explicitly requires application receipt by 2027-01-04 for a 2027 appointment.",
+    "startDate": "2027-04-01",
+    "deadlines": [
+      {
+        "date": "2027-01-04",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://www.s.u-tokyo.ac.jp/en/recruit/?id=2021",
+        "description": "Application must be received by this date; no numeric time or timezone stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://www.s.u-tokyo.ac.jp/en/recruit/?id=2021"
+    ],
+    "summary": "Fixed-term faculty route B in RESCEU for cosmology, gravitation, gravitational-wave analysis and multimessenger astronomy.",
+    "notes": [
+      "Only Project Assistant Professor route B is included; the shared call's ordinary postdoctoral Project Researcher route A is excluded.",
+      "Appointment may renew on a fiscal-year basis for up to five years; no tenure-track or permanent appointment is promised.",
+      "Starts as soon as possible on or after April 1, 2027. Work includes Center administration.",
+      "Official workplace is Hongo, Bunkyo-ku, Tokyo; not ICRR Kashiwa."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full official employer advertisement read; application cycle, appointment type and deadline meaning checked.",
+    "institutionSources": [
+      {
+        "url": "https://www.s.u-tokyo.ac.jp/en/recruit/?id=2021",
+        "label": "Project Assistant Professor — cosmology and gravitational physics",
+        "kind": "advertisement",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "institutionId": "federal-university-abc",
+    "institutionName": "Federal University of ABC (UFABC)",
+    "countryCode": "BR",
+    "city": "Santo André",
+    "rank": [
+      "Assistant Professor (Professor Assistente, Classe A, Nível I)"
+    ],
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Official call 53/2026 opens applications November 30, 2026 and closes January 28, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-28",
+        "time": null,
+        "timezone": "America/Sao_Paulo",
+        "kind": "hard",
+        "sourceUrl": "https://www.ufabc.edu.br/concursos/docentes/professor-assistente/edital-053-2026",
+        "description": "Closing date for applications. General conditions specify Brasilia reference time; no exact clock time stated in the inspected call."
+      }
+    ],
+    "openUntilFilled": false,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://www.ufabc.edu.br/concursos/docentes/professor-assistente/edital-053-2026",
+      "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_53_2026_assistente_unificado_nov_2026",
+      "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_96_2013_compilado_ingles_final_16112026.pdf",
+      "https://www.ufabc.edu.br/images/concursos_docentes/2026/resultado_do_ranqueamento.pdf",
+      "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_54_2026_primeiro_termo_de_retificao_edital_n.53_2026.pdf"
+    ],
+    "notes": [
+      "One position in this option; applicants may choose only one option in call 53/2026.",
+      "Permanent 40-hour exclusive-dedication appointment. Written exam takes place in Santo André; exact eventual campus assignment is not fixed by this call.",
+      "Selection stages may be in English or Portuguese. Portuguese proficiency is required for probation approval; foreign PhDs need Brazilian recognition and foreign appointees must meet the stated visa requirements.",
+      "Reservation and allocation rules apply; consult the November 25 ranking and general conditions. Options 15 and 13 rank 16 and 17 respectively."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official employer call, recruitment page, general conditions, correction and reservation ranking read; approximate Santo André locality verified independently from GeoNames.",
+    "institutionSources": [
+      {
+        "url": "https://www.ufabc.edu.br/concursos/docentes/professor-assistente/edital-053-2026",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      },
+      {
+        "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_53_2026_assistente_unificado_nov_2026",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      },
+      {
+        "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_96_2013_compilado_ingles_final_16112026.pdf",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      },
+      {
+        "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/resultado_do_ranqueamento.pdf",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      },
+      {
+        "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_54_2026_primeiro_termo_de_retificao_edital_n.53_2026.pdf",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      }
+    ],
+    "id": "ufabc-neutrinos-dark-matter-2027",
+    "title": "Assistant Professor in Experimental Neutrinos and Dark Matter",
+    "fields": [
+      "high-energy experiment",
+      "neutrinos",
+      "dark matter",
+      "particle detectors"
+    ],
+    "scope": "core",
+    "summary": "Option 15: permanent experimental particle-physics search covering neutrinos, dark-matter detection, instrumentation and data analysis."
+  },
+  {
+    "institutionId": "federal-university-abc",
+    "institutionName": "Federal University of ABC (UFABC)",
+    "countryCode": "BR",
+    "city": "Santo André",
+    "rank": [
+      "Assistant Professor (Professor Assistente, Classe A, Nível I)"
+    ],
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Official call 53/2026 opens applications November 30, 2026 and closes January 28, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-28",
+        "time": null,
+        "timezone": "America/Sao_Paulo",
+        "kind": "hard",
+        "sourceUrl": "https://www.ufabc.edu.br/concursos/docentes/professor-assistente/edital-053-2026",
+        "description": "Closing date for applications. General conditions specify Brasilia reference time; no exact clock time stated in the inspected call."
+      }
+    ],
+    "openUntilFilled": false,
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "sourceUrls": [
+      "https://www.ufabc.edu.br/concursos/docentes/professor-assistente/edital-053-2026",
+      "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_53_2026_assistente_unificado_nov_2026",
+      "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_96_2013_compilado_ingles_final_16112026.pdf",
+      "https://www.ufabc.edu.br/images/concursos_docentes/2026/resultado_do_ranqueamento.pdf",
+      "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_54_2026_primeiro_termo_de_retificao_edital_n.53_2026.pdf"
+    ],
+    "notes": [
+      "One position in this option; applicants may choose only one option in call 53/2026.",
+      "Permanent 40-hour exclusive-dedication appointment. Written exam takes place in Santo André; exact eventual campus assignment is not fixed by this call.",
+      "Selection stages may be in English or Portuguese. Portuguese proficiency is required for probation approval; foreign PhDs need Brazilian recognition and foreign appointees must meet the stated visa requirements.",
+      "Reservation and allocation rules apply; consult the November 25 ranking and general conditions. Options 15 and 13 rank 16 and 17 respectively."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official employer call, recruitment page, general conditions, correction and reservation ranking read; approximate Santo André locality verified independently from GeoNames.",
+    "institutionSources": [
+      {
+        "url": "https://www.ufabc.edu.br/concursos/docentes/professor-assistente/edital-053-2026",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      },
+      {
+        "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_53_2026_assistente_unificado_nov_2026",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      },
+      {
+        "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_96_2013_compilado_ingles_final_16112026.pdf",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      },
+      {
+        "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/resultado_do_ranqueamento.pdf",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      },
+      {
+        "url": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_54_2026_primeiro_termo_de_retificao_edital_n.53_2026.pdf",
+        "kind": "advertisement",
+        "verified": true,
+        "label": "UFABC call 53/2026 and recruitment conditions"
+      }
+    ],
+    "id": "ufabc-astrophysics-cosmology-2027",
+    "title": "Assistant Professor in Astrophysics and Cosmology",
+    "fields": [
+      "astrophysics",
+      "cosmology",
+      "gravity"
+    ],
+    "scope": "core",
+    "summary": "Option 13: permanent astrophysics/cosmology search including compact objects, cosmic evolution, dark matter, dark energy and the early Universe."
+  }
+]

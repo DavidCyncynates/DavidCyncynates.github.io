@@ -2070,5 +2070,160 @@
       "Approximate city-level marker, not a campus building. Exact locality and country match in current GeoNames dataset; locality corroborated by employer AJO advertisement.",
       "Institution category is descriptive; no US Carnegie equivalent assigned."
     ]
+  },
+  "naoj-mitaka": {
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "latitude": 35.68361,
+    "longitude": 139.56002,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/JP.zip",
+    "sourceDataset": "GeoNames JP country dump",
+    "geonameId": 11790343,
+    "matchedLocality": "Mitaka",
+    "countryCode": "JP",
+    "featureCode": "PPLA2",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city/locality point, not a campus building or office. Exact name, country and geographic feature were checked; station/farm records excluded."
+    ],
+    "institutionSourceUrl": "https://www.nao.ac.jp/en/contents/careers/jobs/20261110-gwsp-en.pdf",
+    "profile": "research-institute",
+    "profileSourceUrl": "https://www.nao.ac.jp/en/contents/careers/jobs/20261110-gwsp-en.pdf"
+  },
+  "university-tokyo-hongo": {
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "latitude": 35.6895,
+    "longitude": 139.69171,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1850147,
+    "matchedLocality": "Tokyo",
+    "countryCode": "JP",
+    "featureCode": "PPLC",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city/locality point, not a campus building or office. Exact name, country and geographic feature were checked; station/farm records excluded.",
+      "Tokyo city reference point represents Hongo-based University of Tokyo positions approximately; it is not ICRR Kashiwa or a verified Hongo campus coordinate."
+    ],
+    "institutionSourceUrl": "https://www.s.u-tokyo.ac.jp/ja/recruit/?id=2023",
+    "profile": "university",
+    "profileSourceUrl": "https://www.s.u-tokyo.ac.jp/ja/recruit/?id=2023"
+  },
+  "university-tubingen": {
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "latitude": 48.52266,
+    "longitude": 9.05222,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2820860,
+    "matchedLocality": "Tübingen",
+    "countryCode": "DE",
+    "featureCode": "PPLA2",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city/locality point, not a campus building or office. Exact name, country and geographic feature were checked; station/farm records excluded."
+    ],
+    "institutionSourceUrl": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/fachbereich/stellen/",
+    "profile": "university",
+    "profileSourceUrl": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/fachbereich/stellen/"
+  },
+  "university-western-cape": {
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "latitude": -33.90022,
+    "longitude": 18.62847,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/ZA.zip",
+    "sourceDataset": "GeoNames ZA country dump",
+    "geonameId": 3370141,
+    "matchedLocality": "Bellville",
+    "countryCode": "ZA",
+    "featureCode": "PPL",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city/locality point, not a campus building or office. Exact name, country and geographic feature were checked; station/farm records excluded."
+    ],
+    "institutionSourceUrl": "https://uwc.hua.hrsmart.com/hr/ats/Posting/view/2257",
+    "profile": "university",
+    "profileSourceUrl": "https://uwc.hua.hrsmart.com/hr/ats/Posting/view/2257"
+  },
+  "zhejiang-university-c3a": {
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "latitude": 30.29365,
+    "longitude": 120.16142,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1808926,
+    "matchedLocality": "Hangzhou",
+    "countryCode": "CN",
+    "featureCode": "PPLA",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city/locality point, not a campus building or office. Exact name, country and geographic feature were checked; station/farm records excluded.",
+      "Official C3A contact page identifies 866 Yuhangtang Road, Xihu District, Hangzhou; marker remains an approximate city point."
+    ],
+    "institutionSourceUrl": "https://astro.zju.edu.cn/asen/81048/list.htm",
+    "profile": "university",
+    "profileSourceUrl": "https://astro.zju.edu.cn/asen/81048/list.htm"
+  },
+  "federal-university-abc": {
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "latitude": -23.66389,
+    "longitude": -46.53833,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 3449701,
+    "matchedLocality": "Santo André",
+    "countryCode": "BR",
+    "featureCode": "PPL",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city/locality point, not a campus building or office. Exact name, country and geographic feature were checked; station/farm records excluded.",
+      "Santo André is the recruitment/examination and administrative locality identified in call 53/2026. The eventual campus assignment is not fixed by the call; this point must not be interpreted as a confirmed job worksite."
+    ],
+    "institutionSourceUrl": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_53_2026_assistente_unificado_nov_2026",
+    "profile": "university",
+    "profileSourceUrl": "https://www.ufabc.edu.br/images/concursos_docentes/2026/edital_n_53_2026_assistente_unificado_nov_2026"
+  },
+  "university-of-tampa": {
+    "verification": "verified",
+    "checkedOn": "2026-11-30",
+    "latitude": 27.948455,
+    "longitude": -82.46483,
+    "precision": "campus",
+    "sourceUrl": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+    "sourceDataset": "NCES IPEDS HD2024 institution directory",
+    "sourceYear": 2024,
+    "unitIds": [
+      137847
+    ],
+    "matchedOfficialNames": [
+      "The University of Tampa"
+    ],
+    "sourceAttribution": "U.S. Department of Education, National Center for Education Statistics, IPEDS",
+    "notes": [
+      "Campus-level institution location matched exactly by UNITID 137847; not a department office or building entrance."
+    ]
   }
 }

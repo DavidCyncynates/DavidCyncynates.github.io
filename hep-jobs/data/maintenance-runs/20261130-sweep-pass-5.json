@@ -1,0 +1,23 @@
+{
+  "runId": "hep-jobs-20261130-sweep-pass-5",
+  "startedAt": "2026-11-30T10:34:05+00:00",
+  "finishedAt": "2026-11-30T10:34:05+00:00",
+  "checks": [
+    {
+      "sourceId": "source-bfda4ef37627",
+      "checkedAt": "2026-11-30T10:34:05+00:00",
+      "sourceReadAt": "2026-11-30T10:34:05+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/e39262d4"
+      ],
+      "summary": "JHU AAS direct web retry remains HTTP 403; indexed employer text and readable NSHP copy separately retained.",
+      "coverage": "Retrieval failed; no vacancy or closure conclusion.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "originReportId": "hep-jobs-20261130-a-followup-4"
+    }
+  ],
+  "summary": "Completed bounded partial source sweep; failures and subsequent recoveries retained. No exhaustive global coverage claim."
+}
