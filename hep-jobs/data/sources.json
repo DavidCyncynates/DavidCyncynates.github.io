@@ -15,9 +15,9 @@
     "notes": "Employer-posted advertisements; screen ordinary astronomy separately from HEP.",
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
-    "checkState": "partial",
+    "checkState": "failed",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:40:28+00:00",
+    "lastAttemptAt": "2026-12-07T10:06:45+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:40:28+00:00",
     "lastFullScanAt": null
   },
@@ -38,8 +38,8 @@
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:30:54.162394+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:54.162394+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.178600+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.178600+00:00",
     "lastFullScanAt": null
   },
   {
@@ -66,8 +66,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:53.535100+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:53.535100+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.178695+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.178695+00:00",
     "lastFullScanAt": null
   },
   {
@@ -84,9 +84,9 @@
     "notes": "Observed newsletter links to job announcements. Follow to employer notices; do not assume expired historical newsletter entries are open.",
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
-    "checkState": "partial",
+    "checkState": "failed",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:30:53.535191+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.178764+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:30:53.535191+00:00",
     "lastFullScanAt": null
   },
@@ -124,8 +124,8 @@
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:30:53.535321+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:53.535321+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.178890+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.178890+00:00",
     "lastFullScanAt": null
   },
   {
@@ -143,10 +143,10 @@
     "notes": "Separate vacancies, funding calls and hosting offers. Researcher R1–R4 labels describe career stages, not Carnegie institution designations.",
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
-    "checkState": "failed",
+    "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:33:03.357344+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:53.535390+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.179006+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.179006+00:00",
     "lastFullScanAt": null
   },
   {
@@ -164,9 +164,9 @@
     "notes": "Discovery only; verify deadline wording in employer advertisement.",
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
-    "checkState": "partial",
+    "checkState": "failed",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:30:53.989582+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.179107+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:30:53.989582+00:00",
     "lastFullScanAt": null
   },
@@ -186,8 +186,8 @@
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:30:53.675663+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:53.675663+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.179232+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.179232+00:00",
     "lastFullScanAt": null
   },
   {
@@ -213,8 +213,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:53.715366+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:53.715366+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.179347+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.179347+00:00",
     "lastFullScanAt": null
   },
   {
@@ -259,7 +259,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:39.842109+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.866540+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:13:34.837243+00:00",
     "lastFullScanAt": null
   },
@@ -278,8 +278,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:34:06.857905+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:34:06.857905+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.179437+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.179437+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -316,8 +316,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:02.034352+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:02.034352+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.944431+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.944431+00:00",
     "lastFullScanAt": null
   },
   {
@@ -336,8 +336,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:31.536771+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:31.536771+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.313205+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.313205+00:00",
     "lastFullScanAt": null
   },
   {
@@ -395,7 +395,7 @@
     "checkState": "failed",
     "cadenceDays": 28,
     "institutionIds": [],
-    "lastAttemptAt": "2026-11-30T10:31:00.613186+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.077312+00:00",
     "lastSuccessfulCheckAt": "2026-11-02T10:13:36+00:00",
     "lastFullScanAt": null
   },
@@ -443,6 +443,19 @@
     "checkState": "partial"
   },
   {
+    "id": "source-042af0f30b21",
+    "url": "https://inspirehep.net/api/jobs/3235759",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:06:29.187789+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:29.187789+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-059ce1be5409",
     "url": "https://www.phys.ntu.edu.tw/enphysics/News_Content_n_46543_s_264091.html",
     "kind": "advertisement",
@@ -470,9 +483,9 @@
     "institutionIds": [],
     "discoveredOn": "2026-11-16",
     "lastFullScan": null,
-    "checkState": "partial",
+    "checkState": "failed",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-16T10:46:03+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:42.377830+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:03+00:00",
     "lastFullScanAt": null
   },
@@ -555,10 +568,10 @@
     "discoveredOn": "2026-11-30",
     "cadenceDays": 7,
     "lastFullScan": null,
-    "lastAttemptAt": "2026-11-30T10:31:29+00:00",
-    "lastSuccessfulCheckAt": null,
+    "lastAttemptAt": "2026-12-07T10:02:14.375314+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.375314+00:00",
     "lastFullScanAt": null,
-    "checkState": "failed"
+    "checkState": "partial"
   },
   {
     "id": "source-0861afe9c823",
@@ -620,7 +633,7 @@
       "Discovered during the November 2, 2026 weekly public-source sweep."
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:30:44.588404+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.427240+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:05:10+00:00",
     "lastFullScanAt": null
   },
@@ -639,11 +652,11 @@
     "notes": [
       "Complete Japanese Faculty of Science recruitment page; all displayed calls, no pagination."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:18.176686+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:18.176686+00:00",
-    "lastFullScanAt": "2026-11-09T10:18:20+00:00",
-    "lastFullScan": "2026-11-09",
-    "checkState": "partial"
+    "lastAttemptAt": "2026-12-07T10:02:49.399539+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.399539+00:00",
+    "lastFullScanAt": "2026-12-07T10:02:49.399539+00:00",
+    "lastFullScan": "2026-12-07",
+    "checkState": "complete"
   },
   {
     "url": "https://academicjobsonline.org/ajo/jobs/29808",
@@ -661,8 +674,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:31.537127+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:31.537127+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.952775+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.952775+00:00",
     "lastFullScanAt": null
   },
   {
@@ -731,8 +744,8 @@
     "notes": [
       "Relevant navigation and public department/recruitment content inspected; not a separate directory-completion claim."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:13.538320+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:13.538320+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.834454+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:45.834454+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -771,12 +784,25 @@
     "roles": [
       "advertisement"
     ],
-    "lastEvidenceCheck": "2026-11-23",
+    "lastEvidenceCheck": "2026-12-07",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:44.588665+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.588665+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.627839+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.627839+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-0c98867c82e6",
+    "url": "https://uspdigital.usp.br/gr/admissao?arquivo=CC-TT-3809-2",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "failed",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:02:53.633298+00:00",
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
   },
   {
     "id": "source-0ce0dfc75113",
@@ -814,7 +840,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:31.537208+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.705398+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T14:41:26.130287+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -939,6 +965,27 @@
     "lastFullScanAt": null
   },
   {
+    "id": "source-0f696514dba4",
+    "url": "https://pcft.ustc.edu.cn/zpxx/list.htm",
+    "kind": "recruitment",
+    "institutionIds": [
+      "ustc-hefei"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement",
+      "recruitment"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "linkVerified": true,
+    "lastAttemptAt": "2026-12-07T10:07:06+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:07:06+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-0f7f30566d2f",
     "url": "https://osu.wd1.myworkdayjobs.com/OSUCareers/job/Columbus-Campus/Open-Rank-Tenure-Track-Faculty-Position-in-Experimental-Nuclear-or-High-Energy-Physics_R161214-1",
     "kind": "advertisement",
@@ -953,7 +1000,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:39.540396+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.764446+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -972,11 +1019,11 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-10-28T19:24:03+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:42.150911+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:24:03+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-0ff3b4d7bf37",
@@ -993,7 +1040,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:31.537270+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.729435+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -1012,11 +1059,11 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:05.091686+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.297137+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:31:05.091686+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-10800726e37d",
@@ -1081,8 +1128,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:44.588867+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.588867+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.757231+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:14.757231+00:00",
     "lastFullScanAt": null
   },
   {
@@ -1123,8 +1170,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:31.537381+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:31.537381+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.111211+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:15.111211+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -1147,8 +1194,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:20.931477+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:20.931477+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:43.584089+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:43.584089+00:00",
     "lastFullScanAt": "2026-10-28T19:20:27+00:00"
   },
   {
@@ -1209,14 +1256,14 @@
     ],
     "discoveredOn": "2026-11-30",
     "cadenceDays": 7,
-    "lastFullScan": "2026-11-30",
+    "lastFullScan": "2026-12-07",
     "roles": [
       "recruitment"
     ],
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:33:03.292205+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:33:03.292205+00:00",
-    "lastFullScanAt": "2026-11-30T10:33:03.292205+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.901931+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:46.901931+00:00",
+    "lastFullScanAt": "2026-12-07T10:02:46.901931+00:00",
     "checkState": "complete"
   },
   {
@@ -1236,8 +1283,8 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:44.589020+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.589020+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.554233+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:15.554233+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -1272,8 +1319,8 @@
     "notes": [
       "Relevant navigation and public department/recruitment content inspected; not a separate directory-completion claim."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:11.192175+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:11.192175+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.694646+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:44.694646+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -1293,7 +1340,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:31.537439+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:14.995035+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -1326,8 +1373,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:44.589094+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.589094+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.111921+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:15.111921+00:00",
     "lastFullScanAt": null
   },
   {
@@ -1345,7 +1392,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:31.537498+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.445206+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -1408,8 +1455,27 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:44.589181+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.523300+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:30.704253+00:00",
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-155f7170ecf5",
+    "url": "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.display_form?p_applicant_no=&p_company=1&p_display_apply_ind=Y&p_display_in_irish=N&p_form_profile_detail=&p_internal_external=E&p_process_type=&p_recruitment_id=045263&p_refresh_search=Y",
+    "kind": "advertisement",
+    "institutionIds": [
+      "maynooth-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:07:18.882668+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:07:18.882668+00:00",
     "lastFullScanAt": null
   },
   {
@@ -1427,8 +1493,8 @@
     "notes": [
       "Full department News archive as served, six entries, no pagination; both 2027 and prior 2026 faculty notices inspected."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:06.053051+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:06.053051+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.834334+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:41.834334+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -1465,8 +1531,8 @@
     "notes": [
       "Current researcher openings section, seven records on one page; current faculty advertisements followed. Ended archive not comprehensively reprocessed."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:08.384830+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:08.384830+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:39.506143+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:39.506143+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -1490,7 +1556,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:31.537547+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.099683+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:56.411096+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -1559,10 +1625,10 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:23.050550+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.690463+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:23.050550+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-172cc15b03df",
@@ -1572,11 +1638,11 @@
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
     "cadenceDays": 7,
-    "checkState": "partial",
+    "checkState": "failed",
     "notes": [
       "Research-check registry entry. Observed outcomes and bounded coverage are in europe-source-checks.json."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:54.125005+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.686921+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:30:54.125005+00:00",
     "lastFullScanAt": null
   },
@@ -1618,8 +1684,8 @@
     "notes": [
       "Public recruitment landing page only; detailed eligibility/application scope unresolved."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:20.096521+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:20.096521+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.656935+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.656935+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -1658,7 +1724,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:29.546777+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.180049+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:19.122988+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -1687,7 +1753,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:11.920612+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:54.571689+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:29.484611+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -1712,8 +1778,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:44.589229+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.589229+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.583710+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:15.583710+00:00",
     "lastFullScanAt": null
   },
   {
@@ -1729,7 +1795,7 @@
       "department"
     ],
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:31:37.825542+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.131962+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:18:31+00:00",
     "lastFullScanAt": "2026-10-28T19:18:31+00:00",
     "lastFullScan": "2026-10-28",
@@ -1750,8 +1816,8 @@
     "notes": [
       "Public source inspected in the October 28 follow-up; see source-check ledger for exact scope."
     ],
-    "lastAttemptAt": "2026-11-16T10:46:22.027383+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:46:22.027383+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:42.682652+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:42.682652+00:00",
     "lastFullScanAt": "2026-10-28T19:41:59+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -1801,8 +1867,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:44:11.813816+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:44:11.813816+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:48.846910+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:48.846910+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -1843,7 +1909,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:42.151080+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.661398+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:19:08+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -1925,8 +1991,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:31.637583+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:31.637583+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.689594+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:15.689594+00:00",
     "lastFullScanAt": null
   },
   {
@@ -1963,8 +2029,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:44.649723+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.649723+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.870682+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:15.870682+00:00",
     "lastFullScanAt": null
   },
   {
@@ -1982,8 +2048,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-09",
-    "lastAttemptAt": "2026-11-30T10:30:31.741621+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:31.741621+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.863596+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:15.863596+00:00",
     "lastFullScanAt": null
   },
   {
@@ -2005,7 +2071,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:04.205821+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.231905+00:00",
     "lastSuccessfulCheckAt": "2026-11-09T10:07:46.447747+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -2027,7 +2093,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:44.655177+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.871567+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:05:10+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -2048,7 +2114,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:35.102397+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.662273+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:23:42+00:00",
     "lastFullScanAt": "2026-10-28T19:23:42+00:00",
     "lastFullScan": "2026-10-28",
@@ -2084,14 +2150,33 @@
     ],
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
-    "checkState": "partial",
+    "checkState": "failed",
     "cadenceDays": 7,
     "roles": [
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:32:01+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:15.964226+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:32:01+00:00",
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-1fdd1f4f3e5d",
+    "url": "https://inspirehep.net/api/jobs/3235252",
+    "kind": "advertisement",
+    "institutionIds": [
+      "florida-state-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:06:29.187648+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:29.187648+00:00",
     "lastFullScanAt": null
   },
   {
@@ -2139,8 +2224,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:43:35.377812+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:43:35.377812+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.300752+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:32.300752+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -2160,8 +2245,8 @@
     ],
     "lastEvidenceCheck": "2026-11-09",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:33:03+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:33:03+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.062731+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.062731+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -2202,8 +2287,8 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:05.087219+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:05.087219+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.219657+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:41.219657+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -2240,10 +2325,10 @@
     "roles": [
       "advertisement"
     ],
-    "lastEvidenceCheck": "2026-11-23",
+    "lastEvidenceCheck": "2026-12-07",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:31.845854+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:31.845854+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.178283+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.178283+00:00",
     "lastFullScanAt": null
   },
   {
@@ -2255,7 +2340,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:03.227356+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:54.645636+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:28.663582+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -2384,8 +2469,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:34:05.213562+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:34:05.213562+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.196656+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.196656+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -2404,8 +2489,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:44.675996+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.675996+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.229073+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.229073+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -2430,8 +2515,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:30:31.973678+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:31.973678+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.465916+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.465916+00:00",
     "lastFullScanAt": null
   },
   {
@@ -2456,6 +2541,19 @@
     "lastFullScanAt": "2026-10-28T19:39:14.970003+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
+  },
+  {
+    "id": "source-23f88f67b9cd",
+    "url": "https://academicjobsonline.org/ajo/jobs/33577",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:05:49+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:05:49+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-2426aa49dd3f",
@@ -2498,7 +2596,7 @@
     "notes": [
       "Link discovered in employer material; not separately read."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:39.991341+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.277946+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -2516,8 +2614,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:44.723021+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.723021+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.467058+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.467058+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -2539,8 +2637,8 @@
     "notes": [
       "Public source inspected in the October 28 follow-up; see source-check ledger for exact scope."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:32.049992+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.049992+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.569696+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.569696+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -2584,8 +2682,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:43:36.241019+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:43:36.241019+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.867621+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.867621+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -2631,8 +2729,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:44.731710+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:44.731710+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.605202+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.605202+00:00",
     "lastFullScanAt": null
   },
   {
@@ -2663,7 +2761,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:32.062907+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.712909+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -2725,7 +2823,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:31:09.788604+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.872970+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:19.348600+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -2743,7 +2841,7 @@
     "notes": [
       "Research-check registry entry. Observed outcomes and bounded coverage are in europe-source-checks.json."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:40.003751+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.318737+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -2768,7 +2866,7 @@
     "notes": [
       "Specific employer call verified; full institution recruitment survey is incomplete."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:44.953745+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.750095+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:56.662165+00:00",
     "lastFullScanAt": null
   },
@@ -2787,8 +2885,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-09",
-    "lastAttemptAt": "2026-11-30T10:30:32.063099+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.063099+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.819099+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.819099+00:00",
     "lastFullScanAt": null
   },
   {
@@ -2811,8 +2909,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:30:45.105606+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.105606+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.895947+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.895947+00:00",
     "lastFullScanAt": null
   },
   {
@@ -2906,8 +3004,8 @@
     "notes": [
       "Source discovered; a complete 2026–2027 vacancy scan has not been performed."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:32.075364+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.075364+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:16.916499+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:16.916499+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -2930,8 +3028,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:45.117453+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.117453+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:17.153744+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:17.153744+00:00",
     "lastFullScanAt": null
   },
   {
@@ -2996,8 +3094,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:32.113773+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.113773+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:17.163518+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:17.163518+00:00",
     "lastFullScanAt": null
   },
   {
@@ -3020,8 +3118,8 @@
     ],
     "lastEvidenceCheck": "2026-11-02",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-02T10:08:21.961820+00:00",
-    "lastSuccessfulCheckAt": "2026-11-02T10:08:21.961820+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:48.509045+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:48.509045+00:00",
     "lastFullScanAt": null
   },
   {
@@ -3033,8 +3131,8 @@
     "lastFullScan": null,
     "cadenceDays": 7,
     "checkState": "partial",
-    "lastAttemptAt": "2026-11-16T10:46:01.527663+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:46:01.527663+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:39.282367+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:39.282367+00:00",
     "lastFullScanAt": null
   },
   {
@@ -3073,7 +3171,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:45.323013+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:17.445838+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -3086,7 +3184,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:42.207354+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.743241+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -3114,6 +3212,19 @@
     "lastFullScanAt": null
   },
   {
+    "id": "source-2d23b34be3fa",
+    "url": "https://inspirehep.net/api/jobs/3234286",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:06:29.188054+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:29.188054+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-2da2fc47b426",
     "url": "https://hr.gatech.edu/careers",
     "kind": "recruitment",
@@ -3132,8 +3243,8 @@
     "notes": [
       "Link discovered in employer material; not separately read."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:32.152684+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.152684+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:17.846914+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:17.846914+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -3151,8 +3262,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-30",
-    "lastAttemptAt": "2026-11-30T10:33:03.291957+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:33:03.291957+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.187188+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:18.187188+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -3186,7 +3297,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:19.876669+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:48.262878+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:16.367806+00:00",
     "lastFullScanAt": null
   },
@@ -3209,7 +3320,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:40.665867+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.343046+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:44:25.936000+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -3249,7 +3360,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:45.335193+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.290841+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:31.531718+00:00",
     "lastFullScanAt": null
   },
@@ -3268,8 +3379,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:32.247244+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.247244+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.315929+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:18.315929+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -3282,7 +3393,7 @@
     ],
     "discoveredOn": "2026-11-02",
     "lastFullScan": null,
-    "checkState": "failed",
+    "checkState": "partial",
     "cadenceDays": 7,
     "roles": [
       "advertisement"
@@ -3290,8 +3401,8 @@
     "notes": [
       "Discovered during the November 2, 2026 weekly public-source sweep."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:45.413598+00:00",
-    "lastSuccessfulCheckAt": null,
+    "lastAttemptAt": "2026-12-07T10:02:56.799052+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:56.799052+00:00",
     "lastFullScanAt": null
   },
   {
@@ -3345,8 +3456,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:45:06.019595+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:45:06.019595+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.486542+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:32.486542+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -3366,8 +3477,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:10.024890+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:10.024890+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.291777+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:44.291777+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -3385,14 +3496,14 @@
       "recruitment"
     ],
     "discoveryMethod": "direct-page",
-    "lastFullScan": "2026-11-02",
+    "lastFullScan": "2026-12-07",
     "notes": [
       "Source discovered; a complete 2026–2027 vacancy scan has not been performed."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:02.451664+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:02.451664+00:00",
-    "lastFullScanAt": "2026-11-02T10:08:23.839422+00:00",
-    "checkState": "partial"
+    "lastAttemptAt": "2026-12-07T10:02:38.329954+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.329954+00:00",
+    "lastFullScanAt": "2026-12-07T10:02:38.329954+00:00",
+    "checkState": "complete"
   },
   {
     "id": "source-34138346a5d7",
@@ -3403,8 +3514,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:47:09.219632+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:47:09.219632+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.311742+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:45.311742+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -3430,8 +3541,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:45.395266+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.395266+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.491599+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:18.491599+00:00",
     "lastFullScanAt": null
   },
   {
@@ -3527,8 +3638,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-23T10:02:05.668681+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:05.668681+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:33.405142+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:33.405142+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -3632,8 +3743,8 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:32:52+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:32:52+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.913683+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:18.913683+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -3652,7 +3763,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:31:16.418903+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.562851+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:19.459047+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -3673,8 +3784,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-09",
-    "lastAttemptAt": "2026-11-30T10:30:45.505090+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.505090+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.706010+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:18.706010+00:00",
     "lastFullScanAt": null
   },
   {
@@ -3692,8 +3803,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:23.120362+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:23.120362+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.982679+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:45.982679+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -3716,7 +3827,7 @@
       "Source discovered; a complete 2026–2027 vacancy scan has not been performed.",
       "Official university careers page links to this portal. The fetched portal returned no readable listing text; use browser inspection for a full scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:02.253122+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.104678+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:24:18+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "checkState": "failed"
@@ -3738,7 +3849,7 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:32.351385+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.745378+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -3774,8 +3885,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:18.362075+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:18.362075+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:39.673138+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:39.673138+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -3795,7 +3906,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:37.265602+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.415332+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:19.560067+00:00",
     "lastFullScanAt": null
   },
@@ -3820,8 +3931,8 @@
     "notes": [
       "Specific employer call verified; full institution recruitment survey is incomplete."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:45.523769+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.523769+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.826532+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:18.826532+00:00",
     "lastFullScanAt": null
   },
   {
@@ -3843,8 +3954,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:32.591074+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.591074+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.906122+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:18.906122+00:00",
     "lastFullScanAt": null
   },
   {
@@ -3865,7 +3976,7 @@
       "Source discovered; a complete 2026–2027 vacancy scan has not been performed.",
       "Departmental faculty recruitment page was available in the search index, but the subsequent direct fetch timed out."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:38.294419+00:00",
+    "lastAttemptAt": "2026-12-07T10:08:45+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -4003,8 +4114,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-16",
-    "lastAttemptAt": "2026-11-30T10:30:45.647726+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.647726+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:18.983114+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:18.983114+00:00",
     "lastFullScanAt": null
   },
   {
@@ -4022,7 +4133,7 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:42.236347+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.797166+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -4056,8 +4167,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:44:11.308556+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:44:11.308556+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.945289+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.945289+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -4077,8 +4188,8 @@
     "notes": [
       "Homepage plus known faculty advertisement only."
     ],
-    "lastAttemptAt": "2026-11-16T10:46:17.755306+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:46:17.755306+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.871306+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:32.871306+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -4117,8 +4228,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:32.601943+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.601943+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.276675+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.276675+00:00",
     "lastFullScanAt": null
   },
   {
@@ -4136,7 +4247,7 @@
     "notes": [
       "Public source inspected in the October 28 follow-up; see source-check ledger for exact scope."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.897716+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:54.679438+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -4256,10 +4367,10 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-30",
-    "lastAttemptAt": "2026-11-30T10:33:43+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.030129+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:33:43+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-42e7a599a4fd",
@@ -4276,8 +4387,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:32:31.916827+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:32:31.916827+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.114102+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.114102+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -4326,8 +4437,8 @@
     "notes": [
       "Specific employer call verified; full institution recruitment survey is incomplete."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:45.648908+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.648908+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.119342+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.119342+00:00",
     "lastFullScanAt": null
   },
   {
@@ -4366,8 +4477,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:32.605482+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.605482+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.549089+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.549089+00:00",
     "lastFullScanAt": null
   },
   {
@@ -4394,7 +4505,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:42.387627+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.797939+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -4508,8 +4619,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:45.669325+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.669325+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.349009+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.349009+00:00",
     "lastFullScanAt": "2026-11-02T10:08:22.531631+00:00",
     "lastFullScan": "2026-11-02",
     "checkState": "partial"
@@ -4595,10 +4706,10 @@
     "roles": [
       "advertisement"
     ],
-    "lastEvidenceCheck": "2026-11-23",
+    "lastEvidenceCheck": "2026-12-07",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:32.690908+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.690908+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.521658+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.521658+00:00",
     "lastFullScanAt": null
   },
   {
@@ -4618,8 +4729,8 @@
     "notes": [
       "Public source inspected in the October 28 follow-up; see source-check ledger for exact scope."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:45.736977+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.736977+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.611664+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.611664+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -4639,8 +4750,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:15.952939+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:15.952939+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:33.605798+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:33.605798+00:00",
     "lastFullScanAt": "2026-10-28T19:18:31+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -4660,7 +4771,7 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:09.851474+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.217026+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -4722,7 +4833,7 @@
     "notes": [
       "Linked detail could not be read during institutional vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:32.708929+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.599518+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -4745,8 +4856,8 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:45.756054+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.756054+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.612352+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.612352+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -4819,8 +4930,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:32:52+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:32:52+00:00",
+    "lastAttemptAt": "2026-12-07T10:05:49+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:05:49+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -4844,10 +4955,10 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:07.967442+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.638355+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:07.967442+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-4b297a294586",
@@ -4881,8 +4992,8 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:45.828348+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:45.828348+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.942182+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.942182+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -4896,8 +5007,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:47:09.219489+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:47:09.219489+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:42.243500+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:42.243500+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -4975,7 +5086,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:32.756577+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.868828+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:33.055343+00:00",
     "lastFullScanAt": null
   },
@@ -4994,7 +5105,7 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.995056+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:54.936362+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -5030,7 +5141,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:46.119481+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:20.016281+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:57.259040+00:00",
     "lastFullScanAt": null
   },
@@ -5043,8 +5154,8 @@
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:32:31.917280+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:32:31.917280+00:00",
+    "lastAttemptAt": "2026-12-07T10:05:41+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:05:41+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5057,7 +5168,7 @@
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
     "cadenceDays": 7,
-    "checkState": "partial",
+    "checkState": "failed",
     "roles": [
       "advertisement",
       "recruitment"
@@ -5068,7 +5179,7 @@
     "notes": [
       "Specific employer call verified; full institution recruitment survey is incomplete."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:02.752761+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.691287+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:31:02.752761+00:00",
     "lastFullScanAt": null
   },
@@ -5088,8 +5199,8 @@
     ],
     "lastEvidenceCheck": "2026-11-09",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:32.814399+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:32.814399+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.869522+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.869522+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5129,7 +5240,7 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:16.470574+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.592013+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:21:18.178790+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -5150,8 +5261,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:34:11.444872+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:34:11.444872+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:19.943423+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:19.943423+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -5170,8 +5281,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:46.168695+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:46.168695+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:20.214462+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:20.214462+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5235,7 +5346,7 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:32.998782+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:20.216319+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -5254,7 +5365,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:42.569901+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.874126+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:19:29+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -5276,8 +5387,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:46.182209+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:46.182209+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:20.217425+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:20.217425+00:00",
     "lastFullScanAt": "2026-10-28T19:13:34.332297+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -5333,7 +5444,7 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:44.033752+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:55.228523+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -5348,7 +5459,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:00.612958+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:55.386412+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:28.644682+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -5438,6 +5549,19 @@
     "checkState": "partial"
   },
   {
+    "id": "source-554533620037",
+    "url": "https://agenciasertao.com/concursos/universidade-de-sao-paulo-edital-033-2026/",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7,
+    "lastAttemptAt": null,
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-554c38c80000",
     "url": "https://inspirehep.net/api/jobs/3185361",
     "kind": "recruitment",
@@ -5481,8 +5605,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:30:33.019777+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:33.019777+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:20.539908+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:20.539908+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5500,8 +5624,8 @@
     "notes": [
       "Department Jobs page, all six calls and linked HEP AJO ads 29808/29809/29810; no pagination."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:02.537175+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:02.537175+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.571089+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.571089+00:00",
     "lastFullScanAt": "2026-11-02T10:08:30.685299+00:00",
     "lastFullScan": "2026-11-02",
     "checkState": "partial"
@@ -5530,8 +5654,8 @@
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-16T10:47:44+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:47:44+00:00",
+    "lastAttemptAt": "2026-12-07T10:01:56+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:01:56+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5564,7 +5688,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:46.183235+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:20.499807+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -5608,6 +5732,19 @@
     "lastFullScanAt": null
   },
   {
+    "id": "source-57e2ab0c5d88",
+    "url": "https://euraxess.ec.europa.eu/jobs/483747",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:06:59+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:59+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-57f07207377b",
     "url": "https://www.kek.jp/ja/career/accl26-5j",
     "kind": "advertisement",
@@ -5616,8 +5753,8 @@
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-16T10:46:03+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:46:03+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.469421+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:45.469421+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5635,8 +5772,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-09",
-    "lastAttemptAt": "2026-11-30T10:30:33.039195+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:33.039195+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:20.540589+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:20.540589+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5662,7 +5799,7 @@
     "discoveredOn": "2026-11-30",
     "cadenceDays": 7,
     "lastFullScan": null,
-    "lastAttemptAt": "2026-11-30T10:33:43+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.433328+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -5719,7 +5856,7 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:46.380904+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:20.830816+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -5788,8 +5925,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:30:33.244818+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:33.244818+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.725169+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.725169+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5801,7 +5938,7 @@
     "lastFullScan": null,
     "cadenceDays": 7,
     "checkState": "failed",
-    "lastAttemptAt": "2026-11-30T10:31:40.828143+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.441053+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -5854,7 +5991,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:05.493695+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.412231+00:00",
     "lastSuccessfulCheckAt": "2026-11-02T10:11:03.300562+00:00",
     "lastFullScanAt": null
   },
@@ -5874,7 +6011,7 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:46.423923+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.010983+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -5887,8 +6024,8 @@
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-09T10:13:41.814063+00:00",
-    "lastSuccessfulCheckAt": "2026-11-09T10:13:41.814063+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.796887+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:32.796887+00:00",
     "lastFullScanAt": null
   },
   {
@@ -5911,7 +6048,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:30:33.323622+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.152416+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:45:16.816404+00:00",
     "lastFullScanAt": null
   },
@@ -5932,7 +6069,7 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:46.466763+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.153388+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:10+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -6005,6 +6142,19 @@
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-5ec00650aecd",
+    "url": "https://academicjobsonline.org/ajo?action=joblist&args=0-0-0-0--0-0---",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:01:58+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:01:58+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-5ed7eddddc25",
@@ -6084,8 +6234,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:33.470102+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:33.470102+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.242904+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:21.242904+00:00",
     "lastFullScanAt": null
   },
   {
@@ -6104,6 +6254,25 @@
     "checkState": "partial"
   },
   {
+    "id": "source-5fef8af5fff3",
+    "url": "https://inspirehep.net/api/jobs/3235756",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-barcelona"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:06:29.187303+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:29.187303+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-6027019f7ea0",
     "url": "https://facultyrecruiting.epfl.ch/position/65044488",
     "kind": "advertisement",
@@ -6112,14 +6281,14 @@
     ],
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
-    "checkState": "failed",
+    "checkState": "partial",
     "cadenceDays": 7,
     "roles": [
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:31:19.657052+00:00",
-    "lastSuccessfulCheckAt": "2026-11-02T10:08:29.693797+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:48.102132+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:48.102132+00:00",
     "lastFullScanAt": null
   },
   {
@@ -6209,8 +6378,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:46.491720+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:46.491720+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.304318+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:21.304318+00:00",
     "lastFullScanAt": null
   },
   {
@@ -6247,8 +6416,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:32:31.917401+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:32:31.917401+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.332731+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:21.332731+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -6267,8 +6436,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:33.815373+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:33.815373+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.603885+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:21.603885+00:00",
     "lastFullScanAt": null
   },
   {
@@ -6352,8 +6521,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:46.538662+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:46.538662+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.606021+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:21.606021+00:00",
     "lastFullScanAt": null
   },
   {
@@ -6371,8 +6540,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-23T10:02:15.469451+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:15.469451+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.752720+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.752720+00:00",
     "lastFullScanAt": null
   },
   {
@@ -6495,8 +6664,8 @@
     "notes": [
       "Specific employer call verified; full institution recruitment survey is incomplete."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:34.381683+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:34.381683+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.807369+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:21.807369+00:00",
     "lastFullScanAt": null
   },
   {
@@ -6550,7 +6719,7 @@
     "discoveredOn": "2026-11-30",
     "cadenceDays": 7,
     "lastFullScan": null,
-    "lastAttemptAt": "2026-11-30T10:34:51.763543+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.529780+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -6590,6 +6759,19 @@
     "checkState": "partial"
   },
   {
+    "id": "source-662bd032f2a0",
+    "url": "https://www.dev.desarrolloweb.ipn.mx/assets/files/esfm/docs/oposicion/convocatoria-esfm-001-p-2027-2.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:09:01.984765+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:09:01.984765+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-67914975f6c3",
     "url": "https://explore.jobs.ufl.edu/en-us/job/541742/assistant-professor-for-astronomical-instrumentation",
     "kind": "recruitment",
@@ -6606,8 +6788,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:46.579266+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:46.579266+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.883619+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:21.883619+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -6621,14 +6803,14 @@
     ],
     "discoveredOn": "2026-11-09",
     "lastFullScan": null,
-    "checkState": "partial",
+    "checkState": "failed",
     "cadenceDays": 7,
     "roles": [
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-09",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:34.675298+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:21.997553+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:30:34.675298+00:00",
     "lastFullScanAt": null
   },
@@ -6656,7 +6838,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:20.374027+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:55.442095+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:31.572838+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -6703,7 +6885,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:10.416688+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.464399+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:11.899638+00:00",
     "lastFullScanAt": null
   },
@@ -6735,7 +6917,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:42.877620+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.948270+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -6774,6 +6956,19 @@
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-6b2885c4faf6",
+    "url": "https://academicjobsonline.org/ajo/Particle_Physics",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:01:58+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:01:58+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-6b5fcece38d9",
@@ -6852,7 +7047,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:42.890062+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.409660+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:19:29+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -6873,7 +7068,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:46.762677+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.271566+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -6932,7 +7127,7 @@
     "notes": [
       "Full advertisement body read; supports screening only, not directory completion."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:05.558399+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.216368+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:23:11+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -6953,8 +7148,8 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:04.927167+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:04.927167+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.105993+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:41.105993+00:00",
     "lastFullScanAt": "2026-10-28T19:21:20.652400+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -6989,7 +7184,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:35.480320+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.084323+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:35.238451+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -7010,8 +7205,8 @@
     "notes": [
       "Public source inspected in the October 28 follow-up; see source-check ledger for exact scope."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:22.610611+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:22.610611+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.336591+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.336591+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -7033,11 +7228,11 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:32:01+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.323572+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:32:01+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-70288d2f51b1",
@@ -7109,7 +7304,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:42.921931+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.410753+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -7152,8 +7347,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:32:31.917150+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:32:31.917150+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.387894+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:22.387894+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -7174,8 +7369,8 @@
     "notes": [
       "Source discovered; a complete 2026–2027 vacancy scan has not been performed."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:06.043000+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:06.043000+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.615386+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:41.615386+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -7212,8 +7407,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:47:09.218976+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:47:09.218976+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.974316+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.974316+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -7227,7 +7422,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:44.329639+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:55.619531+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:38:39.736000+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -7282,8 +7477,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:46.809229+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:46.809229+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.410406+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:22.410406+00:00",
     "lastFullScanAt": null
   },
   {
@@ -7301,8 +7496,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-09",
-    "lastAttemptAt": "2026-11-30T10:30:34.745917+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:34.745917+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.448428+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:22.448428+00:00",
     "lastFullScanAt": null
   },
   {
@@ -7368,7 +7563,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:33.231234+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.513645+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:19.716402+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -7390,8 +7585,8 @@
     "notes": [
       "Public source inspected in the October 28 follow-up; see source-check ledger for exact scope."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:46.843586+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:46.843586+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.605264+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:22.605264+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -7439,6 +7634,19 @@
     "checkState": "partial"
   },
   {
+    "id": "source-74667d742f8e",
+    "url": "https://uspdigital.usp.br/gr/admissao?concurso=CC-TT-3809&inscricao=1",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "failed",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:02:03+00:00",
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
+  },
+  {
     "url": "https://academicjobsonline.org/ajo/jobs/32429",
     "id": "source-746beb9c0b1b",
     "kind": "advertisement",
@@ -7454,8 +7662,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:34.878921+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:34.878921+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.606197+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:22.606197+00:00",
     "lastFullScanAt": null
   },
   {
@@ -7479,8 +7687,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:46.950204+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:46.950204+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.805945+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:22.805945+00:00",
     "lastFullScanAt": null
   },
   {
@@ -7527,8 +7735,8 @@
       "department"
     ],
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:31:05.493951+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:05.493951+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.534211+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:41.534211+00:00",
     "lastFullScanAt": "2026-11-09T10:18:20+00:00",
     "lastFullScan": "2026-11-09",
     "checkState": "partial"
@@ -7592,7 +7800,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:34.911841+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:22.834900+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -7614,8 +7822,8 @@
     "notes": [
       "Full employer advertisement read; supports newly verified job."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:47.172676+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:47.172676+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.285733+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:23.285733+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -7669,8 +7877,8 @@
     "notes": [
       "Official institutional vacancy source; follow-up scope and access limitations are recorded in the scan ledger."
     ],
-    "lastAttemptAt": "2026-11-02T10:08:33.073463+00:00",
-    "lastSuccessfulCheckAt": "2026-11-02T10:08:33.073463+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:48.978303+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:48.978303+00:00",
     "lastFullScanAt": "2026-10-28T19:44:11.307852+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -7696,8 +7904,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:34.959109+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:34.959109+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.086707+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:23.086707+00:00",
     "lastFullScanAt": null
   },
   {
@@ -7719,7 +7927,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:47.189768+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.286484+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:59.240111+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -7754,8 +7962,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:30:34.995947+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:34.995947+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.400199+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:23.400199+00:00",
     "lastFullScanAt": null
   },
   {
@@ -7798,7 +8006,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:04.678360+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:48.073819+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:19.810383+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -7839,8 +8047,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-10-28T19:24:03+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:24:03+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.816034+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:44.816034+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -7860,7 +8068,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:47.245789+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.451311+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:59.340784+00:00",
     "lastFullScanAt": null
   },
@@ -7904,7 +8112,7 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:35.239294+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.451646+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -7928,8 +8136,8 @@
     ],
     "lastEvidenceCheck": "2026-11-02",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:09.687340+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:09.687340+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.597563+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.597563+00:00",
     "lastFullScanAt": null
   },
   {
@@ -7950,7 +8158,7 @@
       "Discovered during the November 2, 2026 weekly public-source sweep."
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:30:47.304944+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.156539+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:04:39+00:00",
     "lastFullScanAt": null
   },
@@ -7976,7 +8184,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:23.808864+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.189668+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:32.913232+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -8042,7 +8250,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:35.345196+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.504755+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -8122,7 +8330,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:25.107779+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.591246+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:17.828236+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -8142,8 +8350,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:47.313255+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:47.313255+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.657913+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:23.657913+00:00",
     "lastFullScanAt": "2026-11-02T10:08:17.207708+00:00",
     "lastFullScan": "2026-11-02",
     "checkState": "partial"
@@ -8183,10 +8391,10 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-30",
-    "lastAttemptAt": "2026-11-30T10:33:03.292140+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:23.880326+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:33:03.292140+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-7dd39c4da749",
@@ -8206,8 +8414,8 @@
       "Discovered during the November 2, 2026 weekly public-source sweep."
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:30:35.674850+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:35.674850+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:40.756206+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:40.756206+00:00",
     "lastFullScanAt": null
   },
   {
@@ -8224,7 +8432,7 @@
     "lastFullScan": null,
     "checkState": "failed",
     "cadenceDays": 365,
-    "lastAttemptAt": "2026-11-30T10:31:46.389014+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.212082+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -8248,8 +8456,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:10.282327+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:10.282327+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.301733+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:44.301733+00:00",
     "lastFullScanAt": null
   },
   {
@@ -8261,7 +8469,7 @@
     "lastFullScan": null,
     "cadenceDays": 7,
     "checkState": "failed",
-    "lastAttemptAt": "2026-11-30T10:31:40.916764+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.591919+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -8286,8 +8494,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:47.378448+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:47.378448+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.020330+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:24.020330+00:00",
     "lastFullScanAt": null
   },
   {
@@ -8305,9 +8513,9 @@
     "notes": "Live job-announcement index linked by the previously registered October16 newsletter. Discovery only; verify employer adverts. A displayed expired tag is not a substitute for precise employer deadline meaning.",
     "discoveredOn": "2026-11-09",
     "lastFullScan": null,
-    "checkState": "partial",
+    "checkState": "failed",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:30:53.898012+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.020889+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:30:53.898012+00:00",
     "lastFullScanAt": null
   },
@@ -8335,7 +8543,7 @@
     "lastFullScan": null,
     "cadenceDays": 7,
     "checkState": "failed",
-    "lastAttemptAt": "2026-11-30T10:31:03.789200+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.717420+00:00",
     "lastSuccessfulCheckAt": "2026-11-02T10:13:36+00:00",
     "lastFullScanAt": null
   },
@@ -8449,8 +8657,8 @@
     "notes": [
       "Source discovered; a complete 2026–2027 vacancy scan has not been performed."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:11.105131+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:11.105131+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.598660+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:44.598660+00:00",
     "lastFullScanAt": "2026-11-02T10:08:40.710863+00:00",
     "checkState": "partial"
   },
@@ -8469,7 +8677,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:35.690315+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.283758+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -8577,8 +8785,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:47.532904+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:47.532904+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.384282+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:24.384282+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -8594,6 +8802,25 @@
     "checkState": "partial",
     "lastAttemptAt": "2026-11-30T10:31:13.159913+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:31:13.159913+00:00",
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-8678d2cb76cd",
+    "url": "https://icc.ub.edu/node/1793683",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-barcelona"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "failed",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:06:45+00:00",
+    "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
   {
@@ -8663,8 +8890,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-23T10:01:35.380348+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:01:35.380348+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.328722+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.328722+00:00",
     "lastFullScanAt": null
   },
   {
@@ -8687,8 +8914,8 @@
     "notes": [
       "Source discovered; a complete 2026–2027 vacancy scan has not been performed."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:08.326844+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:08.326844+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:39.395378+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:39.395378+00:00",
     "lastFullScanAt": "2026-11-02T10:08:17.340365+00:00",
     "checkState": "partial"
   },
@@ -8707,7 +8934,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:31:23.120658+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.019168+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:18.609132+00:00",
     "lastFullScanAt": null
   },
@@ -8747,11 +8974,30 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:35.732289+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:35.732289+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.385279+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:24.385279+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
+  },
+  {
+    "id": "source-87fdb8752e5f",
+    "url": "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "leiden-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:18:54+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:18:54+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-88275453dab0",
@@ -8787,7 +9033,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:47.558908+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.415899+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -8907,8 +9153,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:35.754592+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:35.754592+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.495719+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:24.495719+00:00",
     "lastFullScanAt": null
   },
   {
@@ -8949,8 +9195,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-10-28T19:23:42+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:23:42+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.286616+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:32.286616+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -8986,8 +9232,8 @@
     "notes": [
       "Entire faculty and research-divisions announcement read in browser."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:47.611846+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:47.611846+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.528939+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:24.528939+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -9032,7 +9278,7 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:35.755845+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.617855+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -9097,8 +9343,8 @@
     "notes": [
       "Relevant navigation and public department/recruitment content inspected; not a separate directory-completion claim."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:10.412309+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:10.412309+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.276999+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.276999+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -9117,7 +9363,7 @@
     "lastFullScan": null,
     "checkState": "failed",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:46.420546+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.307015+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -9141,8 +9387,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:30:47.653825+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:47.653825+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.215675+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:44.215675+00:00",
     "lastFullScanAt": "2026-11-02T10:08:24.829432+00:00"
   },
   {
@@ -9157,14 +9403,14 @@
     ],
     "discoveredOn": "2026-11-23",
     "lastFullScan": null,
-    "checkState": "partial",
+    "checkState": "failed",
     "cadenceDays": 7,
     "roles": [
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:32:52+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.713737+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:32:52+00:00",
     "lastFullScanAt": null
   },
@@ -9183,11 +9429,11 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:31.022589+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:23.251474+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.492822+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:53.492822+00:00",
     "lastFullScanAt": "2026-11-02T10:08:41.619664+00:00",
     "lastFullScan": "2026-11-02",
-    "checkState": "failed"
+    "checkState": "partial"
   },
   {
     "id": "source-8f18190062fd",
@@ -9206,8 +9452,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:47.819873+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:47.819873+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.814593+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:24.814593+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -9227,7 +9473,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:35.854272+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.839109+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -9261,7 +9507,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:47.906651+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.865341+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:02+00:00",
     "lastFullScanAt": null
   },
@@ -9301,8 +9547,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:35.924561+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:35.924561+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:24.958917+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:24.958917+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -9322,7 +9568,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:48.024652+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.017268+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -9348,8 +9594,8 @@
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 365,
-    "lastAttemptAt": "2026-11-30T10:36:05.356021+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:36:05.356021+00:00",
+    "lastAttemptAt": "2026-12-07T10:06:07.630628+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:07.630628+00:00",
     "lastFullScanAt": null
   },
   {
@@ -9365,8 +9611,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-10-28T19:44:11.308265+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:44:11.308265+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.124988+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.124988+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -9433,8 +9679,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:36.042909+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:36.042909+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.111195+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:25.111195+00:00",
     "lastFullScanAt": "2026-11-02T10:08:24.927229+00:00"
   },
   {
@@ -9595,7 +9841,7 @@
     "lastFullScan": null,
     "checkState": "failed",
     "cadenceDays": 28,
-    "lastAttemptAt": "2026-11-30T10:31:45.846196+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.974590+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -9618,8 +9864,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:48.051121+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:48.051121+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.259820+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:25.259820+00:00",
     "lastFullScanAt": null
   },
   {
@@ -9673,7 +9919,7 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:32:01+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.419134+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:04:47+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -9694,8 +9940,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:02.079973+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:02.079973+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:37.932218+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:37.932218+00:00",
     "lastFullScanAt": null
   },
   {
@@ -9736,8 +9982,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:48.093828+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:48.093828+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.467913+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:25.467913+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -9751,8 +9997,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:44:11.729614+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:44:11.729614+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.310217+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:45.310217+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -9779,11 +10025,11 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:44:11.308677+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:42.214421+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:44:11.308677+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-99b0fe30d16f",
@@ -9804,7 +10050,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:36.288216+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.507550+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:35.620053+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -9843,8 +10089,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:48.252619+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:48.252619+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.592260+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:25.592260+00:00",
     "lastFullScanAt": null
   },
   {
@@ -9886,7 +10132,7 @@
     "notes": [
       "Public source inspected in the October 28 follow-up; see source-check ledger for exact scope."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:44.696467+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:55.965588+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:41:59+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -9913,8 +10159,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:16.583608+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:16.583608+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.592783+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:46.592783+00:00",
     "lastFullScanAt": null
   },
   {
@@ -9933,8 +10179,8 @@
     "notes": [
       "One employer advertisement; not directory completion."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:07.856643+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:07.856643+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.546221+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.546221+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -9952,11 +10198,11 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:09.019337+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:46:10.020471+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.558546+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:53.558546+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "failed"
+    "checkState": "partial"
   },
   {
     "id": "source-9dece7c05f96",
@@ -10015,7 +10261,7 @@
     "notes": [
       "Research-check registry entry. Observed outcomes and bounded coverage are in europe-source-checks.json."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:41.054264+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.718190+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -10092,7 +10338,7 @@
     "lastFullScan": null,
     "cadenceDays": 7,
     "checkState": "failed",
-    "lastAttemptAt": "2026-11-30T10:31:41.206142+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.799754+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -10132,7 +10378,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:36.340874+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.661107+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -10156,8 +10402,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:30:48.266239+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:48.266239+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.756147+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:25.756147+00:00",
     "lastFullScanAt": null
   },
   {
@@ -10175,8 +10421,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:34:05+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:34:05+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:25.840385+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:25.840385+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -10195,7 +10441,7 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.002109+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.609799+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -10210,7 +10456,7 @@
     "lastFullScan": null,
     "checkState": "failed",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:46.134371+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.019904+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -10233,7 +10479,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:36.340999+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:40.964635+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:01.047548+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -10253,8 +10499,8 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:04.660749+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:04.660749+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.502210+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.502210+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -10268,7 +10514,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:45.144309+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.085249+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -10288,10 +10534,10 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-30",
-    "lastAttemptAt": "2026-11-30T10:40:28+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.077819+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:40:28+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-a406a694e409",
@@ -10308,7 +10554,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:38.602587+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.367153+00:00",
     "lastSuccessfulCheckAt": "2026-11-09T10:07:27.116444+00:00",
     "lastFullScanAt": null
   },
@@ -10327,7 +10573,7 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.088314+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.652400+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:44:49.206000+00:00",
     "lastFullScanAt": "2026-10-28T19:44:49.206000+00:00",
     "lastFullScan": "2026-10-28",
@@ -10348,7 +10594,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:48.339073+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.161544+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:10+00:00",
     "lastFullScanAt": null
   },
@@ -10403,8 +10649,8 @@
     "notes": [
       "Full advertisement body read; supports screening only, not directory completion."
     ],
-    "lastAttemptAt": "2026-11-09T10:07:34.830195+00:00",
-    "lastSuccessfulCheckAt": "2026-11-09T10:07:34.830195+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.715819+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:32.715819+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -10453,6 +10699,25 @@
     "checkState": "partial"
   },
   {
+    "id": "source-a58d6f61a0df",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070542",
+    "kind": "advertisement",
+    "institutionIds": [
+      "kanazawa-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:07:06+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:07:06+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-a59d4a5d82d2",
     "url": "https://academicjobsonline.org/ajo/jobs/32680",
     "kind": "recruitment",
@@ -10493,8 +10758,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-23T10:02:13.363788+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:13.363788+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.301141+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.301141+00:00",
     "lastFullScanAt": null
   },
   {
@@ -10529,8 +10794,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:48.352710+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:48.352710+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.240580+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:26.240580+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -10556,8 +10821,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:36.549258+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:36.549258+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.251014+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:26.251014+00:00",
     "lastFullScanAt": null
   },
   {
@@ -10575,8 +10840,8 @@
     "notes": [
       "Relevant navigation and public department/recruitment content inspected; not a separate directory-completion claim."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:05.763993+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:05.763993+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:33.506963+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:33.506963+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -10638,7 +10903,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:48.408093+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.343535+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -10711,8 +10976,21 @@
       "Discovered during the November 2, 2026 weekly public-source sweep."
     ],
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:31:01.563833+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:01.563833+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.449708+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:46.449708+00:00",
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-a98cb6f04a25",
+    "url": "https://inspirehep.net/api/jobs/3232925",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7,
+    "lastAttemptAt": null,
+    "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
   {
@@ -10776,7 +11054,7 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:36.725195+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.394873+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -10816,8 +11094,8 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:20.957031+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:20.957031+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:39.968788+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:39.968788+00:00",
     "lastFullScanAt": "2026-10-28T19:21:16.153259+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -10960,7 +11238,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:48.461080+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.475068+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -11003,6 +11281,25 @@
     "checkState": "partial"
   },
   {
+    "id": "source-acc8a6c011e6",
+    "url": "https://inspirehep.net/jobs/3221914",
+    "kind": "advertisement",
+    "institutionIds": [
+      "ustc-hefei"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": null,
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-ad10676e71e3",
     "url": "https://employment.ku.dk/faculty/",
     "kind": "recruitment",
@@ -11017,8 +11314,8 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:16.628197+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:16.628197+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.852067+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:46.852067+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -11041,6 +11338,19 @@
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-ad6a33f567b6",
+    "url": "https://academicjobsonline.org/ajo/jobs",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:01:18+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:01:18+00:00",
+    "lastFullScanAt": null
   },
   {
     "url": "https://academicjobsonline.org/ajo/jobs/33224",
@@ -11069,8 +11379,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-30",
-    "lastAttemptAt": "2026-11-30T10:36:44.322349+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:36:44.322349+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.497616+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:26.497616+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -11114,8 +11424,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:36.908902+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:36.908902+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.509692+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:26.509692+00:00",
     "lastFullScanAt": null
   },
   {
@@ -11142,7 +11452,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:45.201564+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.183998+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:39:21.172371+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -11180,7 +11490,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:07.215040+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.710970+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:29.457112+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -11252,11 +11562,24 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:48.492998+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:48.492998+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.797075+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:26.797075+00:00",
     "lastFullScanAt": "2026-11-02T10:08:33.712923+00:00",
     "lastFullScan": "2026-11-02",
     "checkState": "partial"
+  },
+  {
+    "id": "source-b09cba17d77f",
+    "url": "https://inspirehep.net/api/jobs/?sort=mostrecent&size=100",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:02:29.394139+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:29.394139+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-b0c12091089e",
@@ -11287,10 +11610,10 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-30",
-    "lastAttemptAt": "2026-11-30T10:35:23+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.942734+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:35:23+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-b1e84aab0e36",
@@ -11322,8 +11645,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:37.050045+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.050045+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:26.945273+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:26.945273+00:00",
     "lastFullScanAt": "2026-10-28T19:12:30+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -11416,8 +11739,8 @@
     "notes": [
       "Full advertisement body read; supports screening only, not directory completion."
     ],
-    "lastAttemptAt": "2026-11-09T10:07:37.183801+00:00",
-    "lastSuccessfulCheckAt": "2026-11-09T10:07:37.183801+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:39.041611+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:39.041611+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -11437,8 +11760,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-16",
-    "lastAttemptAt": "2026-11-30T10:30:48.728196+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:48.728196+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.048403+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:27.048403+00:00",
     "lastFullScanAt": null
   },
   {
@@ -11457,8 +11780,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:37.196452+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.196452+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.169449+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:27.169449+00:00",
     "lastFullScanAt": null
   },
   {
@@ -11500,7 +11823,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:17.017724+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.973755+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:30.230228+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -11522,6 +11845,21 @@
     "cadenceDays": 365,
     "lastAttemptAt": "2026-11-23T10:08:55+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:08:55+00:00",
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-b686514297f4",
+    "url": "https://gs.ustc.edu.cn/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "ustc-hefei"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:05:33+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:05:33+00:00",
     "lastFullScanAt": null
   },
   {
@@ -11559,7 +11897,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:41.535665+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:51.807086+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:13:34.253627+00:00",
     "lastFullScanAt": null
   },
@@ -11578,8 +11916,8 @@
     "notes": [
       "Full departmental recruitment page; one identified call."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:13.451698+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:13.451698+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:43.143946+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:43.143946+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -11612,7 +11950,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:48.857992+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.223211+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:04:47+00:00",
     "lastFullScanAt": null
   },
@@ -11647,6 +11985,25 @@
     "checkState": "partial"
   },
   {
+    "id": "source-b9a4bcc60bf3",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816",
+    "kind": "advertisement",
+    "institutionIds": [
+      "hiroshima-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:07:19+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:07:19+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-b9a7ad518f06",
     "url": "https://www.unina.it/it/w/r3_rtt_2026_02",
     "kind": "advertisement",
@@ -11670,8 +12027,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:43:37.511863+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:43:37.511863+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.103711+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:45.103711+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -11731,7 +12088,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.197207+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.775946+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -11752,7 +12109,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:37.429083+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.315744+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -11786,8 +12143,27 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:48.942010+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.380652+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:01:36.049916+00:00",
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-bd4c80cd09c9",
+    "url": "https://physics.fsu.edu/",
+    "kind": "department",
+    "institutionIds": [
+      "florida-state-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "department"
+    ],
+    "linkVerified": true,
+    "lastAttemptAt": "2026-12-07T10:10:51+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:10:51+00:00",
     "lastFullScanAt": null
   },
   {
@@ -11810,6 +12186,25 @@
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-be48dda41f2a",
+    "url": "https://www.phys.tohoku.ac.jp/news/post-5026/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "tohoku-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:07:06+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:07:06+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-be8a49d2a900",
@@ -11850,8 +12245,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-23T10:02:05.572514+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:05.572514+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:43.001109+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:43.001109+00:00",
     "lastFullScanAt": null
   },
   {
@@ -11869,10 +12264,23 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:34:09.367940+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:34:09.367940+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.430883+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:27.430883+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-bfb03fd3ffd5",
+    "url": "https://aas.org/jobregister/ad/5e6acde2",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7,
+    "lastAttemptAt": null,
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
   },
   {
     "id": "source-bfc57f35426c",
@@ -11914,7 +12322,7 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:34:05+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.558655+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:33:50+00:00",
     "lastFullScanAt": null
   },
@@ -11933,7 +12341,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:49.013065+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.642908+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -11968,7 +12376,7 @@
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
     "cadenceDays": 7,
-    "checkState": "partial",
+    "checkState": "failed",
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
@@ -11978,7 +12386,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:19.904307+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:48.286816+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:31:19.904307+00:00",
     "lastFullScanAt": null
   },
@@ -12083,8 +12491,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:37.518698+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.518698+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.702685+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:27.702685+00:00",
     "lastFullScanAt": null
   },
   {
@@ -12104,7 +12512,7 @@
     "notes": [
       "Discovered during the November 2, 2026 weekly public-source sweep."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:45.686386+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.804621+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -12123,7 +12531,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:49.097531+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.703606+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:49:07.966902+00:00",
     "lastFullScanAt": null
   },
@@ -12243,8 +12651,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:37.518751+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.518751+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.742117+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:27.742117+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -12299,8 +12707,46 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:49.099732+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:49.099732+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.765536+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:27.765536+00:00",
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-c5e9add163c2",
+    "url": "https://academicjobsonline.org/ajo/jobs/32530",
+    "kind": "advertisement",
+    "institutionIds": [
+      "tohoku-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": null,
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-c694d24a3e4b",
+    "url": "https://somma.es/job/senior-experimental-position-in-gravitational-waves-at-iccub-university-of-barcelona/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-barcelona"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:06:59+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:59+00:00",
     "lastFullScanAt": null
   },
   {
@@ -12318,8 +12764,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:34:12.817381+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:34:12.817381+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.778948+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:27.778948+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -12340,10 +12786,29 @@
     "notes": [
       "Link discovered in employer material; not separately read."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:10.477348+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:10.477348+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:44.573272+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:44.573272+00:00",
     "lastFullScanAt": "2026-11-02T10:08:40.710140+00:00",
     "checkState": "partial"
+  },
+  {
+    "id": "source-c79ef0e4444c",
+    "url": "https://aas.org/jobregister/ad/50f1f8fa",
+    "kind": "advertisement",
+    "institutionIds": [
+      "leiden-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": null,
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
   },
   {
     "id": "source-c8ff19d82591",
@@ -12397,8 +12862,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:37.548219+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.548219+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:27.838853+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:27.838853+00:00",
     "lastFullScanAt": null
   },
   {
@@ -12431,8 +12896,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:49.170371+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:49.170371+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:28.343030+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:28.343030+00:00",
     "lastFullScanAt": null
   },
   {
@@ -12465,7 +12930,7 @@
     "notes": [
       "Linked detail could not be read during institutional vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:32:52+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:28.390123+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -12501,8 +12966,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:01.475316+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:01.475316+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.769495+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.769495+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -12606,8 +13071,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:37.585648+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.585648+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:28.509375+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:28.509375+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -12629,8 +13094,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:49.542187+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:49.542187+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:28.943404+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:28.943404+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -12650,21 +13115,27 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:37.781693+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.781693+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:28.684774+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:28.684774+00:00",
     "lastFullScanAt": null
   },
   {
     "id": "source-cf8cf2117c2a",
     "url": "https://inspirehep.net/api/jobs/3221914",
     "kind": "advertisement",
-    "institutionIds": [],
+    "institutionIds": [
+      "ustc-hefei"
+    ],
     "discoveredOn": "2026-11-16",
     "lastFullScan": null,
     "checkState": "partial",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-16T10:47:13.284705+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:47:13.284705+00:00",
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:02:26.637352+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:26.637352+00:00",
     "lastFullScanAt": null
   },
   {
@@ -12709,8 +13180,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:49.694100+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:49.694100+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:28.945273+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:28.945273+00:00",
     "lastFullScanAt": null
   },
   {
@@ -12766,7 +13237,7 @@
       "group"
     ],
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:31:39.196516+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.413370+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:13:11+00:00",
     "lastFullScanAt": "2026-10-28T19:13:11+00:00",
     "lastFullScan": "2026-10-28",
@@ -12833,10 +13304,10 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:41.703639+00:00",
-    "lastSuccessfulCheckAt": "2026-11-09T10:07:35.259253+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.027262+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:52.027262+00:00",
     "lastFullScanAt": null,
-    "checkState": "failed"
+    "checkState": "partial"
   },
   {
     "id": "source-d1718530446a",
@@ -12868,8 +13339,8 @@
     "notes": [
       "Full advertisement body read; supports screening only, not directory completion."
     ],
-    "lastAttemptAt": "2026-11-09T10:07:39.367322+00:00",
-    "lastSuccessfulCheckAt": "2026-11-09T10:07:39.367322+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:42.278495+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:42.278495+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -12914,8 +13385,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:49.836177+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:49.836177+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.096566+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:29.096566+00:00",
     "lastFullScanAt": null
   },
   {
@@ -12934,8 +13405,8 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:35:28+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:35:28+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.098767+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:29.098767+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -12954,8 +13425,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-16",
-    "lastAttemptAt": "2026-11-30T10:30:37.896551+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.896551+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.513945+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:29.513945+00:00",
     "lastFullScanAt": null
   },
   {
@@ -12973,7 +13444,7 @@
     "notes": [
       "Unfiltered talent-program board, four results, one page; does not cover general teacher recruitment."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.214798+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.850256+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:24:18+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "lastFullScan": "2026-10-28",
@@ -13048,7 +13519,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:34.614520+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.137796+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:05.699821+00:00",
     "lastFullScanAt": null
   },
@@ -13065,7 +13536,7 @@
       "recruitment"
     ],
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:31:01.750028+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:35.293335+00:00",
     "lastSuccessfulCheckAt": "2026-11-09T10:07:43.142092+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -13105,7 +13576,7 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:30:49.924941+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.380267+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -13126,8 +13597,8 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:04.735409+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:04.735409+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.015113+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:46.015113+00:00",
     "lastFullScanAt": "2026-10-28T19:21:17.746535+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -13141,8 +13612,8 @@
     "lastFullScan": null,
     "cadenceDays": 7,
     "checkState": "partial",
-    "lastAttemptAt": "2026-11-16T10:46:04.009880+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:46:04.009880+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.527749+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.527749+00:00",
     "lastFullScanAt": null
   },
   {
@@ -13227,8 +13698,8 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:37.982099+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.982099+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.485310+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:29.485310+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -13257,8 +13728,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:22.978716+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:22.978716+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.767003+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.767003+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -13325,8 +13796,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-09",
-    "lastAttemptAt": "2026-11-30T10:30:49.990720+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:49.990720+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.829817+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:29.829817+00:00",
     "lastFullScanAt": null
   },
   {
@@ -13349,7 +13820,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:41.870462+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.209359+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:13:39.388809+00:00",
     "lastFullScanAt": null
   },
@@ -13386,8 +13857,23 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:01.649217+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:01.649217+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:43.770096+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:43.770096+00:00",
+    "lastFullScanAt": null
+  },
+  {
+    "id": "source-db65ea6a8bee",
+    "url": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/02/2025-RAD-Public-Data-File.xlsx",
+    "kind": "classification",
+    "institutionIds": [
+      "florida-state-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:11:05.294519+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:11:05.294519+00:00",
     "lastFullScanAt": null
   },
   {
@@ -13398,7 +13884,7 @@
     "discoveredOn": "2026-11-30",
     "cadenceDays": 7,
     "lastFullScan": null,
-    "lastAttemptAt": "2026-11-30T10:34:40.363220+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.592794+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -13412,11 +13898,11 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:44:11.308417+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.348785+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:44:11.308417+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-dc6ee708e06d",
@@ -13427,7 +13913,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:27.203254+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.592028+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:33.482833+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -13454,8 +13940,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:37.982298+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:37.982298+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.124321+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.124321+00:00",
     "lastFullScanAt": null
   },
   {
@@ -13467,8 +13953,8 @@
     "lastFullScan": null,
     "cadenceDays": 7,
     "checkState": "partial",
-    "lastAttemptAt": "2026-11-16T10:46:06.985426+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:46:06.985426+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.178628+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.178628+00:00",
     "lastFullScanAt": null
   },
   {
@@ -13486,8 +13972,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:50.117398+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.117398+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.529600+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:29.529600+00:00",
     "lastFullScanAt": null
   },
   {
@@ -13499,7 +13985,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:43.291432+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.893273+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -13535,10 +14021,23 @@
     "discoveredOn": "2026-11-30",
     "cadenceDays": 7,
     "lastFullScan": null,
-    "lastAttemptAt": "2026-11-30T10:34:50+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.681061+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "checkState": "failed"
+  },
+  {
+    "id": "source-ddbe872b74d2",
+    "url": "https://carnegieclassifications.acenet.edu/institution/florida-state-university/",
+    "kind": "classification",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "failed",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:10:16+00:00",
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
   },
   {
     "id": "source-ddc92035ca2e",
@@ -13555,7 +14054,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:30:38.230219+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.671341+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -13576,8 +14075,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:50.137002+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.137002+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.474968+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.474968+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -13595,11 +14094,11 @@
       "recruitment"
     ],
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:31:02.116419+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:02.116419+00:00",
-    "lastFullScanAt": "2026-10-28T19:13:49+00:00",
-    "lastFullScan": "2026-10-28",
-    "checkState": "partial"
+    "lastAttemptAt": "2026-12-07T10:02:38.144961+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.144961+00:00",
+    "lastFullScanAt": "2026-12-07T10:02:38.144961+00:00",
+    "lastFullScan": "2026-12-07",
+    "checkState": "complete"
   },
   {
     "id": "source-de42aabae805",
@@ -13641,8 +14140,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:38.268645+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:38.268645+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.888369+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.888369+00:00",
     "lastFullScanAt": null
   },
   {
@@ -13682,11 +14181,11 @@
     "notes": [
       "Full advertisement body read; supports screening only, not directory completion."
     ],
-    "lastAttemptAt": "2026-11-09T10:07:40.598091+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.338164+00:00",
     "lastSuccessfulCheckAt": "2026-11-09T10:07:40.598091+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-e00b41715349",
@@ -13703,8 +14202,8 @@
     "notes": [
       "Full advertisement body read; supports screening only, not directory completion."
     ],
-    "lastAttemptAt": "2026-11-09T10:07:42.852339+00:00",
-    "lastSuccessfulCheckAt": "2026-11-09T10:07:42.852339+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.319304+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.319304+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -13724,8 +14223,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-10-28T19:23:52+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:23:52+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.725874+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:38.725874+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -13745,11 +14244,11 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:26.461233+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:21.379537+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:53.934838+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:53.934838+00:00",
     "lastFullScanAt": "2026-11-02T10:16:36.902159+00:00",
     "lastFullScan": "2026-11-02",
-    "checkState": "failed"
+    "checkState": "partial"
   },
   {
     "id": "source-e07b764e79ae",
@@ -13780,6 +14279,19 @@
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-e0ae62148b69",
+    "url": "https://inspirehep.net/api/jobs/3235250",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:06:29.187922+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:29.187922+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-e0dffef7479a",
@@ -13826,7 +14338,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:50.193782+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:29.885099+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -13847,10 +14359,10 @@
     "notes": [
       "Source discovered; a complete 2026–2027 vacancy scan has not been performed."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:11.053381+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.530627+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:31:11.053381+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-e1e02a466f35",
@@ -13886,7 +14398,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-09",
-    "lastAttemptAt": "2026-11-30T10:30:38.307545+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:34.894622+00:00",
     "lastSuccessfulCheckAt": "2026-11-09T10:11:20.011764+00:00",
     "lastFullScanAt": null
   },
@@ -13907,8 +14419,8 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:50.238802+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.238802+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.332511+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:31.332511+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -13932,7 +14444,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:37.321425+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.403832+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:20.634401+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -13952,8 +14464,8 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-02T10:08:27.714814+00:00",
-    "lastSuccessfulCheckAt": "2026-11-02T10:08:27.714814+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.299712+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.299712+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -13973,7 +14485,7 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.300637+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:54.395077+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -13993,10 +14505,10 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-30",
-    "lastAttemptAt": "2026-11-30T10:33:43+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.125888+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:33:43+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-e3b300a3a1de",
@@ -14020,6 +14532,25 @@
     "checkState": "partial"
   },
   {
+    "id": "source-e3c5f31d0616",
+    "url": "https://inspirehep.net/jobs/3235756",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-barcelona"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": null,
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-e42854fb1d44",
     "url": "https://hispanicphysicists.org/jhu-astronomy-astrophysics-assistant-professor-2026/",
     "kind": "advertisement",
@@ -14038,8 +14569,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:38.392242+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:38.392242+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.181779+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.181779+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14078,7 +14609,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:31.023397+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:54.396461+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:20:27+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -14131,8 +14662,8 @@
       "group"
     ],
     "linkVerified": false,
-    "lastAttemptAt": "2026-11-30T10:31:23.173398+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:23.173398+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.098853+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:50.098853+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -14192,7 +14723,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:50.357588+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.212426+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -14211,7 +14742,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:33.172678+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.521623+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:46:17.726924+00:00",
     "lastFullScanAt": null
   },
@@ -14239,11 +14770,30 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:43:36.714229+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:43:36.714229+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:42.151519+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:42.151519+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-e60fd45f139a",
+    "url": "https://www.maynoothuniversity.ie/theoretical-physics/vacancies",
+    "kind": "department",
+    "institutionIds": [
+      "maynooth-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "department"
+    ],
+    "linkVerified": true,
+    "lastAttemptAt": "2026-12-07T10:06:45+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:45+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-e628677692c2",
@@ -14282,7 +14832,7 @@
       "Discovered during the November 2, 2026 weekly public-source sweep."
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:32:01+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.307376+00:00",
     "lastSuccessfulCheckAt": "2026-11-16T10:49:07.966902+00:00",
     "lastFullScanAt": null
   },
@@ -14313,8 +14863,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-30",
-    "lastAttemptAt": "2026-11-30T10:34:40.362705+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:34:40.362705+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.308000+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.308000+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
   },
@@ -14337,8 +14887,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:50.532698+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.532698+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.357395+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.357395+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14361,8 +14911,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-23T10:02:10.644937+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:10.644937+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.593649+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.593649+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14380,8 +14930,8 @@
     "notes": [
       "Department navigation and announcements only; no adequate current faculty list located."
     ],
-    "lastAttemptAt": "2026-11-16T10:46:21.887391+00:00",
-    "lastSuccessfulCheckAt": "2026-11-16T10:46:21.887391+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:39.283240+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:39.283240+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -14422,7 +14972,7 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:45.324895+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.712580+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -14438,7 +14988,7 @@
     "discoveredOn": "2026-10-28",
     "lastFullScan": null,
     "cadenceDays": 7,
-    "checkState": "partial",
+    "checkState": "failed",
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
@@ -14448,7 +14998,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-23T10:02:02.958210+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:39.362550+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:02.958210+00:00",
     "lastFullScanAt": null
   },
@@ -14482,7 +15032,7 @@
     ],
     "discoveredOn": "2026-11-02",
     "lastFullScan": null,
-    "checkState": "failed",
+    "checkState": "partial",
     "cadenceDays": 7,
     "roles": [
       "advertisement"
@@ -14491,8 +15041,8 @@
       "Discovered during the November 2, 2026 weekly public-source sweep."
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:31:01.878262+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:06.774535+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:35.573698+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:35.573698+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14525,7 +15075,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:38.549894+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.461372+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -14544,7 +15094,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:50.556776+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.475796+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:03.041629+00:00",
     "lastFullScanAt": null
   },
@@ -14563,8 +15113,8 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:38.644621+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:38.644621+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.662885+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.662885+00:00",
     "lastFullScanAt": "2026-11-02T10:08:28.253879+00:00",
     "lastFullScan": "2026-11-02",
     "checkState": "partial"
@@ -14588,8 +15138,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:50.617561+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.617561+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.685375+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.685375+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14607,7 +15157,7 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:45.368019+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:56.713280+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -14628,8 +15178,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:38.720045+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:38.720045+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.635262+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:31.635262+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14647,8 +15197,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-10-28T19:24:03+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:24:03+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.957649+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:46.957649+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -14668,7 +15218,7 @@
     "notes": [
       "General faculty recruitment portal unavailable during maintenance."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.407075+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:54.473007+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -14689,8 +15239,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:50.619871+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.619871+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.889372+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.889372+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14727,8 +15277,8 @@
     "notes": [
       "Specific employer call verified; full institution recruitment survey is incomplete."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:38.987347+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:38.987347+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:30.920892+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:30.920892+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14746,8 +15296,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-16",
-    "lastAttemptAt": "2026-11-30T10:30:50.674081+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.674081+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.314791+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:31.314791+00:00",
     "lastFullScanAt": null
   },
   {
@@ -14772,6 +15322,19 @@
     "checkState": "partial"
   },
   {
+    "id": "source-f03a5b2e3a78",
+    "url": "https://www.jaxa.jp/about/employ/pdf/edu_20261204_01.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "lastAttemptAt": "2026-12-07T10:06:07.630222+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:07.630222+00:00",
+    "lastFullScanAt": null
+  },
+  {
     "id": "source-f06894f7be37",
     "url": "https://osu.wd1.myworkdayjobs.com/en-US/OSUCareers/job/Open-Rank-Tenure-Track-Faculty-Position-in-Theoretical-High-Energy-Physics_R160038-1",
     "kind": "advertisement",
@@ -14786,7 +15349,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:31:39.221346+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.525129+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -14798,10 +15361,29 @@
     "discoveredOn": "2026-11-30",
     "cadenceDays": 7,
     "lastFullScan": null,
-    "lastAttemptAt": "2026-11-30T10:35:28+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.793106+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "checkState": "failed"
+  },
+  {
+    "id": "source-f0cc813619dd",
+    "url": "https://inspirehep.net/jobs/3235252",
+    "kind": "advertisement",
+    "institutionIds": [
+      "florida-state-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": null,
+    "lastSuccessfulCheckAt": null,
+    "lastFullScanAt": null
   },
   {
     "id": "source-f0cfe82487f5",
@@ -14822,10 +15404,10 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:18.484763+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.569988+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:18.484763+00:00",
     "lastFullScanAt": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-f149cb86e5f4",
@@ -14840,8 +15422,8 @@
       "department"
     ],
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-23T10:02:05.572331+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:05.572331+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.632830+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:45.632830+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -14861,10 +15443,31 @@
     ],
     "lastEvidenceCheck": "2026-11-30",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:34:50+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:34:50+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.188443+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:32.188443+00:00",
     "lastFullScanAt": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-f2a8aa823333",
+    "url": "https://www.maynoothuniversity.ie/human-resources/vacancies",
+    "kind": "recruitment",
+    "institutionIds": [
+      "maynooth-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement",
+      "recruitment"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "linkVerified": true,
+    "lastAttemptAt": "2026-12-07T10:06:45+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:45+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-f303bd2d57f0",
@@ -14881,8 +15484,8 @@
     "notes": [
       "Institutional vacancy source found during bounded Europe directory review; see source check for scope and access limitations."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:16.693929+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:16.693929+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:46.893798+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:46.893798+00:00",
     "lastFullScanAt": "2026-10-28T19:38:26.473000+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -14906,7 +15509,7 @@
     "notes": [
       "Specific employer advertisement source; not evidence of a complete institution-wide vacancy scan."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:02.022918+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:38.866510+00:00",
     "lastSuccessfulCheckAt": "2026-11-23T10:02:06.867016+00:00",
     "lastFullScanAt": null,
     "checkState": "failed"
@@ -14926,8 +15529,8 @@
     "notes": [
       "Full advertisement body read; supports screening only, not directory completion."
     ],
-    "lastAttemptAt": "2026-11-09T10:07:45.351138+00:00",
-    "lastSuccessfulCheckAt": "2026-11-09T10:07:45.351138+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:49.099789+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:49.099789+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -14947,8 +15550,8 @@
     "notes": [
       "Entire English recruitment page; one call."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:11.350232+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:11.350232+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:43.298962+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:43.298962+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -14968,11 +15571,11 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-10-28T19:24:03+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:48.408461+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:24:03+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-f356ba203739",
@@ -15071,8 +15674,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:05.009880+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:31:05.009880+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:41.145953+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:41.145953+00:00",
     "lastFullScanAt": null
   },
   {
@@ -15092,11 +15695,11 @@
     "notes": [
       "Discovered during second-pass bounded institution review."
     ],
-    "lastAttemptAt": "2026-11-30T10:32:01+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.382988+00:00",
     "lastSuccessfulCheckAt": "2026-11-30T10:32:01+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
-    "checkState": "partial"
+    "checkState": "failed"
   },
   {
     "id": "source-f3f7bf018f58",
@@ -15140,8 +15743,8 @@
     "notes": [
       "Partial source check recorded separately."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:50.699969+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.699969+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.479477+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:31.479477+00:00",
     "lastFullScanAt": null
   },
   {
@@ -15168,8 +15771,8 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-10-28T19:44:11.758185+00:00",
-    "lastSuccessfulCheckAt": "2026-10-28T19:44:11.758185+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:47.259750+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:47.259750+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -15370,7 +15973,7 @@
     "notes": [
       "Linked detail could not be read during institutional vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:39.230538+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.636788+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -15412,7 +16015,7 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:31:43.613360+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:54.570745+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -15468,6 +16071,25 @@
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
+  },
+  {
+    "id": "source-facbcaed5541",
+    "url": "https://aas.org/jobregister/ad/87017bb4",
+    "kind": "advertisement",
+    "institutionIds": [
+      "maynooth-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "partial",
+    "cadenceDays": 7,
+    "roles": [
+      "advertisement"
+    ],
+    "lastEvidenceCheck": "2026-12-07",
+    "lastAttemptAt": "2026-12-07T10:06:38+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:06:38+00:00",
+    "lastFullScanAt": null
   },
   {
     "id": "source-fad02182d75d",
@@ -15534,7 +16156,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:50.720729+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.756928+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -15594,7 +16216,7 @@
     ],
     "lastEvidenceCheck": "2026-10-28",
     "discoveryMethod": "employer-advertisement",
-    "lastAttemptAt": "2026-11-30T10:31:42.054145+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:52.660668+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null
   },
@@ -15607,7 +16229,7 @@
     ],
     "discoveredOn": "2026-10-28",
     "cadenceDays": 7,
-    "lastAttemptAt": "2026-11-30T10:31:31.214657+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:57.958109+00:00",
     "lastSuccessfulCheckAt": "2026-10-28T19:43:35.136854+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
@@ -15630,8 +16252,8 @@
     "notes": [
       "Added during bounded institution vacancy review."
     ],
-    "lastAttemptAt": "2026-11-30T10:30:50.770524+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.770524+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.858351+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:31.858351+00:00",
     "lastFullScanAt": null,
     "lastFullScan": null,
     "checkState": "partial"
@@ -15674,8 +16296,8 @@
     ],
     "lastEvidenceCheck": "2026-11-23",
     "linkVerified": true,
-    "lastAttemptAt": "2026-11-30T10:30:39.304364+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:39.304364+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:31.944242+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:31.944242+00:00",
     "lastFullScanAt": null
   },
   {
@@ -15693,8 +16315,8 @@
     "notes": [
       "Entire current Jobs Openings table, three teaching entries, no pagination."
     ],
-    "lastAttemptAt": "2026-11-23T10:02:17.985866+00:00",
-    "lastSuccessfulCheckAt": "2026-11-23T10:02:17.985866+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:45.832217+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:45.832217+00:00",
     "lastFullScanAt": "2026-10-28T19:24:18+00:00",
     "lastFullScan": "2026-10-28",
     "checkState": "partial"
@@ -15714,8 +16336,8 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-10-28",
-    "lastAttemptAt": "2026-11-30T10:30:50.798863+00:00",
-    "lastSuccessfulCheckAt": "2026-11-30T10:30:50.798863+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:32.347971+00:00",
+    "lastSuccessfulCheckAt": "2026-12-07T10:02:32.347971+00:00",
     "lastFullScanAt": null
   },
   {
@@ -15731,7 +16353,7 @@
       "advertisement"
     ],
     "lastEvidenceCheck": "2026-11-02",
-    "lastAttemptAt": "2026-11-30T10:31:34.863697+00:00",
+    "lastAttemptAt": "2026-12-07T10:02:50.533374+00:00",
     "lastSuccessfulCheckAt": null,
     "lastFullScanAt": null,
     "lastFullScan": null,

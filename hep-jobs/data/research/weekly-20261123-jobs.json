@@ -275,7 +275,7 @@
     "scope": "core",
     "kind": "formal-vacancy",
     "cycle": "2026-2027",
-    "cycleEvidence": "Current employer call explicitly gives an application milestone on 2026-12-10, in the2026–2027 application cycle; meaning retained separately.",
+    "cycleEvidence": "Official 2026 call 2679 gives a December 2026 application closing date, extended from December 10 to December 11 in the December 1 notice.",
     "startDate": null,
     "deadlines": [
       {
@@ -284,12 +284,21 @@
         "timezone": null,
         "kind": "hard",
         "sourceUrl": "https://web.uniroma2.it/it/contenuto/20262679",
-        "description": "Explicit application closing/receipt date."
+        "description": "Superseded: the employer extended the December 10 closing date to December 11, 2026 at 13:00; see the linked official call updated December 2.",
+        "active": false
+      },
+      {
+        "date": "2026-12-11",
+        "time": "13:00",
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://web.uniroma2.it/it/contenuto/20262679",
+        "description": "Extended application closing time, explicitly announced on the employer call page (G.U. notice 93 of December 1, 2026); no explicit timezone stated."
       }
     ],
     "openUntilFilled": null,
     "verification": "verified",
-    "checkedOn": "2026-11-23",
+    "checkedOn": "2026-12-07",
     "sourceUrls": [
       "https://web.uniroma2.it/it/contenuto/20262679",
       "https://inspirehep.net/api/jobs/3228576",
@@ -299,7 +308,8 @@
     "notes": [
       "Call2679, decree3088/2026; PhD in Physics or Theoretical Physics required.",
       "Employer states13:00; explicit timezone not provided.",
-      "Article2 requires adequate Italian for foreign applicants and recognition of foreign degrees; specified previous permanent academic appointments or at least three years as RTT can exclude eligibility. Consult the official call."
+      "Article2 requires adequate Italian for foreign applicants and recognition of foreign degrees; specified previous permanent academic appointments or at least three years as RTT can exclude eligibility. Consult the official call.",
+      "Deadline extension verified December 7: December 11, 2026 at 13:00 supersedes December 10. INSPIRE still lists the earlier date; the employer extension takes precedence."
     ],
     "discovery": "weekly-public-source-sweep",
     "verificationBasis": "Full employer advertisement read; cycle, scope and deadline meaning checked. Location independently sourced.",

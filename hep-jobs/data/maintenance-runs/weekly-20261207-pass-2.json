@@ -1,0 +1,128 @@
+{
+  "runId": "hep-jobs-20261207-pass-2",
+  "startedAt": "2026-12-07T10:02:14.179107+00:00",
+  "finishedAt": "2026-12-07T10:11:05.294519+00:00",
+  "summary": "December 7 bounded weekly refresh. Source attempts grouped to preserve chronological retries; coverage is specific to each check, not an exhaustive global survey.",
+  "checks": [
+    {
+      "sourceId": "inspire-jobs",
+      "checkedAt": "2026-12-07T10:02:14.179107+00:00",
+      "sourceReadAt": "2026-12-07T10:02:14.179107+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "evidenceUrls": [
+        "https://inspirehep.net/jobs"
+      ],
+      "outcome": "failed",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "summary": "Source check could not establish current vacancy content: HTTP 200; no usable vacancy text extracted.",
+      "coverage": "Access/content verification incomplete; no closure inference, no changes to prior verified facts, and no full-scan advance.",
+      "url": "https://inspirehep.net/jobs"
+    },
+    {
+      "url": "https://www.jaxa.jp/about/employ/pdf/edu_20261204_01.pdf",
+      "checkedAt": "2026-12-07T10:06:07.630222+00:00",
+      "sourceReadAt": "2026-12-07T10:06:07.630222+00:00",
+      "timestampBasis": "actual-read-or-http-request-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.jaxa.jp/about/employ/pdf/edu_20261204_01.pdf"
+      ],
+      "summary": "Official five-page PDF read; Feb9,2027 noonJST assistant professor call is chemical propulsion/aerospace engineering, outside HEP/adjacent science scope. Firstpage visually verified.",
+      "coverage": "bounded-source-check",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "sourceId": "source-f03a5b2e3a78"
+    },
+    {
+      "sourceId": "aas-job-register",
+      "url": "https://aas.org/jobregister",
+      "checkedAt": "2026-12-07T10:06:45+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "summary": "Direct web retrieval remained inaccessible. Targeted searches and readable individual employer advertisements were used separately; search recovery does not establish a successful direct board read.",
+      "coverage": "Central endpoint only; no complete pagination claim.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "sourceReadAt": "2026-12-07T10:06:45+00:00",
+      "timestampBasis": "actual-read-or-http-request-start"
+    },
+    {
+      "sourceId": "source-155f7170ecf5",
+      "url": "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.display_form?p_applicant_no=&p_company=1&p_display_apply_ind=Y&p_display_in_irish=N&p_form_profile_detail=&p_internal_external=E&p_process_type=&p_recruitment_id=045263&p_refresh_search=Y",
+      "checkedAt": "2026-12-07T10:07:18.882668+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.display_form?p_applicant_no=&p_company=1&p_display_apply_ind=Y&p_display_in_irish=N&p_form_profile_detail=&p_internal_external=E&p_process_type=&p_recruitment_id=045263&p_refresh_search=Y"
+      ],
+      "summary": "Direct HTTP200; read full official045263 body, current title and February 7, 2027 23:30 local Irish hard cutoff. Linked full job specification downloaded10:07:47 UTC and read locally: permanent appointment with SALI female-candidate priority and stated exceptions.",
+      "coverage": "One official advertisement and its full job specification; no complete Maynooth vacancy survey.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "sourceReadAt": "2026-12-07T10:07:18.882668+00:00",
+      "timestampBasis": "actual-read-or-http-request-start"
+    },
+    {
+      "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816",
+      "checkedAt": "2026-12-07T10:07:19+00:00",
+      "sourceReadAt": "2026-12-07T10:07:19+00:00",
+      "timestampBasis": "actual-read-or-http-request-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816"
+      ],
+      "summary": "Explicit November13,2026 23:59 Japan Standard Time deadline verified.",
+      "coverage": "bounded-source-check",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "sourceId": "source-b9a4bcc60bf3"
+    },
+    {
+      "url": "https://www.theory.tifr.res.in/jobs.html",
+      "checkedAt": "2026-12-07T10:08:45+00:00",
+      "sourceReadAt": "2026-12-07T10:08:45+00:00",
+      "timestampBasis": "actual-read-or-http-request-start",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.theory.tifr.res.in/jobs.html"
+      ],
+      "summary": "Full webreader open inaccessible; search extract includes evergreen faculty wording followed by2026–27 postdoctoral selection details. Cannot use Jan20,2027 postdoc date as current faculty cycle evidence.",
+      "coverage": "bounded-source-check",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "sourceId": "source-3ba051a37ffe"
+    },
+    {
+      "url": "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/",
+      "checkedAt": "2026-12-07T10:11:05+00:00",
+      "sourceReadAt": "2026-12-07T10:11:05+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/"
+      ],
+      "summary": "Independently re-read full Leiden vacancy 16948: applications and reference letters due December 13, 2026; broad astronomy faculty appointment with intended permanent conversion.",
+      "coverage": "One advertisement, independently audited; not a complete institution survey.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "sourceId": "source-87fdb8752e5f"
+    },
+    {
+      "url": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/02/2025-RAD-Public-Data-File.xlsx",
+      "checkedAt": "2026-12-07T10:11:05.294519+00:00",
+      "sourceReadAt": "2026-12-07T10:11:05.294519+00:00",
+      "timestampBasis": "actual-http-request-start",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/02/2025-RAD-Public-Data-File.xlsx"
+      ],
+      "summary": "Read official 2025 Carnegie RAD workbook Data row 123: Florida State University (UNITID 134097) is Research 1: Very High Spending and Doctorate Production.",
+      "coverage": "One institution row and classification-column header; not a vacancy survey.",
+      "scopeType": "classification",
+      "paginationComplete": false,
+      "sourceId": "source-db65ea6a8bee"
+    }
+  ]
+}

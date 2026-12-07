@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Paris-Saclay / IJCLab anticipated MCF subatomic physics",
+    "url": "https://inspirehep.net/api/jobs/3235759",
+    "verification": "needs-review",
+    "checkedOn": "2026-12-07",
+    "reason": "Pre-announcement subject to final institutional approval, not a presently open job application. December 11, 2026 at16:00 Paris is a CNU qualification prerequisite, explicitly separate from applying for a faculty position. Formal profiles expected January 2027."
+  },
+  {
+    "title": "Nantes / Subatech anticipated MCF instrumentation",
+    "url": "https://inspirehep.net/api/jobs/3235250",
+    "verification": "needs-review",
+    "checkedOn": "2026-12-07",
+    "reason": "Future 2027 faculty recruitment, formal applications expected from March 2, 2027. December 11 qualification step is not a job deadline. Do not infer a firm March 31 cutoff from metadata without the formal call."
+  },
+  {
+    "title": "Clermont Auvergne / LPCA anticipated MCF cosmology and particle physics",
+    "url": "https://inspirehep.net/api/jobs/3234286",
+    "verification": "needs-review",
+    "checkedOn": "2026-12-07",
+    "reason": "Formal vacancy to be advertised in March 2027; December 11 is CNU qualification prerequisite. Metadata March 1 date does not establish final deadline; body anticipates end-March applications."
+  },
+  {
+    "title": "Cornell astronomy chair new advertisement 33577",
+    "url": "https://academicjobsonline.org/ajo/jobs/33577",
+    "secondaryUrl": "https://academicjobsonline.org/ajo/jobs/32678",
+    "verification": "needs-review",
+    "checkedOn": "2026-12-07",
+    "reason": "New December 2 chair advertisement, January 7, 2027 review until filled and July 1 target start. Existing open-rank 32678 already included a chair search and is now closed to new applications. Could be a reopened or separated chair component; avoid unverified double counting. Keep distinct sources while resolving record identity."
+  },
+  {
+    "title": "ELTE astrophysics/GW Assistant Professor AAS advertisement",
+    "url": "https://aas.org/jobregister/ad/5e6acde2",
+    "secondaryUrl": "https://physics.elte.hu/en/vacancies",
+    "verification": "needs-review",
+    "checkedOn": "2026-12-07",
+    "reason": "November 26 targeted astrophysics advertisement may describe one position within existing broad physics call 54161. Department directory links current broad call, no clearly separate astrophysics reference. Preserve overlap and December 31 deadline-language difference for follow-up; do not duplicate."
+  },
+  {
+    "title": "MSU FRIB radioactive molecule spectroscopy scientist",
+    "url": "https://inspirehep.net/api/jobs/3232925",
+    "verification": "needs-review",
+    "checkedOn": "2026-12-07",
+    "reason": "Existing November 30 unresolved lead. Continuing research-scientist appointment; faculty/independent-senior scope not established. December 18 review until filled does not imply hard closure. No promotion recommended."
+  },
+  {
+    "id": "usp-sao-carlos-full-professor-033-2026",
+    "institutionName": "University of São Paulo — São Carlos Institute of Physics",
+    "countryCode": "BR",
+    "city": "São Carlos",
+    "summary": "Secondary listing reports full professor Physics/BiomolecularSciences including particle physics and latticegauge. Edict033/2026, Sep4 2026–Mar2 2027 application window. Primary USP ad could not be read; leave unresolved. Distinct from existing SãoPaulo-campus fullprofessor ads.",
+    "sourceUrls": [
+      "https://agenciasertao.com/concursos/universidade-de-sao-paulo-edital-033-2026/",
+      "https://uspdigital.usp.br/gr/admissao?arquivo=CC-TT-3809-2",
+      "https://uspdigital.usp.br/gr/admissao?concurso=CC-TT-3809&inscricao=1"
+    ],
+    "checkedAt": "2026-12-07T10:02:53.633298+00:00"
+  }
+]

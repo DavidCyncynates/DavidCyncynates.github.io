@@ -2225,5 +2225,149 @@
     "notes": [
       "Campus-level institution location matched exactly by UNITID 137847; not a department office or building entrance."
     ]
+  },
+  "ustc-hefei": {
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "latitude": 31.86389,
+    "longitude": 117.28083,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1808722,
+    "matchedLocality": "Hefei",
+    "institutionSourceUrl": "https://gs.ustc.edu.cn/",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality verified from the official university or employer advertisement.",
+      "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://gs.ustc.edu.cn/"
+  },
+  "hiroshima-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "latitude": 34.40861,
+    "longitude": 132.73682,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 11611627,
+    "matchedLocality": "Higashihiroshima",
+    "institutionSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality verified from the official university or employer advertisement.",
+      "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816"
+  },
+  "tohoku-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "latitude": 38.26667,
+    "longitude": 140.86667,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2111149,
+    "matchedLocality": "Sendai",
+    "institutionSourceUrl": "https://www.phys.tohoku.ac.jp/news/post-5026/",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality verified from the official university or employer advertisement.",
+      "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://www.phys.tohoku.ac.jp/news/post-5026/"
+  },
+  "kanazawa-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "latitude": 36.6,
+    "longitude": 136.61667,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1860243,
+    "matchedLocality": "Kanazawa",
+    "institutionSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070542",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality verified from the official university or employer advertisement.",
+      "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070542"
+  },
+  "florida-state-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "latitude": 30.43826,
+    "longitude": -84.28073,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 4174715,
+    "matchedLocality": "Tallahassee",
+    "institutionSourceUrl": "https://physics.fsu.edu/",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality corroborated by the linked official institution or employer source."
+    ]
+  },
+  "leiden-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "latitude": 52.15833,
+    "longitude": 4.49306,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2751773,
+    "matchedLocality": "Leiden",
+    "institutionSourceUrl": "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality corroborated by the linked official institution or employer source.",
+      "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/"
+  },
+  "maynooth-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "latitude": 53.385,
+    "longitude": -6.59361,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2962668,
+    "matchedLocality": "Maynooth",
+    "institutionSourceUrl": "https://www.maynoothuniversity.ie/human-resources/vacancies",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality corroborated by the linked official institution or employer source.",
+      "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://www.maynoothuniversity.ie/human-resources/vacancies"
   }
 }
