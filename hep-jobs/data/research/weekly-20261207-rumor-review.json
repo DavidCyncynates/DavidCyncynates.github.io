@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "sourceId": "north-america-hep-theory",
+      "url": "https://particle.physics.ucdavis.edu/rumor/doku.php?id=current",
+      "checkedAt": "2026-12-07T10:01:35+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "status": "current",
+      "cycle": "2027",
+      "sourceUpdatedOn": "2026-11-29",
+      "summary": "Current hiring cycle read; update date comes from the explicit last-modified footer.",
+      "coverage": "Directory metadata and explicit activity/cessation statement inspected; no individual hiring rumors copied or used as vacancy evidence."
+    },
+    {
+      "sourceId": "uk-ireland-hep-theory",
+      "url": "https://particle.physics.ucdavis.edu/rumor/doku.php?id=currentuk",
+      "checkedAt": "2026-12-07T10:01:35+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "status": "current",
+      "cycle": "2026–2027",
+      "sourceUpdatedOn": "2026-11-30",
+      "summary": "Current hiring cycle read; update date comes from the explicit last-modified footer.",
+      "coverage": "Directory metadata and explicit activity/cessation statement inspected; no individual hiring rumors copied or used as vacancy evidence."
+    },
+    {
+      "sourceId": "international-hep-experiment",
+      "url": "https://sites.google.com/site/hepexrumor/",
+      "checkedAt": "2026-12-07T10:01:35+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "status": "current",
+      "cycle": "2026–2027",
+      "sourceUpdatedOn": "2026-11-30",
+      "summary": "Current cycle and explicit November 30, 2026 last-update statement read.",
+      "coverage": "Directory metadata and explicit activity/cessation statement inspected; no individual hiring rumors copied or used as vacancy evidence."
+    },
+    {
+      "sourceId": "germanic-nordic-hep-theory",
+      "url": "https://gasdrumor.bplaced.net/",
+      "checkedAt": "2026-12-07T10:01:35+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "failed",
+      "status": "unverified",
+      "cycle": null,
+      "sourceUpdatedOn": null,
+      "summary": "Web-reader access failed on December 7, 2026; a direct retry also failed certificate verification. Current activity remains unverified; no closure inferred.",
+      "coverage": "Directory metadata and explicit activity/cessation statement inspected; no individual hiring rumors copied or used as vacancy evidence."
+    },
+    {
+      "sourceId": "asia-hep-faculty",
+      "url": "https://sites.google.com/site/heprumorsasia/",
+      "checkedAt": "2026-12-07T10:01:35+00:00",
+      "timestampBasis": "actual-web-tool-read-start",
+      "outcome": "partial",
+      "status": "archive",
+      "cycle": null,
+      "sourceUpdatedOn": null,
+      "summary": "The site announced on 4 July 2024 that it would no longer publish new job announcements or rumors.",
+      "coverage": "Directory metadata and explicit activity/cessation statement inspected; no individual hiring rumors copied or used as vacancy evidence."
+    }
+  ],
+  "materialChanges": [
+    "UK/Ireland explicit last-modified footer advanced from November 29 to November 30."
+  ],
+  "limitations": [
+    "Germanic/Nordic directory remains inaccessible through web reader and direct HTTPS certificate-verified retrieval."
+  ],
+  "note": "The North America page heading displays December 4 but its explicit last-modified footer remains November 29; footer retained as required. HEP experiment still explicitly says November 30."
+}

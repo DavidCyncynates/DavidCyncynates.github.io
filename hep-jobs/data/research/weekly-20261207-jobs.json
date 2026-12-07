@@ -1,0 +1,413 @@
+[
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Read full employer or employer-submitted current advertisement; cycle and exact deadline meaning retained.",
+    "id": "barcelona-iccub-senior-experimental-gravitational-waves-2027",
+    "institutionId": "university-barcelona",
+    "institutionName": "University of Barcelona / Institute of Cosmos Sciences",
+    "countryCode": "ES",
+    "city": "Barcelona",
+    "title": "Senior experimental position in Gravitational Waves",
+    "rank": [
+      "Distinguished Professor",
+      "Professor"
+    ],
+    "fields": [
+      "experimental gravitational waves",
+      "gravitational-wave instrumentation",
+      "Einstein Telescope"
+    ],
+    "scope": "adjacent",
+    "cycleEvidence": "Employer-submitted advertisement posted December 1, 2026 specifies January 31, 2027 full consideration.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-31",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://inspirehep.net/api/jobs/3235756",
+        "description": "Applications received by January 31, 2027 receive full consideration; no final cutoff stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "sourceUrls": [
+      "https://inspirehep.net/api/jobs/3235756",
+      "https://inspirehep.net/jobs/3235756",
+      "https://icc.ub.edu/node/1793683",
+      "https://somma.es/job/senior-experimental-position-in-gravitational-waves-at-iccub-university-of-barcelona/"
+    ],
+    "summary": "Senior faculty recruitment to lead experimental gravitational-wave instrumentation, especially the Einstein Telescope, and strengthen the institute’s Advanced Technology Unit.",
+    "notes": [
+      "Initially Distinguished Professor for up to two years, with transition to a professorship subject to the required accreditation.",
+      "Distinct from the catalogued ICREA 2027 hosting expression of interest.",
+      "Initial contact precedes any invitation to submit a CV and research statement.",
+      "January 31 is full consideration, not an asserted hard deadline."
+    ],
+    "institutionSources": []
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Read full employer or employer-submitted current advertisement; cycle and exact deadline meaning retained.",
+    "id": "florida-state-theoretical-hadronic-nuclear-2027",
+    "institutionId": "florida-state-university",
+    "institutionName": "Florida State University",
+    "countryCode": "US",
+    "city": "Tallahassee",
+    "title": "Tenure-Track Assistant Professor of Theoretical Hadronic Nuclear Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "theoretical hadronic physics",
+      "cold QCD",
+      "lattice QCD",
+      "Electron-Ion Collider",
+      "nuclear theory"
+    ],
+    "scope": "core",
+    "cycleEvidence": "Employer-submitted November 30, 2026 advertisement gives January 31, 2027 full consideration and anticipated August 2027 start.",
+    "startDate": "2027-08",
+    "deadlines": [
+      {
+        "date": "2027-01-31",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://inspirehep.net/api/jobs/3235252",
+        "description": "Applications submitted by January 31 receive full consideration; no explicit final cutoff stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "sourceUrls": [
+      "https://inspirehep.net/api/jobs/3235252",
+      "https://inspirehep.net/jobs/3235252"
+    ],
+    "summary": "Tenure-track hadronic/nuclear theory search emphasizing cold QCD, lattice calculations, AI/ML and opportunities at Jefferson Lab and the Electron-Ion Collider.",
+    "notes": [
+      "No exact deadline time, timezone or explicit until-filled policy stated."
+    ],
+    "institutionSources": [
+      {
+        "url": "https://physics.fsu.edu/",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Read full employer or employer-submitted current advertisement; cycle and exact deadline meaning retained.",
+    "id": "leiden-astronomy-assistant-professor-16948-2027",
+    "institutionId": "leiden-university",
+    "institutionName": "Leiden University",
+    "countryCode": "NL",
+    "city": "Leiden",
+    "title": "Assistant Professor position in Astronomy at Leiden Observatory",
+    "rank": [
+      "Assistant Professor",
+      "University Lecturer"
+    ],
+    "fields": [
+      "astronomy",
+      "astrophysics",
+      "cosmology",
+      "gravitational waves",
+      "astronomical instrumentation"
+    ],
+    "scope": "adjacent",
+    "cycleEvidence": "Current employer vacancy 16948 specifies December 13, 2026 application cutoff; employer-posted AAS advertisement published October 29, 2026.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2026-12-13",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/",
+        "description": "Employer says applications accepted through December 13, 2026; reference letters due by the same deadline. No exact time or timezone stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "sourceUrls": [
+      "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/",
+      "https://aas.org/jobregister/ad/50f1f8fa"
+    ],
+    "summary": "One or more astronomy faculty appointments covering observational, theoretical, computational and instrumentation research, including cosmology and gravitational-wave astrophysics.",
+    "notes": [
+      "Initial one-year faculty contract, intended to convert to permanent appointment after satisfactory performance.",
+      "Start date by agreement; this is a broad astronomy search, not a dedicated HEP vacancy."
+    ],
+    "institutionSources": []
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Read full employer or employer-submitted current advertisement; cycle and exact deadline meaning retained.",
+    "id": "maynooth-professor-astrophysics-cosmology-045263-2027",
+    "institutionId": "maynooth-university",
+    "institutionName": "Maynooth University",
+    "countryCode": "IE",
+    "city": "Maynooth",
+    "title": "Professor A – Observational Astrophysics or Cosmology",
+    "rank": [
+      "Professor"
+    ],
+    "fields": [
+      "observational astrophysics",
+      "cosmology",
+      "astronomical instrumentation",
+      "black holes",
+      "large-scale structure"
+    ],
+    "scope": "adjacent",
+    "cycleEvidence": "Employer-posted AAS advertisement published December 1, 2026; current official recruitment 045263 specifies February 7, 2027 closing date.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-02-07",
+        "time": "23:30",
+        "timezone": "Europe/Dublin",
+        "kind": "hard",
+        "sourceUrl": "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.display_form?p_applicant_no=&p_company=1&p_display_apply_ind=Y&p_display_in_irish=N&p_form_profile_detail=&p_internal_external=E&p_process_type=&p_recruitment_id=045263&p_refresh_search=Y",
+        "description": "Official vacancy and full job specification state 23:30 local Irish time; late or incomplete applications are not accepted."
+      }
+    ],
+    "openUntilFilled": false,
+    "sourceUrls": [
+      "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.display_form?p_applicant_no=&p_company=1&p_display_apply_ind=Y&p_display_in_irish=N&p_form_profile_detail=&p_internal_external=E&p_process_type=&p_recruitment_id=045263&p_refresh_search=Y",
+      "https://aas.org/jobregister/ad/87017bb4",
+      "https://www.maynoothuniversity.ie/human-resources/vacancies"
+    ],
+    "summary": "Permanent senior professorship providing research, teaching and academic leadership in observational astrophysics or cosmology through the Senior Academic Leadership Initiative.",
+    "notes": [
+      "SALI prioritizes highly qualified female candidates within its stated legal conditions; the full specification allows exceptional consideration of other protected or underrepresented applicants. Applicants should read those conditions.",
+      "Current employer reference is 045263; the department’s generic vacancy page links a stale 026601 advertisement and is not the current application source.",
+      "EURAXESS syndication displays conflicting midnight/expired metadata; the directly read current employer deadline controls."
+    ],
+    "institutionSources": [
+      {
+        "url": "https://www.maynoothuniversity.ie/human-resources/vacancies",
+        "kind": "recruitment",
+        "verified": true
+      },
+      {
+        "url": "https://www.maynoothuniversity.ie/theoretical-physics/vacancies",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "ustc-icts-theory-2027",
+    "institutionId": "ustc-hefei",
+    "institutionName": "University of Science and Technology of China",
+    "countryCode": "CN",
+    "city": "Hefei",
+    "title": "Tenure-track Assistant Professor — theoretical physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "particle phenomenology",
+      "quantum field theory",
+      "string theory",
+      "gravity",
+      "cosmology"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer-submitted advertisement published November 3, 2026; review begins April 1, 2027 for expected October 2027 appointments. Current PCFT recruitment page links this same call.",
+    "startDate": "2027-10-01",
+    "deadlines": [
+      {
+        "date": "2027-04-01",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://inspirehep.net/api/jobs/3221914",
+        "description": "Review begins and continues until positions are filled."
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "sourceUrls": [
+      "https://inspirehep.net/api/jobs/3221914",
+      "https://inspirehep.net/jobs/3221914",
+      "https://pcft.ustc.edu.cn/zpxx/list.htm"
+    ],
+    "summary": "Multiple tenure-track theory positions at ICTS and PCFT, emphasizing particle phenomenology.",
+    "notes": [
+      "At least three years of postdoctoral experience required by the detailed advertisement.",
+      "The PCFT overview calls April 1 a deadline; the linked detailed advertisement explicitly says review begins then and continues until filled.",
+      "This current call resolves the prior lead whose older ICTS page referred to April 2026."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; advertised 2026–2027 cycle, rank, workplace and deadline meaning checked.",
+    "institutionSources": [
+      {
+        "url": "https://pcft.ustc.edu.cn/zpxx/list.htm",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "hiroshima-particle-hadron-theory-2027",
+    "institutionId": "hiroshima-university",
+    "institutionName": "Hiroshima University",
+    "countryCode": "JP",
+    "city": "Higashihiroshima",
+    "title": "Tenure-track Associate Professor / Assistant Professor — particle and hadron theory",
+    "rank": [
+      "Associate Professor",
+      "Assistant Professor"
+    ],
+    "fields": [
+      "particle theory",
+      "hadron physics",
+      "nuclear theory"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer advertisement published September 28, 2026; November 13, 2026 application deadline and April 1, 2027 appointment.",
+    "startDate": "2027-04-01",
+    "deadlines": [
+      {
+        "date": "2026-11-13",
+        "time": "23:59",
+        "timezone": "Asia/Tokyo",
+        "kind": "hard",
+        "sourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816",
+        "description": "Application deadline stated in the full employer advertisement."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "sourceUrls": [
+      "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816"
+    ],
+    "summary": "One tenure-track faculty position in theoretical particle and hadron physics.",
+    "notes": [
+      "Appointment rank depends on assessment; successful tenure review leads to Associate Professor tenure.",
+      "Already past the advertised hard deadline when discovered; retain for the cycle archive."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; advertised 2026–2027 cycle, rank, workplace and deadline meaning checked.",
+    "institutionSources": []
+  },
+  {
+    "id": "tohoku-quantum-theory-2027",
+    "institutionId": "tohoku-university",
+    "institutionName": "Tohoku University",
+    "countryCode": "JP",
+    "city": "Sendai",
+    "title": "Professor / Associate Professor — quantum theoretical physics",
+    "rank": [
+      "Professor",
+      "Associate Professor"
+    ],
+    "fields": [
+      "quantum gravity",
+      "particle theory",
+      "cosmology",
+      "nuclear theory",
+      "quantum information"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Official advertisement published September 2, 2026; October 30, 2026 deadline for a June 2027 or later appointment.",
+    "startDate": "2027-06-01",
+    "deadlines": [
+      {
+        "date": "2026-10-30",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://www.phys.tohoku.ac.jp/news/post-5026/",
+        "description": "Application deadline stated in the full employer advertisement."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "sourceUrls": [
+      "https://www.phys.tohoku.ac.jp/news/post-5026/",
+      "https://academicjobsonline.org/ajo/jobs/32530"
+    ],
+    "summary": "Permanent broad theory position connecting quantum information and technology with particle, cosmological, nuclear or condensed-matter physics.",
+    "notes": [
+      "One position; no fixed employment term.",
+      "Japanese proficiency is not required on application, but developing it after appointment is expected.",
+      "Already past the advertised hard deadline when discovered; retain for the cycle archive."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; advertised 2026–2027 cycle, rank, workplace and deadline meaning checked.",
+    "institutionSources": []
+  },
+  {
+    "id": "kanazawa-high-energy-astrophysics-2027",
+    "institutionId": "kanazawa-university",
+    "institutionName": "Kanazawa University",
+    "countryCode": "JP",
+    "city": "Kanazawa",
+    "title": "Associate Professor — experimental high-energy astrophysics",
+    "rank": [
+      "Associate Professor"
+    ],
+    "fields": [
+      "experimental high-energy astrophysics",
+      "satellite instrumentation",
+      "semiconductor detectors"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer advertisement published July 8, 2026; August 20, 2026 deadline for an April 1, 2027 appointment.",
+    "startDate": "2027-04-01",
+    "deadlines": [
+      {
+        "date": "2026-08-20",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070542",
+        "description": "Application deadline stated in the full employer advertisement."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-07",
+    "sourceUrls": [
+      "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070542"
+    ],
+    "summary": "Permanent faculty search in high-energy astrophysics, satellite instrumentation and detector development.",
+    "notes": [
+      "Satellite-project and satellite-borne semiconductor imaging-detector development experience required.",
+      "Already past the advertised hard deadline; employer portal states applications are outside the recruitment period."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full employer advertisement read; advertised 2026–2027 cycle, rank, workplace and deadline meaning checked.",
+    "institutionSources": []
+  }
+]

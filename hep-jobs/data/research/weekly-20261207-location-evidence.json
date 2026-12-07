@@ -1,0 +1,156 @@
+{
+  "checkedOn": "2026-12-07",
+  "geonamesReadAt": "2026-12-07T10:06:07.630628+00:00",
+  "geonamesSourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+  "boardLocalityEvidence": [
+    {
+      "institutionId": "florida-state-university",
+      "url": "https://physics.fsu.edu/",
+      "checkedAt": "2026-12-07T10:10:51+00:00",
+      "evidence": "Official department address 77 Chieftan Way, Tallahassee, FL32306-4350."
+    },
+    {
+      "institutionId": "leiden-university",
+      "url": "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/",
+      "checkedAt": "2026-12-07T10:05:49+00:00",
+      "evidence": "Official vacancy16948 gives Standplaats: Leiden."
+    },
+    {
+      "institutionId": "maynooth-university",
+      "url": "https://www.maynoothuniversity.ie/human-resources/vacancies",
+      "checkedAt": "2026-12-07T10:06:45+00:00",
+      "evidence": "Official university HR page footer gives Maynooth,Co.Kildare,Ireland; AAS employer ad also gives same locality."
+    }
+  ],
+  "discoveryLocations": {
+    "ustc-hefei": {
+      "verification": "verified",
+      "checkedOn": "2026-12-07",
+      "latitude": 31.86389,
+      "longitude": 117.28083,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 1808722,
+      "matchedLocality": "Hefei",
+      "institutionSourceUrl": "https://gs.ustc.edu.cn/",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker; not a campus building. Locality verified from the official university or employer advertisement.",
+        "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+      ],
+      "profile": "university",
+      "profileSourceUrl": "https://gs.ustc.edu.cn/"
+    },
+    "hiroshima-university": {
+      "verification": "verified",
+      "checkedOn": "2026-12-07",
+      "latitude": 34.40861,
+      "longitude": 132.73682,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 11611627,
+      "matchedLocality": "Higashihiroshima",
+      "institutionSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker; not a campus building. Locality verified from the official university or employer advertisement.",
+        "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+      ],
+      "profile": "university",
+      "profileSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816"
+    },
+    "tohoku-university": {
+      "verification": "verified",
+      "checkedOn": "2026-12-07",
+      "latitude": 38.26667,
+      "longitude": 140.86667,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 2111149,
+      "matchedLocality": "Sendai",
+      "institutionSourceUrl": "https://www.phys.tohoku.ac.jp/news/post-5026/",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker; not a campus building. Locality verified from the official university or employer advertisement.",
+        "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+      ],
+      "profile": "university",
+      "profileSourceUrl": "https://www.phys.tohoku.ac.jp/news/post-5026/"
+    },
+    "kanazawa-university": {
+      "verification": "verified",
+      "checkedOn": "2026-12-07",
+      "latitude": 36.6,
+      "longitude": 136.61667,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 1860243,
+      "matchedLocality": "Kanazawa",
+      "institutionSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070542",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker; not a campus building. Locality verified from the official university or employer advertisement.",
+        "Institution type is descriptive; no US Carnegie-equivalent category is assigned."
+      ],
+      "profile": "university",
+      "profileSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070542"
+    }
+  },
+  "classificationEvidence": {
+    "url": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/02/2025-RAD-Public-Data-File.xlsx",
+    "checkedAt": "2026-12-07T10:11:05.294519+00:00",
+    "status": 200,
+    "bytes": 70263,
+    "sheet": "Data",
+    "row": 123,
+    "columns": {
+      "A123": 134097,
+      "B123": "Florida State University",
+      "C123": "Tallahassee",
+      "D123": "FL",
+      "E123": "Doctoral Universities: Very High Research Activity",
+      "F123": 328604000,
+      "G123": 355986000,
+      "H123": 414463000,
+      "I123": 366351000,
+      "J123": 391,
+      "K123": 417,
+      "L123": 473,
+      "M123": 427,
+      "N123": "Research 1: Very High Spending and Doctorate Production"
+    },
+    "institutionId": "florida-state-university",
+    "name": "Florida State University",
+    "classification": "R1",
+    "classificationYear": 2025,
+    "verification": "verified",
+    "unitId": 134097,
+    "evidence": "Official 2025 RAD workbook Data!B123 names Florida State University; A123 is UNITID134097; N123 is Research1: VeryHighSpendingandDoctorateProduction. ColumnN header explicitly identifies2025 designation.",
+    "failedAttempts": [
+      {
+        "url": "https://carnegieclassifications.acenet.edu/institution/florida-state-university/",
+        "checkedAt": "2026-12-07T10:10:16+00:00",
+        "outcome": "partial",
+        "summary": "Institution profile returned DataLoading shell; not used for classification."
+      },
+      {
+        "url": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/02/2025-RAD-Public-Data-File.xlsx",
+        "checkedAt": "2026-12-07T10:10:51+00:00",
+        "outcome": "failed",
+        "summary": "Default urllib useragent returned403; ordinary Mozilla useragent retry returned200."
+      }
+    ]
+  }
+}

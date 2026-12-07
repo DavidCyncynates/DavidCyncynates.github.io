@@ -7219,7 +7219,9 @@
     "id": "source-cf8cf2117c2a",
     "url": "https://inspirehep.net/api/jobs/3221914",
     "kind": "advertisement",
-    "institutionIds": [],
+    "institutionIds": [
+      "ustc-hefei"
+    ],
     "discoveredOn": "2026-11-16",
     "lastFullScan": null,
     "checkState": "source-discovered",
@@ -8314,5 +8316,427 @@
     "discoveredOn": "2026-11-30",
     "cadenceDays": 7,
     "lastFullScan": null
+  },
+  {
+    "id": "source-c79ef0e4444c",
+    "url": "https://aas.org/jobregister/ad/50f1f8fa",
+    "kind": "advertisement",
+    "institutionIds": [
+      "leiden-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-bfb03fd3ffd5",
+    "url": "https://aas.org/jobregister/ad/5e6acde2",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-facbcaed5541",
+    "url": "https://aas.org/jobregister/ad/87017bb4",
+    "kind": "advertisement",
+    "institutionIds": [
+      "maynooth-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-6b2885c4faf6",
+    "url": "https://academicjobsonline.org/ajo/Particle_Physics",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-ad6a33f567b6",
+    "url": "https://academicjobsonline.org/ajo/jobs",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-c5e9add163c2",
+    "url": "https://academicjobsonline.org/ajo/jobs/32530",
+    "kind": "advertisement",
+    "institutionIds": [
+      "tohoku-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-23f88f67b9cd",
+    "url": "https://academicjobsonline.org/ajo/jobs/33577",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-5ec00650aecd",
+    "url": "https://academicjobsonline.org/ajo?action=joblist&args=0-0-0-0--0-0---",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-554533620037",
+    "url": "https://agenciasertao.com/concursos/universidade-de-sao-paulo-edital-033-2026/",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-87fdb8752e5f",
+    "url": "https://careers.universiteitleiden.nl/job/Assistant-Professor-position-in-Astronomy-at-Leiden-Observatory/16948-nl_NL/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "leiden-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-ddbe872b74d2",
+    "url": "https://carnegieclassifications.acenet.edu/institution/florida-state-university/",
+    "kind": "classification",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-db65ea6a8bee",
+    "url": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/02/2025-RAD-Public-Data-File.xlsx",
+    "kind": "classification",
+    "institutionIds": [
+      "florida-state-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-57e2ab0c5d88",
+    "url": "https://euraxess.ec.europa.eu/jobs/483747",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-b686514297f4",
+    "url": "https://gs.ustc.edu.cn/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "ustc-hefei"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-8678d2cb76cd",
+    "url": "https://icc.ub.edu/node/1793683",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-barcelona"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-a98cb6f04a25",
+    "url": "https://inspirehep.net/api/jobs/3232925",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-2d23b34be3fa",
+    "url": "https://inspirehep.net/api/jobs/3234286",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-e0ae62148b69",
+    "url": "https://inspirehep.net/api/jobs/3235250",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-1fdd1f4f3e5d",
+    "url": "https://inspirehep.net/api/jobs/3235252",
+    "kind": "advertisement",
+    "institutionIds": [
+      "florida-state-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-5fef8af5fff3",
+    "url": "https://inspirehep.net/api/jobs/3235756",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-barcelona"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-042af0f30b21",
+    "url": "https://inspirehep.net/api/jobs/3235759",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-b09cba17d77f",
+    "url": "https://inspirehep.net/api/jobs/?sort=mostrecent&size=100",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-acc8a6c011e6",
+    "url": "https://inspirehep.net/jobs/3221914",
+    "kind": "advertisement",
+    "institutionIds": [
+      "ustc-hefei"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-f0cc813619dd",
+    "url": "https://inspirehep.net/jobs/3235252",
+    "kind": "advertisement",
+    "institutionIds": [
+      "florida-state-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-e3c5f31d0616",
+    "url": "https://inspirehep.net/jobs/3235756",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-barcelona"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-a58d6f61a0df",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070542",
+    "kind": "advertisement",
+    "institutionIds": [
+      "kanazawa-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-b9a4bcc60bf3",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126091816",
+    "kind": "advertisement",
+    "institutionIds": [
+      "hiroshima-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-155f7170ecf5",
+    "url": "https://my.corehr.com/pls/nuimrecruit/erq_jobspec_version_4.display_form?p_applicant_no=&p_company=1&p_display_apply_ind=Y&p_display_in_irish=N&p_form_profile_detail=&p_internal_external=E&p_process_type=&p_recruitment_id=045263&p_refresh_search=Y",
+    "kind": "advertisement",
+    "institutionIds": [
+      "maynooth-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-0f696514dba4",
+    "url": "https://pcft.ustc.edu.cn/zpxx/list.htm",
+    "kind": "advertisement",
+    "institutionIds": [
+      "ustc-hefei"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-bd4c80cd09c9",
+    "url": "https://physics.fsu.edu/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "florida-state-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-c694d24a3e4b",
+    "url": "https://somma.es/job/senior-experimental-position-in-gravitational-waves-at-iccub-university-of-barcelona/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-barcelona"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-0c98867c82e6",
+    "url": "https://uspdigital.usp.br/gr/admissao?arquivo=CC-TT-3809-2",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-74667d742f8e",
+    "url": "https://uspdigital.usp.br/gr/admissao?concurso=CC-TT-3809&inscricao=1",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-662bd032f2a0",
+    "url": "https://www.dev.desarrolloweb.ipn.mx/assets/files/esfm/docs/oposicion/convocatoria-esfm-001-p-2027-2.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-f03a5b2e3a78",
+    "url": "https://www.jaxa.jp/about/employ/pdf/edu_20261204_01.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-f2a8aa823333",
+    "url": "https://www.maynoothuniversity.ie/human-resources/vacancies",
+    "kind": "advertisement",
+    "institutionIds": [
+      "maynooth-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-e60fd45f139a",
+    "url": "https://www.maynoothuniversity.ie/theoretical-physics/vacancies",
+    "kind": "advertisement",
+    "institutionIds": [
+      "maynooth-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
+  },
+  {
+    "id": "source-be48dda41f2a",
+    "url": "https://www.phys.tohoku.ac.jp/news/post-5026/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "tohoku-university"
+    ],
+    "discoveredOn": "2026-12-07",
+    "lastFullScan": null,
+    "checkState": "source-discovered",
+    "cadenceDays": 7
   }
 ]
