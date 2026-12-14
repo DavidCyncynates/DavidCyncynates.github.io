@@ -1,0 +1,43 @@
+{
+  "checkedOn": "2026-12-14",
+  "coverage": "Completed partial source sweep, not an exhaustive global survey.",
+  "requiredSourcesAttempted": 203,
+  "rotatingSourcesAttempted": 180,
+  "additionalRetrySourcesAttempted": 90,
+  "sourceAttempts": 564,
+  "uniqueSourcesAttempted": 529,
+  "outcomes": {
+    "partial": 335,
+    "failed": 226,
+    "complete": 3
+  },
+  "newVerifiedSearches": 11,
+  "newInstitutionLocations": 10,
+  "totalCatalogJobs": 171,
+  "unchangedPriorJobs": 160,
+  "institutionReviews": {
+    "partial": 107,
+    "blocked": 12,
+    "complete": 3
+  },
+  "newJobIds": [
+    "ucsc-experimental-particle-jpf02144-2027",
+    "nebraska-lincoln-experimental-hep-2027",
+    "george-washington-teaching-physics-2027",
+    "csun-astrophysics-2738-2027",
+    "swarthmore-visiting-physics-astronomy-2027",
+    "marietta-blau-cms-academy-scientist-2027",
+    "kek-accl26-6-2027",
+    "cyprus-observational-astrophysics-2027",
+    "asiaa-faculty-2027",
+    "liege-extreme-density-astrophysics-pa270302",
+    "unsw-physics-544651-2027"
+  ],
+  "limitations": [
+    "Many recruitment sites still return login pages, JavaScript shells, CAPTCHA, HTTP blocks or network failures. Failed attempts never close a vacancy or erase previous facts.",
+    "Only the explicitly bounded UVic, IPMU and UWC vacancy lists were completely screened; most sources remain partial.",
+    "Unresolved IHEP, NCRA, USP and other leads remain outside the verified map.",
+    "Rumor-directory review concerns cycle/activity/link metadata only; no personal rumors or candidate names were copied.",
+    "No interactive browser was available for a live visual check. Catalog render, map data, date/filter/clustering rules and existing browser-rules tests are checked before publication."
+  ]
+}

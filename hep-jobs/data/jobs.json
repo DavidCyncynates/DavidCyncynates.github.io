@@ -1,5 +1,103 @@
 [
   {
+    "id": "asiaa-faculty-2027",
+    "institutionId": "academia-sinica-asiaa",
+    "institutionName": "Academia Sinica — Institute of Astronomy and Astrophysics",
+    "countryCode": "TW",
+    "city": "Taipei",
+    "title": "Faculty Positions in Observation, Theory, or Instrumentation",
+    "rank": [
+      "Assistant Research Fellow",
+      "Associate Research Fellow",
+      "Research Fellow"
+    ],
+    "fields": [
+      "astrophysics",
+      "cosmology",
+      "astronomical instrumentation"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "December 2026 employer and employer-authored AAS recruitment announcement with January 15, 2027 full-consideration date.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "Asia/Taipei",
+        "kind": "priority",
+        "sourceUrl": "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438",
+        "description": "Applications completed by this date in Taiwan time receive full consideration; body does not state a hard closure.",
+        "cutoffAt": "2027-01-15T16:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438",
+      "https://aas.org/jobregister/ad/e81809cf"
+    ],
+    "summary": "Faculty search spanning observational and theoretical astrophysics, cosmology, compact objects and astronomical instrumentation.",
+    "notes": [
+      "AAS states two positions; the employer seeks assistant, associate and full research fellows.",
+      "Instrumentation expertise is especially encouraged.",
+      "Employer heading says Closing Date, while detailed application instructions specify full consideration; treated as priority rather than definite closure."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Full employer advertisement and AAS employer advertisement read; detailed deadline semantics and Taipei address checked.",
+    "fieldTags": [
+      "cosmology",
+      "astrophysics",
+      "instrumentation"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "Asia/Taipei",
+        "kind": "priority",
+        "sourceUrl": "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438",
+        "description": "Applications completed by this date in Taiwan time receive full consideration; body does not state a hard closure.",
+        "cutoffAt": "2027-01-15T16:00:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": false,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 25.05306,
+      "longitude": 121.52639,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 1668341,
+      "matchedLocality": "Taipei",
+      "institutionSourceUrl": "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker; not a campus building. Locality checked in the employer advertisement.",
+        "Institution type is descriptive; no US Carnegie-equivalent designation is assigned."
+      ],
+      "profile": "research-institute",
+      "profileSourceUrl": "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438"
+    },
+    "sourceIds": [
+      "source-2c0ee028445c",
+      "source-66c65c9ca632"
+    ]
+  },
+  {
     "id": "academia-sinica-iop-faculty-2026",
     "institutionId": "academia-sinica-iop",
     "institutionName": "Academia Sinica, Institute of Physics",
@@ -67,7 +165,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -141,7 +239,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -228,7 +326,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -306,7 +404,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -378,7 +476,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -402,6 +500,94 @@
     },
     "sourceIds": [
       "source-fd1cfe6a551b"
+    ]
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "csun-astrophysics-2738-2027",
+    "institutionId": "california-state-northridge",
+    "institutionName": "California State University, Northridge",
+    "countryCode": "US",
+    "city": "Northridge",
+    "title": "Assistant Professor of Astrophysics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "astrophysics",
+      "physics teaching"
+    ],
+    "scope": "adjacent",
+    "cycleEvidence": "Employer advertisement #27-38 posted December 9, 2026 specifies January 15, 2027 preferred applications.",
+    "startDate": "2027-08-19",
+    "deadlines": [
+      {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738",
+        "description": "Preferred application deadline; later applications may be considered as needed, and the position remains open until filled.",
+        "cutoffAt": "2027-01-16T12:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738",
+      "https://aas.org/jobregister/ad/7bae1a14"
+    ],
+    "summary": "Tenure-track astrophysics position combining an independent funded research programme with undergraduate and graduate teaching.",
+    "notes": [
+      "Appointment is subject to budgetary approval."
+    ],
+    "fieldTags": [
+      "astrophysics"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738",
+        "description": "Preferred application deadline; later applications may be considered as needed, and the position remains open until filled.",
+        "cutoffAt": "2027-01-16T12:00:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": true,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 34.22834,
+      "longitude": -118.53675,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 5377985,
+      "matchedLocality": "Northridge",
+      "institutionSourceUrl": "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+      ]
+    },
+    "sourceIds": [
+      "source-5d2da03c9448",
+      "source-7b75e6cb28cb"
     ]
   },
   {
@@ -469,7 +655,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -557,7 +743,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -653,7 +839,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -762,7 +948,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -848,7 +1034,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -946,7 +1132,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1036,7 +1222,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1137,7 +1323,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1242,7 +1428,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1342,7 +1528,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1431,7 +1617,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1460,6 +1646,95 @@
       "source-9b95b752b436",
       "source-9dece7c05f96",
       "source-2adf0c3441b2"
+    ]
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "george-washington-teaching-physics-2027",
+    "institutionId": "george-washington-university",
+    "institutionName": "George Washington University",
+    "countryCode": "US",
+    "city": "Washington",
+    "title": "Teaching Assistant Professor of Physics",
+    "rank": [
+      "Teaching Assistant Professor"
+    ],
+    "fields": [
+      "physics teaching",
+      "broad physics"
+    ],
+    "scope": "broad-physics",
+    "cycleEvidence": "Current employer call and INSPIRE posting dated December 8, 2026 specify February 1, 2027 review.",
+    "startDate": "2027-08-01",
+    "deadlines": [
+      {
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://www.gwu.jobs/postings/130027",
+        "description": "Review begins February 1 and continues until filled.",
+        "cutoffAt": "2027-02-02T12:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://www.gwu.jobs/postings/130027",
+      "https://inspirehep.net/api/jobs/3239389"
+    ],
+    "summary": "Renewable non-tenure teaching faculty role in physics, with three courses each semester.",
+    "notes": [
+      "Initial appointment runs through May 31, 2030.",
+      "The advertisement explicitly states that there are no research expectations; this is a broad teaching opportunity, not a HEP research position."
+    ],
+    "fieldTags": [
+      "broad-physics"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://www.gwu.jobs/postings/130027",
+        "description": "Review begins February 1 and continues until filled.",
+        "cutoffAt": "2027-02-02T12:00:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": true,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 38.89511,
+      "longitude": -77.03637,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 4140963,
+      "matchedLocality": "Washington",
+      "institutionSourceUrl": "https://www.gwu.jobs/postings/130027",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+      ]
+    },
+    "sourceIds": [
+      "source-49ab12f4730a",
+      "source-49759308f2bc"
     ]
   },
   {
@@ -1523,7 +1798,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1609,7 +1884,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1696,7 +1971,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -1767,7 +2042,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -1824,7 +2099,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -1882,7 +2157,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -1958,7 +2233,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2049,7 +2324,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2139,7 +2414,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2230,7 +2505,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2322,7 +2597,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2421,7 +2696,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2489,7 +2764,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2589,7 +2864,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2694,7 +2969,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2794,7 +3069,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2873,23 +3148,15 @@
       "astrophysics"
     ],
     "snapshotState": {
-      "status": "upcoming",
+      "status": "deadline-passed",
       "reviewRequired": false,
-      "defaultEligible": true,
-      "nextMilestone": {
-        "date": "2026-12-09",
-        "time": "12:00",
-        "timezone": "Asia/Tokyo",
-        "kind": "hard",
-        "sourceUrl": "https://www.jaxa.jp/about/employ/pdf/edu_20261008_02.pdf",
-        "description": "Receipt of complete application by the stated date at noon Japan time.",
-        "cutoffAt": "2026-12-09T03:00:00+00:00"
-      },
-      "urgency": "red",
+      "defaultEligible": false,
+      "nextMilestone": null,
+      "urgency": "neutral",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -2969,23 +3236,15 @@
       "instrumentation"
     ],
     "snapshotState": {
-      "status": "upcoming",
+      "status": "deadline-passed",
       "reviewRequired": false,
-      "defaultEligible": true,
-      "nextMilestone": {
-        "date": "2026-12-09",
-        "time": "12:00",
-        "timezone": "Asia/Tokyo",
-        "kind": "hard",
-        "sourceUrl": "https://www.jaxa.jp/about/employ/pdf/edu_20261008_01.pdf",
-        "description": "Receipt of complete application by the stated date at noon Japan time.",
-        "cutoffAt": "2026-12-09T03:00:00+00:00"
-      },
-      "urgency": "red",
+      "defaultEligible": false,
+      "nextMilestone": null,
+      "urgency": "neutral",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3070,7 +3329,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3146,7 +3405,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -3224,11 +3483,11 @@
         "description": "Review begins on this date and continues until filled.",
         "cutoffAt": "2026-12-17T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3313,7 +3572,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3396,7 +3655,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3420,6 +3679,97 @@
     },
     "sourceIds": [
       "source-636e70feba32"
+    ]
+  },
+  {
+    "id": "kek-accl26-6-2027",
+    "institutionId": "kek-tsukuba",
+    "institutionName": "KEK — Tsukuba campus",
+    "countryCode": "JP",
+    "city": "Tsukuba",
+    "title": "Assistant Professor — high-gradient RF accelerator structures (ACCL26-6)",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "accelerator physics",
+      "instrumentation"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer advertisement released December 3, 2026 for recruitment closing January 27, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-27",
+        "time": "12:00",
+        "timezone": "Asia/Tokyo",
+        "kind": "hard",
+        "sourceUrl": "https://www.kek.jp/wp-content/uploads/2026/12/accl26-6e-5.pdf",
+        "description": "Applications must reach KEK before noon JST.",
+        "cutoffAt": "2027-01-27T03:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://www.kek.jp/en/career/accl26-6e",
+      "https://www.kek.jp/wp-content/uploads/2026/12/accl26-6e-5.pdf"
+    ],
+    "summary": "Permanent faculty research in high-gradient normal-conducting RF structures for electron accelerators, with accelerator operation and future-technology development.",
+    "notes": [
+      "One position; no term limit until age 63.",
+      "Workplace is Tsukuba; the advertisement permits a later transfer to Tokai."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Full employer HTML and two-page official PDF read; job number, permanent status, locality and hard deadline verified.",
+    "fieldTags": [
+      "instrumentation"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-01-27",
+        "time": "12:00",
+        "timezone": "Asia/Tokyo",
+        "kind": "hard",
+        "sourceUrl": "https://www.kek.jp/wp-content/uploads/2026/12/accl26-6e-5.pdf",
+        "description": "Applications must reach KEK before noon JST.",
+        "cutoffAt": "2027-01-27T03:00:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": false,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-10-28",
+      "latitude": 36.08333,
+      "longitude": 140.11667,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 2110681,
+      "matchedLocality": "Tsukuba",
+      "institutionSourceUrl": "https://www.kek.jp/en/career/accl-26-5e",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker, not a verified building entrance; locality corroborated by employer advertisement."
+      ],
+      "profile": "research-institute",
+      "profileSourceUrl": "https://www.kek.jp/en/career/accl-26-5e"
+    },
+    "sourceIds": [
+      "source-37baa4327a75",
+      "source-481ea35755b9"
     ]
   },
   {
@@ -3466,23 +3816,15 @@
     "verificationBasis": "Current employer advertisement read directly or via employer-submitted INSPIRE record; deadline semantics checked against advertisement text.",
     "fieldTags": [],
     "snapshotState": {
-      "status": "upcoming",
+      "status": "deadline-passed",
       "reviewRequired": false,
-      "defaultEligible": true,
-      "nextMilestone": {
-        "date": "2026-12-09",
-        "time": "12:00",
-        "timezone": "Asia/Tokyo",
-        "kind": "hard",
-        "sourceUrl": "https://www.kek.jp/en/career/accl-26-5e",
-        "description": "Official closing date at noon JST.",
-        "cutoffAt": "2026-12-09T03:00:00+00:00"
-      },
-      "urgency": "red",
+      "defaultEligible": false,
+      "nextMilestone": null,
+      "urgency": "neutral",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3563,7 +3905,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3652,7 +3994,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -3734,7 +4076,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3819,7 +4161,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3913,7 +4255,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -3997,7 +4339,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4093,7 +4435,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4188,7 +4530,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4293,7 +4635,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4384,7 +4726,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4471,7 +4813,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4576,7 +4918,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4684,7 +5026,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4708,6 +5050,103 @@
     },
     "sourceIds": [
       "source-3a195e767849"
+    ]
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "marietta-blau-cms-academy-scientist-2027",
+    "institutionId": "marietta-blau-institute",
+    "institutionName": "Marietta Blau Institute for Particle Physics, Austrian Academy of Sciences",
+    "countryCode": "AT",
+    "city": "Vienna",
+    "title": "Academy Scientist in the CMS Group",
+    "rank": [
+      "Academy Scientist"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "CMS",
+      "silicon tracking",
+      "particle detector instrumentation"
+    ],
+    "scope": "core",
+    "cycleEvidence": "Employer posting dated December 10, 2026 and current INSPIRE record specify applications through January 31, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-31",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+        "description": "Employer says applications are open until January 31, 2027; applications are considered until the position is filled. Late submissions are not explicitly authorized.",
+        "cutoffAt": "2027-02-01T12:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+      "https://oeawnr.onlyfy.jobs/en/job/rp6ywzje",
+      "https://inspirehep.net/api/jobs/3241191"
+    ],
+    "summary": "Five-year independent research appointment in CMS tracking and detector performance, with a possible tenure-assessment route.",
+    "notes": [
+      "Included as an independent research-track opportunity: the candidate develops a research programme, seeks external funding and supervises students.",
+      "Tenure assessment may be requested in consultation with institute management; permanent employment is not guaranteed.",
+      "The January 31 application closing date is retained separately from continued consideration until filled."
+    ],
+    "fieldTags": [
+      "experiment",
+      "instrumentation"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-01-31",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+        "description": "Employer says applications are open until January 31, 2027; applications are considered until the position is filled. Late submissions are not explicitly authorized.",
+        "cutoffAt": "2027-02-01T12:00:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": true,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 48.20849,
+      "longitude": 16.37208,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 2761369,
+      "matchedLocality": "Vienna",
+      "institutionSourceUrl": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+      ],
+      "profile": "research-institute",
+      "profileSourceUrl": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en"
+    },
+    "sourceIds": [
+      "source-9ea21eb5c79f",
+      "source-7fe164f17165",
+      "source-4ad439b3e503"
     ]
   },
   {
@@ -4786,23 +5225,15 @@
       "gravity"
     ],
     "snapshotState": {
-      "status": "upcoming",
+      "status": "deadline-passed",
       "reviewRequired": false,
-      "defaultEligible": true,
-      "nextMilestone": {
-        "date": "2026-12-06",
-        "time": null,
-        "timezone": null,
-        "kind": "hard",
-        "sourceUrl": "https://www.muni.cz/en/about-us/careers/vacancies/81894",
-        "description": "The official ad requires online submission by December 6, 2026; no clock time or timezone is stated.",
-        "cutoffAt": "2026-12-07T12:00:00+00:00"
-      },
-      "urgency": "red",
+      "defaultEligible": false,
+      "nextMilestone": null,
+      "urgency": "neutral",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "sourceIds": [
       "source-67a4a5792f2c"
@@ -4873,7 +5304,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -4971,7 +5402,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -5061,7 +5492,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -5157,7 +5588,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -5238,7 +5669,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -5324,7 +5755,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": 25.05306,
@@ -5418,7 +5849,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": 24.80361,
@@ -5513,7 +5944,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -5599,7 +6030,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -5688,7 +6119,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -5782,7 +6213,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -5880,7 +6311,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -5968,7 +6399,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6057,7 +6488,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6141,7 +6572,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6236,20 +6667,12 @@
       "status": "review-or-priority-date-passed",
       "reviewRequired": false,
       "defaultEligible": true,
-      "nextMilestone": {
-        "date": "2026-12-10",
-        "time": null,
-        "timezone": null,
-        "kind": "priority",
-        "sourceUrl": "https://academicjobsonline.org/ajo/jobs/33162",
-        "description": "Full-consideration date for all materials, including reference letters.",
-        "cutoffAt": "2026-12-11T12:00:00+00:00"
-      },
-      "urgency": "red",
+      "nextMilestone": null,
+      "urgency": "neutral",
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6344,7 +6767,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6432,7 +6855,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6526,11 +6949,11 @@
         "description": "Official metadata gives December 17 at 23:59; Article 3 requires PICA submission by the peremptory cutoff. Timezone not stated.",
         "cutoffAt": "2026-12-18T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6625,7 +7048,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6707,7 +7130,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6788,7 +7211,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6875,7 +7298,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -6978,11 +7401,11 @@
         "description": "Current employer-submitted advertisement explicitly says Deadline: December 15 2026 at 11:59 PM Eastern Time.",
         "cutoffAt": "2026-12-16T04:59:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7012,6 +7435,98 @@
       "source-140c081397cc",
       "source-5c9cd621f858",
       "source-5a5fa3a1e80f"
+    ]
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "swarthmore-visiting-physics-astronomy-2027",
+    "institutionId": "swarthmore-college",
+    "institutionName": "Swarthmore College",
+    "countryCode": "US",
+    "city": "Swarthmore",
+    "title": "Visiting Assistant Professor of Physics and Astronomy (two years)",
+    "rank": [
+      "Visiting Assistant Professor"
+    ],
+    "fields": [
+      "broad physics",
+      "astronomy",
+      "physics teaching"
+    ],
+    "scope": "broad-physics",
+    "cycleEvidence": "Employer-submitted call opened December 5, 2026 and lists February 1, 2027 full consideration.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://aas.org/jobregister/ad/c5cf967e",
+        "description": "Full consideration; later applications may be considered until the position is filled.",
+        "cutoffAt": "2027-02-02T12:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/c5cf967e",
+      "https://apply.interfolio.com/198254"
+    ],
+    "summary": "Two-year visiting faculty appointment open to any physics or astronomy area, beginning in fall 2027.",
+    "notes": [
+      "Four courses per year; research engagement with undergraduates encouraged.",
+      "AAS lists the two-year duration as not extendable.",
+      "Interfolio returned only a JavaScript shell; verified details come from the full employer-submitted AAS advertisement."
+    ],
+    "fieldTags": [
+      "astrophysics",
+      "broad-physics"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://aas.org/jobregister/ad/c5cf967e",
+        "description": "Full consideration; later applications may be considered until the position is filled.",
+        "cutoffAt": "2027-02-02T12:00:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": true,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 39.90206,
+      "longitude": -75.34991,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities5000.zip",
+      "sourceDataset": "GeoNames cities5000",
+      "geonameId": 4561628,
+      "matchedLocality": "Swarthmore",
+      "institutionSourceUrl": "https://aas.org/jobregister/ad/c5cf967e",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+      ]
+    },
+    "sourceIds": [
+      "source-4d60f836977c",
+      "source-236244664e4d"
     ]
   },
   {
@@ -7088,7 +7603,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7177,7 +7692,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7261,7 +7776,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7353,11 +7868,11 @@
         "description": "Full consideration by December 15; search remains open until filled.",
         "cutoffAt": "2026-12-16T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7457,7 +7972,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7548,11 +8063,11 @@
         "description": "Explicit application closing/receipt date.",
         "cutoffAt": "2027-01-13T12:00:00+00:00"
       },
-      "urgency": "blue",
+      "urgency": "amber",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7648,7 +8163,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7734,7 +8249,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7827,7 +8342,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -7919,7 +8434,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8015,7 +8530,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8104,7 +8619,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8198,11 +8713,11 @@
         "description": "Full consideration; search explicitly remains open until filled.",
         "cutoffAt": "2026-12-21T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8284,7 +8799,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8381,7 +8896,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8466,7 +8981,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8554,7 +9069,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8646,7 +9161,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8739,7 +9254,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8831,7 +9346,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -8933,7 +9448,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9021,7 +9536,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9112,11 +9627,11 @@
         "description": "Explicit application closing/receipt date; no numeric time or timezone stated.",
         "cutoffAt": "2026-12-16T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9203,7 +9718,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": 39.25642,
@@ -9295,7 +9810,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": 39.25642,
@@ -9380,7 +9895,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9458,7 +9973,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9545,7 +10060,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9570,6 +10085,109 @@
     "sourceIds": [
       "source-61e94cfd9b5d",
       "source-b28ccc1834da"
+    ]
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "ucsc-experimental-particle-jpf02144-2027",
+    "institutionId": "uc-santa-cruz",
+    "institutionName": "University of California, Santa Cruz",
+    "countryCode": "US",
+    "city": "Santa Cruz",
+    "title": "Assistant Professor of Experimental Particle Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "particle astrophysics",
+      "particle detector instrumentation"
+    ],
+    "scope": "core",
+    "cycleEvidence": "Employer recruitment opened December 4, 2026, with January 18, 2027 initial review and June 30, 2027 final cutoff.",
+    "startDate": "2027-07-01",
+    "deadlines": [
+      {
+        "date": "2027-01-18",
+        "time": "23:59",
+        "timezone": "America/Los_Angeles",
+        "kind": "review-start",
+        "sourceUrl": "https://recruit.ucsc.edu/JPF02144",
+        "description": "Next review and full consideration; later applications considered only if the position remains unfilled.",
+        "cutoffAt": "2027-01-19T07:59:00+00:00"
+      },
+      {
+        "date": "2027-06-30",
+        "time": "23:59",
+        "timezone": "America/Los_Angeles",
+        "kind": "hard",
+        "sourceUrl": "https://recruit.ucsc.edu/JPF02144",
+        "description": "Final application cutoff stated by the employer.",
+        "cutoffAt": "2027-07-01T06:59:00+00:00"
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://recruit.ucsc.edu/JPF02144",
+      "https://aas.org/jobregister/ad/15642220",
+      "https://inspirehep.net/api/jobs/3239379"
+    ],
+    "summary": "Tenure-track experimental particle search connected to the Santa Cruz Institute for Particle Physics.",
+    "notes": [
+      "The final application cutoff remains active even though consideration after the initial review is conditional on the position remaining unfilled."
+    ],
+    "fieldTags": [
+      "experiment",
+      "astroparticle",
+      "astrophysics",
+      "instrumentation"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-01-18",
+        "time": "23:59",
+        "timezone": "America/Los_Angeles",
+        "kind": "review-start",
+        "sourceUrl": "https://recruit.ucsc.edu/JPF02144",
+        "description": "Next review and full consideration; later applications considered only if the position remains unfilled.",
+        "cutoffAt": "2027-01-19T07:59:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": false,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 36.97412,
+      "longitude": -122.0308,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 5393052,
+      "matchedLocality": "Santa Cruz",
+      "institutionSourceUrl": "https://recruit.ucsc.edu/JPF02144",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+      ]
+    },
+    "sourceIds": [
+      "source-1c169ee10bd0",
+      "source-23a161132ed8",
+      "source-82c125b9708a"
     ]
   },
   {
@@ -9635,11 +10253,11 @@
         "description": "Employer portal closing date; no exact time or timezone stated.",
         "cutoffAt": "2027-01-11T12:00:00+00:00"
       },
-      "urgency": "blue",
+      "urgency": "amber",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9726,7 +10344,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9815,7 +10433,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -9904,7 +10522,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10002,11 +10620,11 @@
         "description": "Review begins; applications continue until filled.",
         "cutoffAt": "2026-12-19T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10096,7 +10714,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10186,7 +10804,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10214,6 +10832,98 @@
       "source-f3071427e999",
       "source-7e8fd4f50f65",
       "source-c126bd8cca0f"
+    ]
+  },
+  {
+    "id": "cyprus-observational-astrophysics-2027",
+    "institutionId": "university-of-cyprus",
+    "institutionName": "University of Cyprus",
+    "countryCode": "CY",
+    "city": "Nicosia",
+    "title": "Lecturer / Assistant Professor in Observational Astrophysics and Astronomy",
+    "rank": [
+      "Lecturer",
+      "Assistant Professor"
+    ],
+    "fields": [
+      "observational astrophysics",
+      "astronomy"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer-submitted advertisement published December 9, 2026 with February 12, 2027 closing date.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-02-12",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://inspirehep.net/api/jobs/3240063",
+        "description": "Employer-authored advertisement gives the application closing date; no time or timezone stated.",
+        "cutoffAt": "2027-02-13T12:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://inspirehep.net/api/jobs/3240063",
+      "https://www.ucy.ac.cy/hr/wp-content/uploads/sites/253/2026/11/FYS_-L-or-AP_ENG-observational-astrophysics-03112026.pdf"
+    ],
+    "summary": "One tenure-track appointment in observational astrophysics and astronomy.",
+    "notes": [
+      "The employer PDF returned HTTP 403; the full employer-submitted INSPIRE description was readable."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Full employer-submitted INSPIRE API advertisement read; tenure-track rank, Nicosia location and February 12 hard deadline stated.",
+    "fieldTags": [
+      "astrophysics"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-02-12",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://inspirehep.net/api/jobs/3240063",
+        "description": "Employer-authored advertisement gives the application closing date; no time or timezone stated.",
+        "cutoffAt": "2027-02-13T12:00:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": true,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 35.17284,
+      "longitude": 33.35397,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 146268,
+      "matchedLocality": "Nicosia",
+      "institutionSourceUrl": "https://inspirehep.net/api/jobs/3240063",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker; not a campus building. Locality checked in the employer advertisement.",
+        "Institution type is descriptive; no US Carnegie-equivalent designation is assigned."
+      ],
+      "profile": "university",
+      "profileSourceUrl": "https://inspirehep.net/api/jobs/3240063"
+    },
+    "sourceIds": [
+      "source-f4d3688ba31b",
+      "source-f7898e8d2b69"
     ]
   },
   {
@@ -10265,23 +10975,15 @@
       "instrumentation"
     ],
     "snapshotState": {
-      "status": "upcoming",
+      "status": "review-or-priority-date-passed",
       "reviewRequired": false,
       "defaultEligible": true,
-      "nextMilestone": {
-        "date": "2026-12-11",
-        "time": null,
-        "timezone": null,
-        "kind": "review-start",
-        "sourceUrl": "https://explore.jobs.ufl.edu/en-us/job/541742/assistant-professor-for-astronomical-instrumentation",
-        "description": "Application review begins December 11, 2026 and continues until the position is filled.",
-        "cutoffAt": "2026-12-12T12:00:00+00:00"
-      },
-      "urgency": "red",
-      "hasPastPriorityOrReviewDate": false,
+      "nextMilestone": null,
+      "urgency": "neutral",
+      "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10365,7 +11067,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10457,7 +11159,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10563,11 +11265,11 @@
         "description": "Full consideration for complete applications submitted by this date; later applications may be considered.",
         "cutoffAt": "2026-12-21T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10661,11 +11363,11 @@
         "description": "Official UNIGE posting closes December 17, 2026 at 23:59, Geneva time.",
         "cutoffAt": "2026-12-17T22:59:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10755,7 +11457,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10837,7 +11539,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -10922,7 +11624,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11008,7 +11710,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11093,7 +11795,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11181,7 +11883,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11209,6 +11911,192 @@
       "source-da6ed0d0c8b1",
       "source-511ed0f051df",
       "source-7bf52b9703d7"
+    ]
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "nebraska-lincoln-experimental-hep-2027",
+    "institutionId": "university-nebraska-lincoln",
+    "institutionName": "University of Nebraska–Lincoln",
+    "countryCode": "US",
+    "city": "Lincoln",
+    "title": "Assistant Professor of Experimental High Energy Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "experimental high-energy physics",
+      "CMS",
+      "particle detector instrumentation"
+    ],
+    "scope": "core",
+    "cycleEvidence": "Employer advertisement F_260168 posted December 7, 2026; review begins January 11, 2027.",
+    "startDate": "2027-08-16",
+    "deadlines": [
+      {
+        "date": "2027-01-11",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://employment.unl.edu/postings/103676",
+        "description": "Review begins; applications received by this date receive full consideration, with search continuing until filled.",
+        "cutoffAt": "2027-01-12T12:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://employment.unl.edu/postings/103676",
+      "https://inspirehep.net/api/jobs/3239403"
+    ],
+    "summary": "Tenure-track experimental HEP search for leadership in CMS measurements, detector operations and upgrades.",
+    "notes": [
+      "Employer requires a physics PhD and at least two years of postdoctoral collider-experiment experience."
+    ],
+    "fieldTags": [
+      "experiment",
+      "instrumentation"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-01-11",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://employment.unl.edu/postings/103676",
+        "description": "Review begins; applications received by this date receive full consideration, with search continuing until filled.",
+        "cutoffAt": "2027-01-12T12:00:00+00:00"
+      },
+      "urgency": "amber",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": true,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 40.8,
+      "longitude": -96.66696,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 5072006,
+      "matchedLocality": "Lincoln",
+      "institutionSourceUrl": "https://employment.unl.edu/postings/103676",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+      ]
+    },
+    "sourceIds": [
+      "source-d4389945a20f",
+      "source-b9c65bf8d8ab"
+    ]
+  },
+  {
+    "id": "unsw-physics-544651-2027",
+    "institutionId": "unsw-sydney",
+    "institutionName": "University of New South Wales — Sydney",
+    "countryCode": "AU",
+    "city": "Sydney",
+    "title": "Lecturer / Senior Lecturer in Physics (544651)",
+    "rank": [
+      "Lecturer",
+      "Senior Lecturer"
+    ],
+    "fields": [
+      "broad physics",
+      "astrophysics",
+      "fundamental physics"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer vacancy live in December 2026; employer-authored AAS announcement dated December 2, 2026 and application deadline January 22, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-22",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia",
+        "description": "Employer advertisement says applications close January 22; exact cutoff time and timezone not established from the full advertisement.",
+        "cutoffAt": "2027-01-23T12:00:00+00:00"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia",
+      "https://aas.org/jobregister/ad/9558fd1c"
+    ],
+    "summary": "Three continuing faculty roles spanning theoretical and experimental physics, including astrophysics and fundamental physics.",
+    "notes": [
+      "One advertised search covers three positions; not three separate map markers.",
+      "Full-time continuing appointments, Level B or C, in Sydney.",
+      "A cached recruitment-list result mentions 23:55 AEDT but the current opened list did not show this vacancy; exact cutoff is therefore left unset."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Complete employer advertisement read via web after direct HTTP challenge; continuing terms, three positions, Sydney and hard deadline confirmed.",
+    "fieldTags": [
+      "astrophysics",
+      "broad-physics"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-01-22",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia",
+        "description": "Employer advertisement says applications close January 22; exact cutoff time and timezone not established from the full advertisement.",
+        "cutoffAt": "2027-01-23T12:00:00+00:00"
+      },
+      "urgency": "blue",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": true,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": -33.86785,
+      "longitude": 151.20732,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 2147714,
+      "matchedLocality": "Sydney",
+      "institutionSourceUrl": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker; not a campus building. Locality checked in the employer advertisement.",
+        "Institution type is descriptive; no US Carnegie-equivalent designation is assigned."
+      ],
+      "profile": "university",
+      "profileSourceUrl": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia"
+    },
+    "sourceIds": [
+      "source-843f93f794c7",
+      "source-e552f23647b6"
     ]
   },
   {
@@ -11269,7 +12157,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11358,7 +12246,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11445,7 +12333,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11535,7 +12423,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11624,7 +12512,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11713,7 +12601,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11807,23 +12695,15 @@
       "gravity"
     ],
     "snapshotState": {
-      "status": "upcoming",
+      "status": "deadline-passed",
       "reviewRequired": false,
-      "defaultEligible": true,
-      "nextMilestone": {
-        "date": "2026-12-11",
-        "time": "13:00",
-        "timezone": null,
-        "kind": "hard",
-        "sourceUrl": "https://web.uniroma2.it/it/contenuto/20262679",
-        "description": "Extended application closing time, explicitly announced on the employer call page (G.U. notice 93 of December 1, 2026); no explicit timezone stated.",
-        "cutoffAt": "2026-12-12T12:00:00+00:00"
-      },
-      "urgency": "red",
+      "defaultEligible": false,
+      "nextMilestone": null,
+      "urgency": "neutral",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -11922,7 +12802,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12010,7 +12890,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12098,7 +12978,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12183,7 +13063,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12264,7 +13144,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12354,11 +13234,11 @@
         "description": "Application must be received by this date; no numeric time or timezone stated.",
         "cutoffAt": "2026-12-22T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12458,7 +13338,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12549,7 +13429,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12651,7 +13531,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12738,7 +13618,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12826,7 +13706,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -12916,7 +13796,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13008,11 +13888,11 @@
         "description": "Explicit application closing/receipt date.",
         "cutoffAt": "2026-12-15T15:55:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13107,7 +13987,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13198,15 +14078,15 @@
       "gravity"
     ],
     "snapshotState": {
-      "status": "review-or-priority-date-passed",
+      "status": "deadline-passed",
       "reviewRequired": false,
-      "defaultEligible": true,
+      "defaultEligible": false,
       "nextMilestone": null,
       "urgency": "neutral",
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13295,7 +14175,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13388,11 +14268,11 @@
         "description": "Official closing date; no exact time or timezone stated.",
         "cutoffAt": "2026-12-21T12:00:00+00:00"
       },
-      "urgency": "amber",
+      "urgency": "red",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13487,7 +14367,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13514,6 +14394,100 @@
     "sourceIds": [
       "source-78ebcc015d13",
       "source-a46de1f149ca"
+    ]
+  },
+  {
+    "id": "liege-extreme-density-astrophysics-pa270302",
+    "institutionId": "university-of-liege",
+    "institutionName": "Université de Liège",
+    "countryCode": "BE",
+    "city": "Liège",
+    "title": "Academic Position in Extreme-Density Astrophysics and Multi-Messenger Astronomy (PA270302)",
+    "rank": [
+      "Lecturer"
+    ],
+    "fields": [
+      "astroparticle physics",
+      "theoretical astrophysics",
+      "gravitational waves"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Official call published November 3, 2026, closing January 9, 2027 and starting September 1, 2027.",
+    "startDate": "2027-09-01",
+    "deadlines": [
+      {
+        "date": "2027-01-09",
+        "time": "23:59",
+        "timezone": "Europe/Brussels",
+        "kind": "hard",
+        "sourceUrl": "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf",
+        "description": "Complete applications must be submitted no later than 23:59 Belgian time.",
+        "cutoffAt": "2027-01-09T22:59:00+00:00"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf"
+    ],
+    "summary": "Theory of compact objects and multi-messenger astronomy, with teaching in astroparticles, nuclear and particle physics.",
+    "notes": [
+      "Initial four-year appointment with evaluation in year three for permanence; exceptional immediate permanent appointment possible.",
+      "Basic appointment grade is lecturer."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Complete four-page employer PDF read, including appointment conditions and exact hard cutoff.",
+    "fieldTags": [
+      "theory",
+      "astroparticle",
+      "astrophysics",
+      "gravity"
+    ],
+    "snapshotState": {
+      "status": "upcoming",
+      "reviewRequired": false,
+      "defaultEligible": true,
+      "nextMilestone": {
+        "date": "2027-01-09",
+        "time": "23:59",
+        "timezone": "Europe/Brussels",
+        "kind": "hard",
+        "sourceUrl": "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf",
+        "description": "Complete applications must be submitted no later than 23:59 Belgian time.",
+        "cutoffAt": "2027-01-09T22:59:00+00:00"
+      },
+      "urgency": "amber",
+      "hasPastPriorityOrReviewDate": false,
+      "deadlineTimezoneUnconfirmed": false,
+      "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
+    },
+    "location": {
+      "verification": "verified",
+      "checkedOn": "2026-12-14",
+      "latitude": 50.63373,
+      "longitude": 5.56749,
+      "precision": "city",
+      "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+      "sourceDataset": "GeoNames cities15000",
+      "geonameId": 2792413,
+      "matchedLocality": "Liège",
+      "institutionSourceUrl": "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf",
+      "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+      "sourceLicense": "CC BY 4.0",
+      "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "notes": [
+        "Approximate city-level marker; not a campus building. Locality checked in the employer advertisement.",
+        "Institution type is descriptive; no US Carnegie-equivalent designation is assigned."
+      ],
+      "profile": "university",
+      "profileSourceUrl": "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf"
+    },
+    "sourceIds": [
+      "source-8bfd170e1a54"
     ]
   },
   {
@@ -13571,23 +14545,15 @@
       "nuclear"
     ],
     "snapshotState": {
-      "status": "upcoming",
+      "status": "deadline-passed",
       "reviewRequired": false,
-      "defaultEligible": true,
-      "nextMilestone": {
-        "date": "2026-12-08",
-        "time": null,
-        "timezone": null,
-        "kind": "hard",
-        "sourceUrl": "https://www.utsunomiya-u.ac.jp/docs/Engpost_261008.pdf",
-        "description": "Receipt of complete application by the stated date; no numeric time or timezone stated.",
-        "cutoffAt": "2026-12-09T12:00:00+00:00"
-      },
-      "urgency": "red",
+      "defaultEligible": false,
+      "nextMilestone": null,
+      "urgency": "neutral",
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13680,7 +14646,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13768,7 +14734,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13859,7 +14825,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -13952,7 +14918,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -14037,7 +15003,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -14119,7 +15085,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -14204,7 +15170,7 @@
       "hasPastPriorityOrReviewDate": true,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -14278,7 +15244,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": false,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "latitude": null,
@@ -14362,7 +15328,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",
@@ -14451,7 +15417,7 @@
       "hasPastPriorityOrReviewDate": false,
       "deadlineTimezoneUnconfirmed": true,
       "dateOnlyExpiryPolicy": "End of stated date in the stated timezone; if unknown, end of date anywhere on Earth. Consult the advertisement for exact submission time.",
-      "evaluatedAt": "2026-12-07T10:19:13.248245+00:00"
+      "evaluatedAt": "2026-12-14T10:13:32.949960+00:00"
     },
     "location": {
       "verification": "verified",

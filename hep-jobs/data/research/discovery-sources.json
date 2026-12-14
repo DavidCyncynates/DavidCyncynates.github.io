@@ -8738,5 +8738,684 @@
     "lastFullScan": null,
     "checkState": "source-discovered",
     "cadenceDays": 7
+  },
+  {
+    "id": "source-2933de712022",
+    "url": "https://inspirehep.net/api/jobs?sort=mostrecent&size=100",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-66c65c9ca632",
+    "url": "https://aas.org/jobregister/ad/e81809cf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "academia-sinica-asiaa"
+    ],
+    "countryCodes": [
+      "TW"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-23a161132ed8",
+    "url": "https://aas.org/jobregister/ad/15642220",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uc-santa-cruz"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-55cfe726ce70",
+    "url": "https://aas.org/jobregister/ad/dadb98fa",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-e552f23647b6",
+    "url": "https://aas.org/jobregister/ad/9558fd1c",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unsw-sydney"
+    ],
+    "countryCodes": [
+      "AU"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-7fe164f17165",
+    "url": "https://oeawnr.onlyfy.jobs/en/job/rp6ywzje",
+    "kind": "advertisement",
+    "institutionIds": [
+      "marietta-blau-institute"
+    ],
+    "countryCodes": [
+      "AT"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-1c169ee10bd0",
+    "url": "https://recruit.ucsc.edu/JPF02144",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uc-santa-cruz"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-dde114dd7c22",
+    "url": "https://academicjobsonline.org/ajo?joblst-0-0-0-0------=",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-d4389945a20f",
+    "url": "https://employment.unl.edu/postings/103676",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-nebraska-lincoln"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-49ab12f4730a",
+    "url": "https://www.gwu.jobs/postings/130027",
+    "kind": "advertisement",
+    "institutionIds": [
+      "george-washington-university"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-9ea21eb5c79f",
+    "url": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+    "kind": "advertisement",
+    "institutionIds": [
+      "marietta-blau-institute"
+    ],
+    "countryCodes": [
+      "AT"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-ce0fd45b1c42",
+    "url": "https://academicjobsonline.org/ajo/jobs/32250",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-7b75e6cb28cb",
+    "url": "https://aas.org/jobregister/ad/7bae1a14",
+    "kind": "advertisement",
+    "institutionIds": [
+      "california-state-northridge"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-4d60f836977c",
+    "url": "https://aas.org/jobregister/ad/c5cf967e",
+    "kind": "advertisement",
+    "institutionIds": [
+      "swarthmore-college"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-236244664e4d",
+    "url": "https://apply.interfolio.com/198254",
+    "kind": "advertisement",
+    "institutionIds": [
+      "swarthmore-college"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-4fd7092f65c8",
+    "url": "https://www.csun.edu/careers",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-5d2da03c9448",
+    "url": "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738",
+    "kind": "advertisement",
+    "institutionIds": [
+      "california-state-northridge"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-4ad439b3e503",
+    "url": "https://inspirehep.net/api/jobs/3241191",
+    "kind": "advertisement",
+    "institutionIds": [
+      "marietta-blau-institute"
+    ],
+    "countryCodes": [
+      "AT"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-b9c65bf8d8ab",
+    "url": "https://inspirehep.net/api/jobs/3239403",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-nebraska-lincoln"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-82c125b9708a",
+    "url": "https://inspirehep.net/api/jobs/3239379",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uc-santa-cruz"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-49759308f2bc",
+    "url": "https://inspirehep.net/api/jobs/3239389",
+    "kind": "advertisement",
+    "institutionIds": [
+      "george-washington-university"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-5d3e7963cba4",
+    "url": "https://www.s.u-tokyo.ac.jp/en/recruit/?id=1867",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-a7843a00974d",
+    "url": "https://www.kek.jp/en/career/researcher26-7",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-77accb9273c8",
+    "url": "https://www.kek.jp/en/career/researcher26-6",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-f4d3688ba31b",
+    "url": "https://inspirehep.net/api/jobs/3240063",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-of-cyprus"
+    ],
+    "countryCodes": [
+      "CY"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-37baa4327a75",
+    "url": "https://www.kek.jp/en/career/accl26-6e",
+    "kind": "advertisement",
+    "institutionIds": [
+      "kek-tsukuba"
+    ],
+    "countryCodes": [
+      "JP"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-481ea35755b9",
+    "url": "https://www.kek.jp/wp-content/uploads/2026/12/accl26-6e-5.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "kek-tsukuba"
+    ],
+    "countryCodes": [
+      "JP"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-0c8ea992ff59",
+    "url": "https://www.doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-edital-dvacad-ifsc-33-2026-de-31-de-agosto-de-2026-2026083113422423672090312",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-f7898e8d2b69",
+    "url": "https://www.ucy.ac.cy/hr/wp-content/uploads/sites/253/2026/11/FYS_-L-or-AP_ENG-observational-astrophysics-03112026.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-of-cyprus"
+    ],
+    "countryCodes": [
+      "CY"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-c861db86049f",
+    "url": "https://www.asiaa.sinica.edu.tw/",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-8bfd170e1a54",
+    "url": "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-of-liege"
+    ],
+    "countryCodes": [
+      "BE"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-843f93f794c7",
+    "url": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unsw-sydney"
+    ],
+    "countryCodes": [
+      "AU"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-d85dd67908bd",
+    "url": "https://www.asiaa.sinica.edu.tw/jobopening/index.php",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-22eb58c79821",
+    "url": "https://inspirehep.net/api/jobs/3211736",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-60cb814fc05a",
+    "url": "https://inspirehep.net/api/jobs/3145021",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-8f33b1f877e7",
+    "url": "https://www.umu.se/en/work-with-us/open-positions/tenure-track-position-as-assistant-professor-at-faculty-of-science-and-technology_948659/",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-2c0ee028445c",
+    "url": "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438",
+    "kind": "advertisement",
+    "institutionIds": [
+      "academia-sinica-asiaa"
+    ],
+    "countryCodes": [
+      "TW"
+    ],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-1ef40cba7e05",
+    "url": "https://www.asiaa.sinica.edu.tw/about/contact.php",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-64cbc6e804a9",
+    "url": "https://www.uliege.be/cms/c_20755712/en/fs-ca261023-pa270302-exteme-density-astrophysics-en",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-62ac31f8ebbb",
+    "url": "https://external-careers.jobs.unsw.edu.au/jobs/search?page=1&pagenotfound=true",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-5007cff59b20",
+    "url": "https://umu.varbi.com/se/what:job/jobID:948659/type:job/where:125/apply:1",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-efe6e0c38114",
+    "url": "https://www.uliege.be/cms/c_9131383/en/academic-and-teaching-positions",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-e641f25b7e99",
+    "url": "https://tifrweb.tifr.res.in/maincampus/viewNoticeFile.php?f=WVFmYzR3NWFpSWVNWHBubnZTWkNEUT09&s=WFdXaTkwL1ZDTGdxaHp6eHA1bkh1QT09",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-6b1aec7a65f1",
+    "url": "https://www.tifr.res.in/viewNoticeFile.php?f=WVFmYzR3NWFpSWVNWHBubnZTWkNEUT09&s=WFdXaTkwL1ZDTGdxaHp6eHA1bkh1QT09",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-524cd662a23d",
+    "url": "https://ihep.cas.cn/zszp/zpxx/zbzp/202612/t20261208_8322531.html",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-b25d5fb383d5",
+    "url": "https://ihep.cas.cn/zszp/zpxx/zbzp/202612/P020261210595328655556.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-b0e4f04a81b2",
+    "url": "https://download.geonames.org/export/dump/cities5000.zip",
+    "kind": "location",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-f758f32128b5",
+    "url": "https://www.aei.gob.es/convocatorias/buscador-convocatorias/ayudas-contratos-ramon-cajal-ryc-2026",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered during the December 14 bounded weekly source review; exact access outcomes are retained in the maintenance ledger."
+  },
+  {
+    "id": "source-f07c1a06aadd",
+    "url": "https://www.doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-08-p-29836-2026-de-29-de-setembro-de-2026-20260929134322662163269",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "discoveredOn": "2026-12-14",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": "Registered from an attempted employer advertisement; access failure retained in the weekly report."
   }
 ]

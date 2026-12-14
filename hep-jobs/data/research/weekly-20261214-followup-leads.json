@@ -1,0 +1,129 @@
+[
+  {
+    "id": "cornell-chair-33577-overlap",
+    "title": "Cornell astronomy chair: possible overlap with existing open-rank search",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33577"
+    ],
+    "checkedOn": "2026-12-14",
+    "status": "needs-review",
+    "notes": [
+      "Full employer-submitted WDR-00062792 ad confirms January 7, 2027 review, until filled. Existing cornell-astrophysics-2027 already incorporates a chair component; vacancy identity needs clarification before adding a second map search."
+    ]
+  },
+  {
+    "id": "ustc-wilczek-32250-scope-cycle",
+    "title": "Wilczek Quantum Center standing faculty advertisement",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/32250"
+    ],
+    "checkedOn": "2026-12-14",
+    "status": "needs-review",
+    "notes": [
+      "Posted June 25, 2026 and listed until June 24, 2027, but body primarily quantum information, many-body and statistical physics. Tags include particle/astroparticle without a specific HEP research commitment; current-cycle and scope not sufficient for promotion."
+    ]
+  },
+  {
+    "id": "inspire-dec14-out-of-scope-screen",
+    "title": "Non-faculty and non-HEP records screened",
+    "sourceUrls": [
+      "https://inspirehep.net/api/jobs?sort=mostrecent&size=100"
+    ],
+    "checkedOn": "2026-12-14",
+    "status": "out-of-scope",
+    "notes": [
+      "3240405: biological/molecular/soft-matter theory, not HEP. 3240071: condensed-matter quantum computing, materials and optics; 3240064: ultrafast light-matter physics. 3241206: fixed-term IFAE systems engineering role rather than faculty. Ordinary postdocs and remote AI industry contracts excluded."
+    ]
+  },
+  {
+    "id": "aas-dec14-older-faculty-continuation",
+    "title": "Additional AAS faculty leads await full-ad screening",
+    "sourceUrls": [
+      "https://aas.org/jobregister"
+    ],
+    "checkedOn": "2026-12-14",
+    "status": "needs-review",
+    "notes": [
+      "Displayed older faculty titles include Southern Connecticut physics (January 12), Central Michigan astronomy/astrophysics (January 4), Arizona State astronomy (December 15), Beijing Normal and NAOC. Board dates are discovery-only; employer text, deadline meanings, duplicates, and HEP/adjacent scope still need verification."
+    ]
+  },
+  {
+    "id": "usp-sao-carlos-full-professor-033-2026",
+    "title": "USP São Carlos full Professor DVACAD/IFSC33/2026",
+    "url": "https://www.doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-edital-dvacad-ifsc-33-2026-de-31-de-agosto-de-2026-2026083113422423672090312",
+    "checkedOn": "2026-12-14",
+    "verification": "needs-review",
+    "reason": "Primary gazette indexed body specifies September 4,2026 08:00 to March 2,2027 16:00 Brasília and includes particle/lattice-gauge physics. Direct gazette and USP application reads still yield shells. Existing December 7 lead retained pending readable primary ad; do not promote from indexed text."
+  },
+  {
+    "title": "TIFR NCRA Centre Director2026/35, Pune",
+    "url": "https://www.tifr.res.in/viewNoticeFile.php?f=WVFmYzR3NWFpSWVNWHBubnZTWkNEUT09&s=WFdXaTkwL1ZDTGdxaHp6eHA1bkh1QT09",
+    "checkedOn": "2026-12-14",
+    "verification": "needs-review",
+    "reason": "Rotation employer list advertises director post due December 31,2026. PDF links failed/404; complete terms and faculty-equivalent scope not established."
+  },
+  {
+    "title": "IHEP2027 established research and technical positions, Beijing",
+    "url": "https://ihep.cas.cn/zszp/zpxx/zbzp/202612/t20261208_8322531.html",
+    "secondaryUrl": "https://ihep.cas.cn/zszp/zpxx/zbzp/202612/P020261210595328655556.pdf",
+    "checkedOn": "2026-12-14",
+    "verification": "needs-review",
+    "reason": "Full December 8 announcement and17-page roles PDF read. Includes HEP/CMB research plus engineering/technical jobs in establishment status; faculty-equivalent rank/independence and selection deadlines not clear enough to promote as faculty vacancies."
+  },
+  {
+    "url": "https://inspirehep.net/api/jobs/3211736",
+    "checkedOn": "2026-12-14",
+    "status": "excluded",
+    "reason": "Duplicate of existing McGill astrophysics JR0000080354; no closure inferred from generic INSPIREstatus."
+  },
+  {
+    "url": "https://inspirehep.net/api/jobs/3145021",
+    "checkedOn": "2026-12-14",
+    "status": "excluded",
+    "reason": "Wuppertal April 2026 ad / June 1,2026 deadline belongs to earlier cycle."
+  },
+  {
+    "url": "https://umu.varbi.com/se/what:job/jobID:948659/type:job/where:125/apply:1",
+    "checkedOn": "2026-12-14",
+    "status": "excluded",
+    "reason": "Sustainable-materials position outside HEP scope, already closed October 1; not promoted."
+  },
+  {
+    "url": "https://www.kek.jp/en/career/imss26-3e",
+    "checkedOn": "2026-12-14",
+    "status": "excluded",
+    "reason": "PhotonFactory materials/life-science beamline engineering, excluded HEP scope."
+  },
+  {
+    "url": "https://www.s.u-tokyo.ac.jp/en/recruit/?id=1867",
+    "checkedOn": "2026-12-14",
+    "status": "excluded",
+    "reason": "January 9,2026 deadline, prior cycle."
+  },
+  {
+    "url": "https://www.kek.jp/en/career/researcher26-7",
+    "checkedOn": "2026-12-14",
+    "status": "excluded",
+    "reason": "Ordinary postdoc, excluded."
+  },
+  {
+    "url": "https://www.kek.jp/en/career/researcher26-6",
+    "checkedOn": "2026-12-14",
+    "status": "excluded",
+    "reason": "Fixed-term researcher, no faculty status established."
+  },
+  {
+    "title": "IFAE Head of Technology Division",
+    "url": "https://www.ifae.es/careers/jobs/",
+    "checkedOn": "2026-12-14",
+    "verification": "needs-review",
+    "reason": "Current jobs index includes IFAE2026/49_TD-Head. Independent faculty-equivalent scope and complete advertised terms remain unresolved; no map job promoted."
+  },
+  {
+    "title": "Shinshu experimental cosmic-ray / HEP assistant professor",
+    "url": "https://www.shinshu-u.ac.jp/faculty/science/others/assets/92832d2b77bb4a17439347ad5bddff93.pdf",
+    "checkedOn": "2026-12-14",
+    "verification": "needs-review",
+    "reason": "The archived employer PDF specifies an August 6, 2026 cutoff and April 2027 start. Cycle classification is unresolved; start year alone does not establish a current-cycle opening."
+  }
+]

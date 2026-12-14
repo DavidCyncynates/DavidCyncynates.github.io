@@ -1,0 +1,196 @@
+{
+  "uc-santa-cruz": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 36.97412,
+    "longitude": -122.0308,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 5393052,
+    "matchedLocality": "Santa Cruz",
+    "institutionSourceUrl": "https://recruit.ucsc.edu/JPF02144",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+    ]
+  },
+  "university-nebraska-lincoln": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 40.8,
+    "longitude": -96.66696,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 5072006,
+    "matchedLocality": "Lincoln",
+    "institutionSourceUrl": "https://employment.unl.edu/postings/103676",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+    ]
+  },
+  "george-washington-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 38.89511,
+    "longitude": -77.03637,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 4140963,
+    "matchedLocality": "Washington",
+    "institutionSourceUrl": "https://www.gwu.jobs/postings/130027",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+    ]
+  },
+  "california-state-northridge": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 34.22834,
+    "longitude": -118.53675,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 5377985,
+    "matchedLocality": "Northridge",
+    "institutionSourceUrl": "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+    ]
+  },
+  "swarthmore-college": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 39.90206,
+    "longitude": -75.34991,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities5000.zip",
+    "sourceDataset": "GeoNames cities5000",
+    "geonameId": 4561628,
+    "matchedLocality": "Swarthmore",
+    "institutionSourceUrl": "https://aas.org/jobregister/ad/c5cf967e",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+    ]
+  },
+  "marietta-blau-institute": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 48.20849,
+    "longitude": 16.37208,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2761369,
+    "matchedLocality": "Vienna",
+    "institutionSourceUrl": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker, not a verified building entrance; locality corroborated by the full employer or employer-submitted advertisement."
+    ],
+    "profile": "research-institute",
+    "profileSourceUrl": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en"
+  },
+  "university-of-cyprus": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 35.17284,
+    "longitude": 33.35397,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 146268,
+    "matchedLocality": "Nicosia",
+    "institutionSourceUrl": "https://inspirehep.net/api/jobs/3240063",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality checked in the employer advertisement.",
+      "Institution type is descriptive; no US Carnegie-equivalent designation is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://inspirehep.net/api/jobs/3240063"
+  },
+  "academia-sinica-asiaa": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 25.05306,
+    "longitude": 121.52639,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1668341,
+    "matchedLocality": "Taipei",
+    "institutionSourceUrl": "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality checked in the employer advertisement.",
+      "Institution type is descriptive; no US Carnegie-equivalent designation is assigned."
+    ],
+    "profile": "research-institute",
+    "profileSourceUrl": "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438"
+  },
+  "university-of-liege": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": 50.63373,
+    "longitude": 5.56749,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2792413,
+    "matchedLocality": "Liège",
+    "institutionSourceUrl": "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality checked in the employer advertisement.",
+      "Institution type is descriptive; no US Carnegie-equivalent designation is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf"
+  },
+  "unsw-sydney": {
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "latitude": -33.86785,
+    "longitude": 151.20732,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2147714,
+    "matchedLocality": "Sydney",
+    "institutionSourceUrl": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city-level marker; not a campus building. Locality checked in the employer advertisement.",
+      "Institution type is descriptive; no US Carnegie-equivalent designation is assigned."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia"
+  }
+}

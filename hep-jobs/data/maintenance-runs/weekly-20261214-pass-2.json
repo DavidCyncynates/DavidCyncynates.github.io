@@ -1,0 +1,410 @@
+{
+  "runId": "hep-jobs-20261214-pass-2",
+  "startedAt": "2026-12-14T10:01:28.185330+00:00",
+  "finishedAt": "2026-12-14T10:10:16+00:00",
+  "summary": "December 14 weekly review: all 203 required sources, 180 rotating sources and 90 additional retry sources attempted, plus bounded board recovery and international expansion. Successful retrievals are partial unless a specifically bounded vacancy list was fully reviewed. Failed attempts and subsequent recoveries both retained; no exhaustive global coverage claim.",
+  "checks": [
+    {
+      "sourceId": "aas-job-register",
+      "checkedAt": "2026-12-14T10:01:28.185330+00:00",
+      "sourceReadAt": "2026-12-14T10:01:28.185330+00:00",
+      "timestampBasis": "actual-http-read-start",
+      "outcome": "failed",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "summary": "HTTP 403; the requested page did not return usable vacancy information. Prior facts retained.",
+      "coverage": "Attempted the registered URL without establishing recruitment content; no vacancy conclusion."
+    },
+    {
+      "sourceId": "inspire-jobs",
+      "checkedAt": "2026-12-14T10:01:28.185981+00:00",
+      "sourceReadAt": "2026-12-14T10:01:28.185981+00:00",
+      "timestampBasis": "actual-http-read-start",
+      "outcome": "failed",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://inspirehep.net/jobs"
+      ],
+      "summary": "HTTP 200; the requested page did not return usable vacancy information. Prior facts retained.",
+      "coverage": "Attempted the registered URL without establishing recruitment content; no vacancy conclusion."
+    },
+    {
+      "checkedAt": "2026-12-14T10:01:57.757843+00:00",
+      "sourceReadAt": "2026-12-14T10:01:57.757843+00:00",
+      "timestampBasis": "actual-http-read-start",
+      "outcome": "failed",
+      "summary": "HTTP 200 but body only heading/shell and structured metadata; full duties/deadline prose unavailable.",
+      "coverage": "Vacancy content not readable in ordinary HTML.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://oeawnr.onlyfy.jobs/en/job/rp6ywzje"
+      ],
+      "sourceId": "source-7fe164f17165"
+    },
+    {
+      "sourceId": "source-1cf295615ed6",
+      "checkedAt": "2026-12-14T10:01:59.690987+00:00",
+      "sourceReadAt": "2026-12-14T10:01:59.690987+00:00",
+      "timestampBasis": "actual-http-read-start",
+      "outcome": "partial",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://www.kek.jp/en/career/imss26-3e"
+      ],
+      "summary": "Read the KEK IMSS advertisement. The January 18, 2027 date is an interview date; it is not an application deadline.",
+      "coverage": "Bounded review of the retrieved response; linked pages and all pagination were not comprehensively reviewed. No complete institution-coverage claim."
+    },
+    {
+      "sourceId": "source-55cfe726ce70",
+      "checkedAt": "2026-12-14T10:02:01+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/dadb98fa"
+      ],
+      "summary": "AAS full-ad web read inaccessible; recovered employer PDF later.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "observed read/check UTC",
+      "sourceReadAt": "2026-12-14T10:02:01+00:00"
+    },
+    {
+      "sourceId": "source-66c65c9ca632",
+      "checkedAt": "2026-12-14T10:02:01+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/e81809cf"
+      ],
+      "summary": "Full employer AAS ad read: two faculty openings, January 15,2027 Taiwan-time full consideration, Taipei.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "observed read/check UTC",
+      "sourceReadAt": "2026-12-14T10:02:01+00:00"
+    },
+    {
+      "sourceId": "source-e552f23647b6",
+      "checkedAt": "2026-12-14T10:02:01+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/9558fd1c"
+      ],
+      "summary": "AAS full-ad web read inaccessible; employer advertisement recovered later.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "observed read/check UTC",
+      "sourceReadAt": "2026-12-14T10:02:01+00:00"
+    },
+    {
+      "checkedAt": "2026-12-14T10:02:31+00:00",
+      "sourceReadAt": "2026-12-14T10:02:31+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "outcome": "partial",
+      "summary": "Screened displayed particle-physics inventory; followed faculty leads.",
+      "coverage": "45 displayed listings screened by title/type; not all advertisements read and broader physics inventory not exhausted.",
+      "scopeType": "vacancy-list",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/Particle_Physics"
+      ],
+      "sourceId": "source-6b2885c4faf6"
+    },
+    {
+      "sourceId": "source-37baa4327a75",
+      "checkedAt": "2026-12-14T10:02:36.954998+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.kek.jp/en/career/accl26-6e"
+      ],
+      "summary": "Full official ACCL26-6 advertisement: permanent Assistant Professor, Tsukuba, high-gradient RF structures; deadline January 27, 2027 before noon JST.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:02:36.954998+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-481ea35755b9",
+      "checkedAt": "2026-12-14T10:02:36.955283+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.kek.jp/wp-content/uploads/2026/12/accl26-6e-5.pdf"
+      ],
+      "summary": "Full official ACCL26-6 advertisement: permanent Assistant Professor, Tsukuba, high-gradient RF structures; deadline January 27, 2027 before noon JST.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:02:36.955283+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-0c8ea992ff59",
+      "checkedAt": "2026-12-14T10:02:36.955452+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.doe.sp.gov.br/executivo/universidade-de-sao-paulo/abertura-concurso-edital-dvacad-ifsc-33-2026-de-31-de-agosto-de-2026-2026083113422423672090312"
+      ],
+      "summary": "HTTP 200 application shell only; full official advertisement not recovered. Indexed text remains discovery evidence only.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:02:36.955452+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-0c98867c82e6",
+      "checkedAt": "2026-12-14T10:02:36.955580+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://uspdigital.usp.br/gr/admissao?arquivo=CC-TT-3809-2"
+      ],
+      "summary": "HTTP 200 application shell only; full official advertisement not recovered. Indexed text remains discovery evidence only.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:02:36.955580+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-f4d3688ba31b",
+      "checkedAt": "2026-12-14T10:02:37.084283+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://inspirehep.net/api/jobs/3240063"
+      ],
+      "summary": "Full employer-submitted INSPIRE advertisement verifies one Cyprus observational-astrophysics tenure-track post and February 12, 2027 hard deadline; PDF fetch failed separately.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:02:37.084283+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "checkedAt": "2026-12-14T10:02:54.773485+00:00",
+      "sourceReadAt": "2026-12-14T10:02:54.773485+00:00",
+      "timestampBasis": "actual-http-read-start",
+      "outcome": "failed",
+      "summary": "HTTP 200 delivered PDF, but first attempt decoded it as HTML so substantive vacancy text was not read; recovered in later separately timestamped PDF attempt.",
+      "coverage": "PDF retrieval succeeded; extraction did not in this attempt.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en"
+      ],
+      "sourceId": "source-9ea21eb5c79f"
+    },
+    {
+      "checkedAt": "2026-12-14T10:03:35.984173+00:00",
+      "sourceReadAt": "2026-12-14T10:03:35.984173+00:00",
+      "timestampBasis": "actual-http-read-start",
+      "outcome": "partial",
+      "scopeType": "location",
+      "paginationComplete": false,
+      "summary": "Read the GeoNames dataset and matched relevant localities and country codes for approximate city-level markers.",
+      "coverage": "Classification/location evidence only, not a vacancy survey.",
+      "evidenceUrls": [
+        "https://download.geonames.org/export/dump/cities15000.zip"
+      ],
+      "sourceId": "source-9192eaa5e750"
+    },
+    {
+      "sourceId": "source-8bfd170e1a54",
+      "checkedAt": "2026-12-14T10:04:49.187602+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf"
+      ],
+      "summary": "Four-page employer PDF recovered: PA270302 compact-object theory/multi-messenger astronomy; January 9, 2027 23:59 Belgian time; four-year tenure-evaluation route or exceptional permanent appointment.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:04:49.187602+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-843f93f794c7",
+      "checkedAt": "2026-12-14T10:04:49.187736+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia"
+      ],
+      "summary": "HTTP 202; no readable advertisement established. No vacancy closure inferred.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 202,
+      "sourceReadAt": "2026-12-14T10:04:49.187736+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-d85dd67908bd",
+      "checkedAt": "2026-12-14T10:04:49.332795+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.asiaa.sinica.edu.tw/jobopening/index.php"
+      ],
+      "summary": "Public employer source read; bounded page only.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:04:49.332795+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "checkedAt": "2026-12-14T10:05:29.347124+00:00",
+      "sourceReadAt": "2026-12-14T10:05:29.347124+00:00",
+      "timestampBasis": "actual-http-read-start",
+      "outcome": "failed",
+      "summary": "HTTP 200 but Angular shell only; employer-submitted AAS full text separately read.",
+      "coverage": "One current advertisement; institution directory not scanned.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://apply.interfolio.com/198254"
+      ],
+      "sourceId": "source-236244664e4d"
+    },
+    {
+      "sourceId": "source-6b1aec7a65f1",
+      "checkedAt": "2026-12-14T10:06:41.920313+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.tifr.res.in/viewNoticeFile.php?f=WVFmYzR3NWFpSWVNWHBubnZTWkNEUT09&s=WFdXaTkwL1ZDTGdxaHp6eHA1bkh1QT09"
+      ],
+      "summary": "HTTP 404; no readable advertisement established. No vacancy closure inferred.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 404,
+      "sourceReadAt": "2026-12-14T10:06:41.920313+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-5007cff59b20",
+      "checkedAt": "2026-12-14T10:06:41.920722+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://umu.varbi.com/se/what:job/jobID:948659/type:job/where:125/apply:1"
+      ],
+      "summary": "Recovered full Umeå Varbi948659 ad: materials for sustainable technologies, not HEP scope; application deadline October 1,2026, page explicitly no longer accepts applications.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:06:41.920722+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-524cd662a23d",
+      "checkedAt": "2026-12-14T10:06:44+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://ihep.cas.cn/zszp/zpxx/zbzp/202612/t20261208_8322531.html"
+      ],
+      "summary": "Read official December 8,2026 announcement for2027 established positions in Beijing; mixed scientific and technical staff scope.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "observed read/check UTC",
+      "sourceReadAt": "2026-12-14T10:06:44+00:00"
+    },
+    {
+      "sourceId": "source-a406a694e409",
+      "checkedAt": "2026-12-14T10:09:34+00:00",
+      "sourceReadAt": "2026-12-14T10:09:34+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "outcome": "partial",
+      "summary": "Recovered and visually read all three scanned PDF pages. October 1 advertisement IOP/Recruit/08/2026 confirms HEP Assistant Professor/Reader recruitment and November 14 application cutoff; this matches the existing catalog. Earlier recruitment is explicitly continued, so no duplicate added.",
+      "coverage": "All three pages of this single advertisement visually inspected; institution directory not scanned.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://www.iopb.res.in/wp-content/uploads/2026/09/Advertisement-for-Faculty-Position-at-IOP.pdf.pdf"
+      ]
+    },
+    {
+      "sourceId": "source-1c169ee10bd0",
+      "checkedAt": "2026-12-14T10:10:08+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://recruit.ucsc.edu/JPF02144"
+      ],
+      "summary": "Full employer reread confirms December 4 opening, January 18 full-consideration review and June 30 final cutoff at23:59 Pacific; July 1 start.",
+      "coverage": "Independent verification of one advertisement; no institution-wide scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "sourceReadAt": "2026-12-14T10:10:08+00:00",
+      "timestampBasis": "actual-web-read-start"
+    },
+    {
+      "sourceId": "source-4d60f836977c",
+      "checkedAt": "2026-12-14T10:10:08+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/c5cf967e"
+      ],
+      "summary": "Full employer AAS reread confirms Swarthmore two-year nonextendable visiting faculty call; February 1 full consideration with later applications allowed until filled.",
+      "coverage": "Independent verification of one advertisement; no institution-wide scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "sourceReadAt": "2026-12-14T10:10:08+00:00",
+      "timestampBasis": "actual-web-read-start"
+    },
+    {
+      "sourceId": "source-5d2da03c9448",
+      "checkedAt": "2026-12-14T10:10:08+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738"
+      ],
+      "summary": "Full employer reread confirms CSUN astrophysics tenure-track post, January 15 priority until filled; August 19 start.",
+      "coverage": "Independent verification of one advertisement; no institution-wide scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "sourceReadAt": "2026-12-14T10:10:08+00:00",
+      "timestampBasis": "actual-web-read-start"
+    },
+    {
+      "sourceId": "source-49ab12f4730a",
+      "checkedAt": "2026-12-14T10:10:16+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.gwu.jobs/postings/130027"
+      ],
+      "summary": "Full employer reread confirms renewable teaching faculty appointment August 1,2027–May 31,2030; February 1 review until filled, no research expectations.",
+      "coverage": "Independent verification of one advertisement; no institution-wide scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "sourceReadAt": "2026-12-14T10:10:16+00:00",
+      "timestampBasis": "actual-web-read-start"
+    },
+    {
+      "sourceId": "source-d4389945a20f",
+      "checkedAt": "2026-12-14T10:10:16+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://employment.unl.edu/postings/103676"
+      ],
+      "summary": "Full employer reread confirms F_260168 December 7 posting, January 11 review until filled and August 16 planned hire; tenure-track HEP.",
+      "coverage": "Independent verification of one advertisement; no institution-wide scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "sourceReadAt": "2026-12-14T10:10:16+00:00",
+      "timestampBasis": "actual-web-read-start"
+    }
+  ]
+}

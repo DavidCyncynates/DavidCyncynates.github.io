@@ -1,0 +1,22 @@
+{
+  "note": "Two helper-call output/extraction failures occurred during research; successful later timestamped reads supply all candidate evidence. The following duplicate attempts do not advance source frontiers.",
+  "sourceReadDate": "2026-12-14",
+  "sourceReadAt": null,
+  "timestampBasis": "exact attempt time unavailable; retained as audit note only",
+  "attempts": [
+    {
+      "urls": [
+        "https://academicjobsonline.org/ajo/jobs/32250",
+        "https://aas.org/jobregister/ad/7bae1a14",
+        "https://aas.org/jobregister/ad/c5cf967e"
+      ],
+      "outcome": "response output not retained",
+      "detail": "An earlier batched web result was truncated while the accompanying PDF bytes were mistakenly printed. All three pages were read again with actual timestamp 10:04:42 UTC; only those later reads support candidate facts."
+    },
+    {
+      "url": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+      "outcome": "PDF download succeeded; extraction helper failed because pdftotext was not on PATH",
+      "detail": "Exact HTTP start time was not preserved because the helper threw before serializing metadata. A later successful request at the time in hep-dec14-boards-mbi-pdf-check.json was independently recorded; PDF then extracted with bundled pypdf."
+    }
+  ]
+}
