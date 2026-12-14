@@ -1,0 +1,95 @@
+{
+  "runId": "hep-jobs-20261214-pass-3",
+  "startedAt": "2026-12-14T10:02:36.955376+00:00",
+  "finishedAt": "2026-12-14T10:10:16+00:00",
+  "summary": "December 14 weekly review: all 203 required sources, 180 rotating sources and 90 additional retry sources attempted, plus bounded board recovery and international expansion. Successful retrievals are partial unless a specifically bounded vacancy list was fully reviewed. Failed attempts and subsequent recoveries both retained; no exhaustive global coverage claim.",
+  "checks": [
+    {
+      "sourceId": "source-1cf295615ed6",
+      "checkedAt": "2026-12-14T10:02:36.955376+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.kek.jp/en/career/imss26-3e"
+      ],
+      "summary": "Full employer IMSS26-3 ad concerns Photon Factory materials/life-science synchrotron beamline engineering; not promoted to HEP faculty catalog.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 200,
+      "sourceReadAt": "2026-12-14T10:02:36.955376+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-55cfe726ce70",
+      "checkedAt": "2026-12-14T10:02:37.712653+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/dadb98fa"
+      ],
+      "summary": "HTTP 403; no readable advertisement established. No vacancy closure inferred.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 403,
+      "sourceReadAt": "2026-12-14T10:02:37.712653+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-e552f23647b6",
+      "checkedAt": "2026-12-14T10:02:37.854733+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/9558fd1c"
+      ],
+      "summary": "HTTP 403; no readable advertisement established. No vacancy closure inferred.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "httpStatus": 403,
+      "sourceReadAt": "2026-12-14T10:02:37.854733+00:00",
+      "timestampBasis": "actual-http-read-start"
+    },
+    {
+      "sourceId": "source-843f93f794c7",
+      "checkedAt": "2026-12-14T10:05:32+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia"
+      ],
+      "summary": "Complete employer advertisement reread successfully after direct HTTP202 challenge; facts confirmed from readable employer web response.",
+      "coverage": "One advertisement or source page; not an exhaustive institution scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "observed read/check UTC",
+      "sourceReadAt": "2026-12-14T10:05:32+00:00"
+    },
+    {
+      "checkedAt": "2026-12-14T10:06:22.791602+00:00",
+      "sourceReadAt": "2026-12-14T10:06:22.791602+00:00",
+      "timestampBasis": "actual-http-read-start",
+      "outcome": "partial",
+      "summary": "Full employer PDF read: five-year independent Academy Scientist appointment, possible tenure assessment; January 31 application period and continued consideration until filled.",
+      "coverage": "One current advertisement; institution directory not scanned.",
+      "scopeType": "advertisement",
+      "paginationComplete": false,
+      "evidenceUrls": [
+        "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en"
+      ],
+      "sourceId": "source-9ea21eb5c79f"
+    },
+    {
+      "sourceId": "source-5d2da03c9448",
+      "checkedAt": "2026-12-14T10:10:16+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738"
+      ],
+      "summary": "Focused employer body reread confirms December 9 publication and explicitly preferred January 15 deadline with later applications until filled.",
+      "coverage": "Independent verification of one advertisement; no institution-wide scan.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "sourceReadAt": "2026-12-14T10:10:16+00:00",
+      "timestampBasis": "actual-web-read-start"
+    }
+  ]
+}

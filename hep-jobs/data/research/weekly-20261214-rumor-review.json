@@ -1,0 +1,72 @@
+{
+  "checkedOn": "2026-12-14",
+  "checks": [
+    {
+      "id": "north-america-hep-theory",
+      "url": "https://particle.physics.ucdavis.edu/rumor/doku.php?id=current",
+      "checkedAt": "2026-12-14T10:01:13+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "outcome": "partial",
+      "summary": "Current hiring cycle read; update date comes from the explicit last-modified footer.",
+      "cycle": "2027",
+      "status": "current",
+      "sourceUpdatedOn": "2026-11-29",
+      "coverage": "Directory metadata, cycle, explicit update/cessation statement only. No individual hiring rumors copied or verified."
+    },
+    {
+      "id": "uk-ireland-hep-theory",
+      "url": "https://particle.physics.ucdavis.edu/rumor/doku.php?id=currentuk",
+      "checkedAt": "2026-12-14T10:01:13+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "outcome": "partial",
+      "summary": "Current hiring cycle read; update date comes from the explicit last-modified footer.",
+      "cycle": "2026–2027",
+      "status": "current",
+      "sourceUpdatedOn": "2026-11-30",
+      "coverage": "Directory metadata, cycle, explicit update/cessation statement only. No individual hiring rumors copied or verified."
+    },
+    {
+      "id": "international-hep-experiment",
+      "url": "https://sites.google.com/site/hepexrumor/",
+      "checkedAt": "2026-12-14T10:01:13+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "outcome": "partial",
+      "summary": "Current cycle and explicit November 30, 2026 last-update statement read.",
+      "cycle": "2026–2027",
+      "status": "current",
+      "sourceUpdatedOn": "2026-11-30",
+      "coverage": "Directory metadata, cycle, explicit update/cessation statement only. No individual hiring rumors copied or verified."
+    },
+    {
+      "id": "germanic-nordic-hep-theory",
+      "url": "https://gasdrumor.bplaced.net/",
+      "checkedAt": "2026-12-14T10:01:13+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "outcome": "failed",
+      "summary": "Web-reader access failed on December 14, 2026; a direct retry also failed certificate verification. Current activity remains unverified; no closure inferred.",
+      "cycle": null,
+      "status": "unverified",
+      "sourceUpdatedOn": null,
+      "coverage": "Directory metadata, cycle, explicit update/cessation statement only. No individual hiring rumors copied or verified."
+    },
+    {
+      "id": "asia-hep-faculty",
+      "url": "https://sites.google.com/site/heprumorsasia/",
+      "checkedAt": "2026-12-14T10:01:13+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "outcome": "partial",
+      "summary": "The site announced on 4 July 2024 that it would no longer publish new job announcements or rumors.",
+      "cycle": null,
+      "status": "archive",
+      "sourceUpdatedOn": null,
+      "coverage": "Directory metadata, cycle, explicit update/cessation statement only. No individual hiring rumors copied or verified."
+    },
+    {
+      "url": "https://gasdrumor.bplaced.net/",
+      "checkedAt": "2026-12-14T10:01:27.661107+00:00",
+      "outcome": "failed",
+      "summary": "HTTPSConnectionPool(host='gasdrumor.bplaced.net', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self signed certificate (_ssl.c:1129)')))"
+    }
+  ],
+  "summary": "Current-cycle and archive designations unchanged; regional unavailable link remains unverified. No individual hiring outcomes retained."
+}

@@ -1,0 +1,518 @@
+[
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "ucsc-experimental-particle-jpf02144-2027",
+    "institutionId": "uc-santa-cruz",
+    "institutionName": "University of California, Santa Cruz",
+    "countryCode": "US",
+    "city": "Santa Cruz",
+    "title": "Assistant Professor of Experimental Particle Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "particle astrophysics",
+      "particle detector instrumentation"
+    ],
+    "scope": "core",
+    "cycleEvidence": "Employer recruitment opened December 4, 2026, with January 18, 2027 initial review and June 30, 2027 final cutoff.",
+    "startDate": "2027-07-01",
+    "deadlines": [
+      {
+        "date": "2027-01-18",
+        "time": "23:59",
+        "timezone": "America/Los_Angeles",
+        "kind": "review-start",
+        "sourceUrl": "https://recruit.ucsc.edu/JPF02144",
+        "description": "Next review and full consideration; later applications considered only if the position remains unfilled."
+      },
+      {
+        "date": "2027-06-30",
+        "time": "23:59",
+        "timezone": "America/Los_Angeles",
+        "kind": "hard",
+        "sourceUrl": "https://recruit.ucsc.edu/JPF02144",
+        "description": "Final application cutoff stated by the employer."
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://recruit.ucsc.edu/JPF02144",
+      "https://aas.org/jobregister/ad/15642220",
+      "https://inspirehep.net/api/jobs/3239379"
+    ],
+    "summary": "Tenure-track experimental particle search connected to the Santa Cruz Institute for Particle Physics.",
+    "notes": [
+      "The final application cutoff remains active even though consideration after the initial review is conditional on the position remaining unfilled."
+    ],
+    "institutionSources": []
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "nebraska-lincoln-experimental-hep-2027",
+    "institutionId": "university-nebraska-lincoln",
+    "institutionName": "University of Nebraska–Lincoln",
+    "countryCode": "US",
+    "city": "Lincoln",
+    "title": "Assistant Professor of Experimental High Energy Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "experimental high-energy physics",
+      "CMS",
+      "particle detector instrumentation"
+    ],
+    "scope": "core",
+    "cycleEvidence": "Employer advertisement F_260168 posted December 7, 2026; review begins January 11, 2027.",
+    "startDate": "2027-08-16",
+    "deadlines": [
+      {
+        "date": "2027-01-11",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://employment.unl.edu/postings/103676",
+        "description": "Review begins; applications received by this date receive full consideration, with search continuing until filled."
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://employment.unl.edu/postings/103676",
+      "https://inspirehep.net/api/jobs/3239403"
+    ],
+    "summary": "Tenure-track experimental HEP search for leadership in CMS measurements, detector operations and upgrades.",
+    "notes": [
+      "Employer requires a physics PhD and at least two years of postdoctoral collider-experiment experience."
+    ],
+    "institutionSources": []
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "george-washington-teaching-physics-2027",
+    "institutionId": "george-washington-university",
+    "institutionName": "George Washington University",
+    "countryCode": "US",
+    "city": "Washington",
+    "title": "Teaching Assistant Professor of Physics",
+    "rank": [
+      "Teaching Assistant Professor"
+    ],
+    "fields": [
+      "physics teaching",
+      "broad physics"
+    ],
+    "scope": "broad-physics",
+    "cycleEvidence": "Current employer call and INSPIRE posting dated December 8, 2026 specify February 1, 2027 review.",
+    "startDate": "2027-08-01",
+    "deadlines": [
+      {
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://www.gwu.jobs/postings/130027",
+        "description": "Review begins February 1 and continues until filled."
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://www.gwu.jobs/postings/130027",
+      "https://inspirehep.net/api/jobs/3239389"
+    ],
+    "summary": "Renewable non-tenure teaching faculty role in physics, with three courses each semester.",
+    "notes": [
+      "Initial appointment runs through May 31, 2030.",
+      "The advertisement explicitly states that there are no research expectations; this is a broad teaching opportunity, not a HEP research position."
+    ],
+    "institutionSources": []
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "csun-astrophysics-2738-2027",
+    "institutionId": "california-state-northridge",
+    "institutionName": "California State University, Northridge",
+    "countryCode": "US",
+    "city": "Northridge",
+    "title": "Assistant Professor of Astrophysics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "astrophysics",
+      "physics teaching"
+    ],
+    "scope": "adjacent",
+    "cycleEvidence": "Employer advertisement #27-38 posted December 9, 2026 specifies January 15, 2027 preferred applications.",
+    "startDate": "2027-08-19",
+    "deadlines": [
+      {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738",
+        "description": "Preferred application deadline; later applications may be considered as needed, and the position remains open until filled."
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://careers.cpp.edu/cw/en-us/job/564409/assistant-professor-of-astrophysics-department-of-physics-and-astronomy-2738",
+      "https://aas.org/jobregister/ad/7bae1a14"
+    ],
+    "summary": "Tenure-track astrophysics position combining an independent funded research programme with undergraduate and graduate teaching.",
+    "notes": [
+      "Appointment is subject to budgetary approval."
+    ],
+    "institutionSources": []
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "swarthmore-visiting-physics-astronomy-2027",
+    "institutionId": "swarthmore-college",
+    "institutionName": "Swarthmore College",
+    "countryCode": "US",
+    "city": "Swarthmore",
+    "title": "Visiting Assistant Professor of Physics and Astronomy (two years)",
+    "rank": [
+      "Visiting Assistant Professor"
+    ],
+    "fields": [
+      "broad physics",
+      "astronomy",
+      "physics teaching"
+    ],
+    "scope": "broad-physics",
+    "cycleEvidence": "Employer-submitted call opened December 5, 2026 and lists February 1, 2027 full consideration.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "kind": "priority",
+        "sourceUrl": "https://aas.org/jobregister/ad/c5cf967e",
+        "description": "Full consideration; later applications may be considered until the position is filled."
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/c5cf967e",
+      "https://apply.interfolio.com/198254"
+    ],
+    "summary": "Two-year visiting faculty appointment open to any physics or astronomy area, beginning in fall 2027.",
+    "notes": [
+      "Four courses per year; research engagement with undergraduates encouraged.",
+      "AAS lists the two-year duration as not extendable.",
+      "Interfolio returned only a JavaScript shell; verified details come from the full employer-submitted AAS advertisement."
+    ],
+    "institutionSources": []
+  },
+  {
+    "cycle": "2026-2027",
+    "kind": "formal-vacancy",
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked.",
+    "id": "marietta-blau-cms-academy-scientist-2027",
+    "institutionId": "marietta-blau-institute",
+    "institutionName": "Marietta Blau Institute for Particle Physics, Austrian Academy of Sciences",
+    "countryCode": "AT",
+    "city": "Vienna",
+    "title": "Academy Scientist in the CMS Group",
+    "rank": [
+      "Academy Scientist"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "CMS",
+      "silicon tracking",
+      "particle detector instrumentation"
+    ],
+    "scope": "core",
+    "cycleEvidence": "Employer posting dated December 10, 2026 and current INSPIRE record specify applications through January 31, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-31",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+        "description": "Employer says applications are open until January 31, 2027; applications are considered until the position is filled. Late submissions are not explicitly authorized."
+      }
+    ],
+    "openUntilFilled": true,
+    "sourceUrls": [
+      "https://oeawnr.onlyfy.jobs/candidate/job/print/rp6ywzje?mode=print&lang=en",
+      "https://oeawnr.onlyfy.jobs/en/job/rp6ywzje",
+      "https://inspirehep.net/api/jobs/3241191"
+    ],
+    "summary": "Five-year independent research appointment in CMS tracking and detector performance, with a possible tenure-assessment route.",
+    "notes": [
+      "Included as an independent research-track opportunity: the candidate develops a research programme, seeks external funding and supervises students.",
+      "Tenure assessment may be requested in consultation with institute management; permanent employment is not guaranteed.",
+      "The January 31 application closing date is retained separately from continued consideration until filled."
+    ],
+    "institutionSources": []
+  },
+  {
+    "id": "kek-accl26-6-2027",
+    "institutionId": "kek-tsukuba",
+    "institutionName": "KEK — Tsukuba campus",
+    "countryCode": "JP",
+    "city": "Tsukuba",
+    "title": "Assistant Professor — high-gradient RF accelerator structures (ACCL26-6)",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "accelerator physics",
+      "instrumentation"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer advertisement released December 3, 2026 for recruitment closing January 27, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-27",
+        "time": "12:00",
+        "timezone": "Asia/Tokyo",
+        "kind": "hard",
+        "sourceUrl": "https://www.kek.jp/wp-content/uploads/2026/12/accl26-6e-5.pdf",
+        "description": "Applications must reach KEK before noon JST."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://www.kek.jp/en/career/accl26-6e",
+      "https://www.kek.jp/wp-content/uploads/2026/12/accl26-6e-5.pdf"
+    ],
+    "summary": "Permanent faculty research in high-gradient normal-conducting RF structures for electron accelerators, with accelerator operation and future-technology development.",
+    "notes": [
+      "One position; no term limit until age 63.",
+      "Workplace is Tsukuba; the advertisement permits a later transfer to Tokai."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Full employer HTML and two-page official PDF read; job number, permanent status, locality and hard deadline verified.",
+    "institutionSources": []
+  },
+  {
+    "id": "cyprus-observational-astrophysics-2027",
+    "institutionId": "university-of-cyprus",
+    "institutionName": "University of Cyprus",
+    "countryCode": "CY",
+    "city": "Nicosia",
+    "title": "Lecturer / Assistant Professor in Observational Astrophysics and Astronomy",
+    "rank": [
+      "Lecturer",
+      "Assistant Professor"
+    ],
+    "fields": [
+      "observational astrophysics",
+      "astronomy"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer-submitted advertisement published December 9, 2026 with February 12, 2027 closing date.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-02-12",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://inspirehep.net/api/jobs/3240063",
+        "description": "Employer-authored advertisement gives the application closing date; no time or timezone stated."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://inspirehep.net/api/jobs/3240063",
+      "https://www.ucy.ac.cy/hr/wp-content/uploads/sites/253/2026/11/FYS_-L-or-AP_ENG-observational-astrophysics-03112026.pdf"
+    ],
+    "summary": "One tenure-track appointment in observational astrophysics and astronomy.",
+    "notes": [
+      "The employer PDF returned HTTP 403; the full employer-submitted INSPIRE description was readable."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Full employer-submitted INSPIRE API advertisement read; tenure-track rank, Nicosia location and February 12 hard deadline stated.",
+    "institutionSources": []
+  },
+  {
+    "id": "asiaa-faculty-2027",
+    "institutionId": "academia-sinica-asiaa",
+    "institutionName": "Academia Sinica — Institute of Astronomy and Astrophysics",
+    "countryCode": "TW",
+    "city": "Taipei",
+    "title": "Faculty Positions in Observation, Theory, or Instrumentation",
+    "rank": [
+      "Assistant Research Fellow",
+      "Associate Research Fellow",
+      "Research Fellow"
+    ],
+    "fields": [
+      "astrophysics",
+      "cosmology",
+      "astronomical instrumentation"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "December 2026 employer and employer-authored AAS recruitment announcement with January 15, 2027 full-consideration date.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "Asia/Taipei",
+        "kind": "priority",
+        "sourceUrl": "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438",
+        "description": "Applications completed by this date in Taiwan time receive full consideration; body does not state a hard closure."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://www.asiaa.sinica.edu.tw/jobopening/ad.php?i=2347996b0dce2317f9556a16d526f438",
+      "https://aas.org/jobregister/ad/e81809cf"
+    ],
+    "summary": "Faculty search spanning observational and theoretical astrophysics, cosmology, compact objects and astronomical instrumentation.",
+    "notes": [
+      "AAS states two positions; the employer seeks assistant, associate and full research fellows.",
+      "Instrumentation expertise is especially encouraged.",
+      "Employer heading says Closing Date, while detailed application instructions specify full consideration; treated as priority rather than definite closure."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Full employer advertisement and AAS employer advertisement read; detailed deadline semantics and Taipei address checked.",
+    "institutionSources": []
+  },
+  {
+    "id": "liege-extreme-density-astrophysics-pa270302",
+    "institutionId": "university-of-liege",
+    "institutionName": "Université de Liège",
+    "countryCode": "BE",
+    "city": "Liège",
+    "title": "Academic Position in Extreme-Density Astrophysics and Multi-Messenger Astronomy (PA270302)",
+    "rank": [
+      "Lecturer"
+    ],
+    "fields": [
+      "astroparticle physics",
+      "theoretical astrophysics",
+      "gravitational waves"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Official call published November 3, 2026, closing January 9, 2027 and starting September 1, 2027.",
+    "startDate": "2027-09-01",
+    "deadlines": [
+      {
+        "date": "2027-01-09",
+        "time": "23:59",
+        "timezone": "Europe/Brussels",
+        "kind": "hard",
+        "sourceUrl": "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf",
+        "description": "Complete applications must be submitted no later than 23:59 Belgian time."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://www.uliege.be/upload/docs/application/pdf/2026-10/fs_ca261023_pa270302_exteme_density_astrophysics_en.pdf"
+    ],
+    "summary": "Theory of compact objects and multi-messenger astronomy, with teaching in astroparticles, nuclear and particle physics.",
+    "notes": [
+      "Initial four-year appointment with evaluation in year three for permanence; exceptional immediate permanent appointment possible.",
+      "Basic appointment grade is lecturer."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Complete four-page employer PDF read, including appointment conditions and exact hard cutoff.",
+    "institutionSources": []
+  },
+  {
+    "id": "unsw-physics-544651-2027",
+    "institutionId": "unsw-sydney",
+    "institutionName": "University of New South Wales — Sydney",
+    "countryCode": "AU",
+    "city": "Sydney",
+    "title": "Lecturer / Senior Lecturer in Physics (544651)",
+    "rank": [
+      "Lecturer",
+      "Senior Lecturer"
+    ],
+    "fields": [
+      "broad physics",
+      "astrophysics",
+      "fundamental physics"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer vacancy live in December 2026; employer-authored AAS announcement dated December 2, 2026 and application deadline January 22, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-22",
+        "time": null,
+        "timezone": null,
+        "kind": "hard",
+        "sourceUrl": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia",
+        "description": "Employer advertisement says applications close January 22; exact cutoff time and timezone not established from the full advertisement."
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-14",
+    "sourceUrls": [
+      "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia",
+      "https://aas.org/jobregister/ad/9558fd1c"
+    ],
+    "summary": "Three continuing faculty roles spanning theoretical and experimental physics, including astrophysics and fundamental physics.",
+    "notes": [
+      "One advertised search covers three positions; not three separate map markers.",
+      "Full-time continuing appointments, Level B or C, in Sydney.",
+      "A cached recruitment-list result mentions 23:55 AEDT but the current opened list did not show this vacancy; exact cutoff is therefore left unset."
+    ],
+    "discovery": "weekly-international-expansion",
+    "verificationBasis": "Complete employer advertisement read via web after direct HTTP challenge; continuing terms, three positions, Sydney and hard deadline confirmed.",
+    "institutionSources": []
+  }
+]

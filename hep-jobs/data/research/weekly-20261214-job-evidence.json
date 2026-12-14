@@ -1,0 +1,98 @@
+[
+  {
+    "jobId": "asiaa-faculty-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-2c0ee028445c",
+      "source-66c65c9ca632"
+    ],
+    "summary": "Full employer advertisement and AAS employer advertisement read; detailed deadline semantics and Taipei address checked."
+  },
+  {
+    "jobId": "csun-astrophysics-2738-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-5d2da03c9448",
+      "source-7b75e6cb28cb"
+    ],
+    "summary": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked."
+  },
+  {
+    "jobId": "george-washington-teaching-physics-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-49ab12f4730a",
+      "source-49759308f2bc"
+    ],
+    "summary": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked."
+  },
+  {
+    "jobId": "kek-accl26-6-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-37baa4327a75",
+      "source-481ea35755b9"
+    ],
+    "summary": "Full employer HTML and two-page official PDF read; job number, permanent status, locality and hard deadline verified."
+  },
+  {
+    "jobId": "marietta-blau-cms-academy-scientist-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-9ea21eb5c79f",
+      "source-4ad439b3e503"
+    ],
+    "summary": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked."
+  },
+  {
+    "jobId": "swarthmore-visiting-physics-astronomy-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-4d60f836977c"
+    ],
+    "summary": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked."
+  },
+  {
+    "jobId": "ucsc-experimental-particle-jpf02144-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-1c169ee10bd0",
+      "source-23a161132ed8",
+      "source-82c125b9708a"
+    ],
+    "summary": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked."
+  },
+  {
+    "jobId": "cyprus-observational-astrophysics-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-f4d3688ba31b"
+    ],
+    "summary": "Full employer-submitted INSPIRE API advertisement read; tenure-track rank, Nicosia location and February 12 hard deadline stated."
+  },
+  {
+    "jobId": "nebraska-lincoln-experimental-hep-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-d4389945a20f",
+      "source-b9c65bf8d8ab"
+    ],
+    "summary": "Full current employer or employer-submitted advertisement read; appointment type and deadline meaning checked."
+  },
+  {
+    "jobId": "unsw-physics-544651-2027",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-843f93f794c7"
+    ],
+    "summary": "Complete employer advertisement read via web after direct HTTP challenge; continuing terms, three positions, Sydney and hard deadline confirmed."
+  },
+  {
+    "jobId": "liege-extreme-density-astrophysics-pa270302",
+    "checkedOn": "2026-12-14",
+    "sourceIds": [
+      "source-8bfd170e1a54"
+    ],
+    "summary": "Complete four-page employer PDF read, including appointment conditions and exact hard cutoff."
+  }
+]
