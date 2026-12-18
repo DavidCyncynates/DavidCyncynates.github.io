@@ -313,7 +313,8 @@
       width: 100%; height: 100%; object-fit: cover; object-position: var(--preview-position, 50% 50%);
       transform: scale(1.08); filter: var(--preview-filter); mix-blend-mode: var(--preview-blend);
     }
-    .preview-natural-scale .paper-image-layer img { transform: scale(1); }
+    .preview-contain .paper-image-layer { mix-blend-mode: var(--preview-blend); }
+    .preview-contain .paper-image-layer img { object-fit: contain; transform: none; }
     .feature-paper.is-preview-visible .paper-image-layer { opacity: var(--feature-preview-opacity); }
     .publication .paper-image-layer {
       inset: 0 0 0 50%;
@@ -630,11 +631,11 @@
         </div>
 
         <div class="feature-grid">
-          <article class="feature-paper preview-natural-scale" data-paper-preview="assets/physics-art/axiverse-baryogenesis.webp">
-            <div class="feature-top"><span>2026</span><span>Baryogenesis</span></div>
-            <h3><a href="https://arxiv.org/abs/2610.20706" target="_blank" rel="noopener noreferrer">Technically Natural Baryogenesis with the QCD Axion</a></h3>
-            <p>with Pouya Asadi and Stefania Gori</p>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2610.20706" target="_blank" rel="noopener noreferrer">arXiv:2610.20706 ↗</a></div>
+          <article class="feature-paper preview-contain" data-paper-preview="assets/paper-previews/2612.27360.webp">
+            <div class="feature-top"><span>2026</span><span>Black holes</span></div>
+            <h3><a href="https://arxiv.org/abs/2612.27360" target="_blank" rel="noopener noreferrer">Superradiant Reverberation Mapping</a></h3>
+            <p>with Cyril Creque-Sarbinowski and Amelia Drew</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2612.27360" target="_blank" rel="noopener noreferrer">arXiv:2612.27360 ↗</a></div>
           </article>
           <article class="feature-paper" data-paper-preview="assets/paper-previews/2602.23424.webp" data-preview-position="50% 54%">
             <div class="feature-top"><span>2026</span><span>Axions</span></div>
@@ -658,6 +659,11 @@
             <div class="pub-year">2026</div>
             <div><h3 class="pub-title"><a href="https://arxiv.org/abs/2611.10114" target="_blank" rel="noopener noreferrer">Collider-observable curvaton</a></h3><p class="pub-authors">David Cyncynates and Takuya Okawa</p></div>
             <a class="journal-link" href="https://arxiv.org/abs/2611.10114" target="_blank" rel="noopener noreferrer">arXiv:2611.10114 ↗</a>
+          </article>
+          <article class="publication" data-paper-preview="assets/physics-art/axiverse-baryogenesis.webp">
+            <div class="pub-year">2026</div>
+            <div><h3 class="pub-title"><a href="https://arxiv.org/abs/2610.20706" target="_blank" rel="noopener noreferrer">Technically Natural Baryogenesis with the QCD Axion</a></h3><p class="pub-authors">Pouya Asadi, David Cyncynates, and Stefania Gori</p></div>
+            <a class="journal-link" href="https://arxiv.org/abs/2610.20706" target="_blank" rel="noopener noreferrer">arXiv:2610.20706 ↗</a>
           </article>
           <article class="publication" data-paper-preview="assets/paper-previews/2511.15794.webp">
             <div class="pub-year">2025</div>
