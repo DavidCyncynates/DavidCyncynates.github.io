@@ -322,6 +322,8 @@
       mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.35) 38%, #000 88%);
     }
     .publication .paper-image-layer img { transform: scale(1.02); }
+    /* Keep the plot's centerline 6px below the row, even when the title wraps. */
+    .preview-above-axis .paper-image-layer img { height: calc(200% + 12px); }
     .publication.is-preview-visible .paper-image-layer { opacity: var(--row-preview-opacity); }
     .publication.is-preview-visible .pub-title,
     .publication.is-preview-visible .pub-authors,
@@ -660,7 +662,7 @@
             <div><h3 class="pub-title"><a href="https://arxiv.org/abs/2611.10114" target="_blank" rel="noopener noreferrer">Collider-observable curvaton</a></h3><p class="pub-authors">David Cyncynates and Takuya Okawa</p></div>
             <a class="journal-link" href="https://arxiv.org/abs/2611.10114" target="_blank" rel="noopener noreferrer">arXiv:2611.10114 ↗</a>
           </article>
-          <article class="publication" data-paper-preview="assets/physics-art/axiverse-baryogenesis.webp">
+          <article class="publication preview-above-axis" data-paper-preview="assets/physics-art/axiverse-baryogenesis.webp">
             <div class="pub-year">2026</div>
             <div><h3 class="pub-title"><a href="https://arxiv.org/abs/2610.20706" target="_blank" rel="noopener noreferrer">Technically Natural Baryogenesis with the QCD Axion</a></h3><p class="pub-authors">Pouya Asadi, David Cyncynates, and Stefania Gori</p></div>
             <a class="journal-link" href="https://arxiv.org/abs/2610.20706" target="_blank" rel="noopener noreferrer">arXiv:2610.20706 ↗</a>
