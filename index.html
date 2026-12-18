@@ -322,8 +322,8 @@
       mask-image: linear-gradient(to right, transparent 0%, rgba(0,0,0,.35) 38%, #000 88%);
     }
     .publication .paper-image-layer img { transform: scale(1.02); }
-    /* Keep the plot's centerline 6px below the row, even when the title wraps. */
-    .preview-above-axis .paper-image-layer img { height: calc(200% + 12px); }
+    /* Bring the peaks on the left of the plot into the visible part of the fade. */
+    .preview-baryogenesis .paper-image-layer img { width: 185%; max-width: none; }
     .publication.is-preview-visible .paper-image-layer { opacity: var(--row-preview-opacity); }
     .publication.is-preview-visible .pub-title,
     .publication.is-preview-visible .pub-authors,
@@ -378,6 +378,7 @@
     .art-caption h3 a { text-decoration: none; }
     .art-caption h3 a:hover { color: var(--accent); }
     .art-caption p { max-width: 42rem; margin: .28rem 0 0; color: var(--muted); font-size: .8rem; line-height: 1.42; }
+    .video-references { display: flex; flex-wrap: wrap; gap: .15rem 1.15rem; }
     .art-file-link { color: var(--accent-dark); font-size: .78rem; font-weight: 800; text-decoration: none; white-space: nowrap; }
     .art-file-link:hover { text-decoration: underline; text-underline-offset: .2em; }
 
@@ -588,7 +589,10 @@
             <figcaption class="art-caption">
               <div>
                 <h3>Iron echoes · MAD / SANE</h3>
-                <p>GRMHD data: <a href="https://ui.adsabs.harvard.edu/abs/2025ApJS..277...16D/abstract" target="_blank" rel="noopener noreferrer">Dhruv et al. (2025), ApJS 277, 16</a>.</p>
+                <p class="video-references">
+                  <a href="https://arxiv.org/abs/2612.27360" target="_blank" rel="noopener noreferrer">Superradiant Reverberation Mapping</a>
+                  <span>GRMHD data: <a href="https://ui.adsabs.harvard.edu/abs/2025ApJS..277...16D/abstract" target="_blank" rel="noopener noreferrer">Dhruv et al. (2025), ApJS 277, 16</a>.</span>
+                </p>
               </div>
               <a class="art-file-link" href="assets/physics-art/gaussian-iron-echoes.mp4?v=20f399b9f70b" target="_blank" rel="noopener">MP4 ↗</a>
             </figcaption>
@@ -662,7 +666,7 @@
             <div><h3 class="pub-title"><a href="https://arxiv.org/abs/2611.10114" target="_blank" rel="noopener noreferrer">Collider-observable curvaton</a></h3><p class="pub-authors">David Cyncynates and Takuya Okawa</p></div>
             <a class="journal-link" href="https://arxiv.org/abs/2611.10114" target="_blank" rel="noopener noreferrer">arXiv:2611.10114 ↗</a>
           </article>
-          <article class="publication preview-above-axis" data-paper-preview="assets/physics-art/axiverse-baryogenesis.webp">
+          <article class="publication preview-baryogenesis" data-paper-preview="assets/physics-art/axiverse-baryogenesis.webp" data-preview-position="50% 24%">
             <div class="pub-year">2026</div>
             <div><h3 class="pub-title"><a href="https://arxiv.org/abs/2610.20706" target="_blank" rel="noopener noreferrer">Technically Natural Baryogenesis with the QCD Axion</a></h3><p class="pub-authors">Pouya Asadi, David Cyncynates, and Stefania Gori</p></div>
             <a class="journal-link" href="https://arxiv.org/abs/2610.20706" target="_blank" rel="noopener noreferrer">arXiv:2610.20706 ↗</a>
