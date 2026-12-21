@@ -3,9 +3,9 @@
     "cycle": "2026-2027",
     "kind": "formal-vacancy",
     "verification": "verified",
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-21",
     "discovery": "weekly-public-source-sweep",
-    "verificationBasis": "Read full employer or employer-submitted current advertisement; cycle and exact deadline meaning retained.",
+    "verificationBasis": "The ICCUB advertisement gives 23:59 for full consideration without stating a time zone.",
     "id": "barcelona-iccub-senior-experimental-gravitational-waves-2027",
     "institutionId": "university-barcelona",
     "institutionName": "University of Barcelona / Institute of Cosmos Sciences",
@@ -27,10 +27,10 @@
     "deadlines": [
       {
         "date": "2027-01-31",
-        "time": null,
+        "time": "23:59",
         "timezone": null,
         "kind": "priority",
-        "sourceUrl": "https://inspirehep.net/api/jobs/3235756",
+        "sourceUrl": "https://icc.ub.edu/node/1793683",
         "description": "Applications received by January 31, 2027 receive full consideration; no final cutoff stated."
       }
     ],

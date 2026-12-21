@@ -30006,5 +30006,4528 @@
       "source-6de62612a816",
       "source-d6bcda16a105"
     ]
+  },
+  {
+    "institutionId": "academia-sinica-asiaa",
+    "checkedAt": "2026-12-21T10:18:24.873428+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-2c0ee028445c",
+        "checkedAt": "2026-12-21T10:04:00.893274+00:00"
+      },
+      {
+        "sourceId": "source-66c65c9ca632",
+        "checkedAt": "2026-12-21T10:04:29.071612+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "academia-sinica-iop",
+    "checkedAt": "2026-12-21T10:18:24.873537+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-149cf53edc12",
+      "source-437d3811a20b",
+      "source-8ca843b22c19",
+      "source-f390cfda612a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-437d3811a20b",
+        "checkedAt": "2026-12-21T10:09:49.089713+00:00"
+      },
+      {
+        "sourceId": "source-f390cfda612a",
+        "checkedAt": "2026-12-21T10:09:49.089821+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "asu-tempe",
+    "checkedAt": "2026-12-21T10:18:24.873545+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-00ad4ca9db06",
+        "checkedAt": "2026-12-21T10:16:43+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "bimsa-beijing",
+    "checkedAt": "2026-12-21T10:18:24.873552+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-59410b9d6c14",
+      "source-dcd9c6e34696"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-ebf3564cec1e",
+        "checkedAt": "2026-12-21T10:03:38+00:00"
+      },
+      {
+        "sourceId": "source-7460f0c0b8fe",
+        "checkedAt": "2026-12-21T10:05:57+00:00"
+      },
+      {
+        "sourceId": "source-dcd9c6e34696",
+        "checkedAt": "2026-12-21T10:07:00+00:00"
+      },
+      {
+        "sourceId": "source-59410b9d6c14",
+        "checkedAt": "2026-12-21T10:07:00+00:00"
+      },
+      {
+        "sourceId": "source-f6671273628b",
+        "checkedAt": "2026-12-21T10:07:04+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 advertisements or supporting documents, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "wuppertal-gsi",
+    "checkedAt": "2026-12-21T10:18:24.873562+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-2b8f5aee4832",
+        "checkedAt": "2026-12-21T10:06:07+00:00"
+      },
+      {
+        "sourceId": "source-a3f1d7ec848e",
+        "checkedAt": "2026-12-21T10:06:35+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "binghamton",
+    "checkedAt": "2026-12-21T10:18:24.873568+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-b27bf6c77cc4",
+      "source-ca1372f393d9"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-ca1372f393d9",
+        "checkedAt": "2026-12-21T10:03:57.090431+00:00"
+      },
+      {
+        "sourceId": "source-b27bf6c77cc4",
+        "checkedAt": "2026-12-21T10:04:03.402414+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "cern",
+    "checkedAt": "2026-12-21T10:18:24.873574+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0179aea01f0c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0179aea01f0c",
+        "checkedAt": "2026-12-21T10:03:58.082936+00:00"
+      },
+      {
+        "sourceId": "source-da1b6e0e084c",
+        "checkedAt": "2026-12-21T10:04:18.807503+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "cnrs-multihost",
+    "checkedAt": "2026-12-21T10:18:24.873581+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-2817a357826a",
+      "source-38768b3a5b5c",
+      "source-536501849d4c",
+      "source-aa52c0e01c58"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-14eb251a168e",
+        "checkedAt": "2026-12-21T10:03:51.876828+00:00"
+      },
+      {
+        "sourceId": "source-aa52c0e01c58",
+        "checkedAt": "2026-12-21T10:04:08.217990+00:00"
+      },
+      {
+        "sourceId": "source-528b76bb3d6d",
+        "checkedAt": "2026-12-21T10:04:20.746909+00:00"
+      },
+      {
+        "sourceId": "source-923128b21310",
+        "checkedAt": "2026-12-21T10:04:24.477237+00:00"
+      },
+      {
+        "sourceId": "source-d68f8da4bae7",
+        "checkedAt": "2026-12-21T10:04:26.100641+00:00"
+      },
+      {
+        "sourceId": "source-03c0a39fd0ac",
+        "checkedAt": "2026-12-21T10:04:59.786941+00:00"
+      },
+      {
+        "sourceId": "source-db47a61c8aa4",
+        "checkedAt": "2026-12-21T10:05:12.791442+00:00"
+      },
+      {
+        "sourceId": "source-2817a357826a",
+        "checkedAt": "2026-12-21T10:05:16.024247+00:00"
+      },
+      {
+        "sourceId": "source-38768b3a5b5c",
+        "checkedAt": "2026-12-21T10:05:18.425142+00:00"
+      },
+      {
+        "sourceId": "source-d5a626945be6",
+        "checkedAt": "2026-12-21T10:06:28+00:00"
+      },
+      {
+        "sourceId": "source-536501849d4c",
+        "checkedAt": "2026-12-21T10:09:49.088931+00:00"
+      },
+      {
+        "sourceId": "source-c1de9758a2a8",
+        "checkedAt": "2026-12-21T10:10:32.815487+00:00"
+      },
+      {
+        "sourceId": "source-a0e54f923382",
+        "checkedAt": "2026-12-21T10:10:33.717097+00:00"
+      },
+      {
+        "sourceId": "source-aeb077c7ea5b",
+        "checkedAt": "2026-12-21T10:10:34.544600+00:00"
+      },
+      {
+        "sourceId": "source-db8362900b8d",
+        "checkedAt": "2026-12-21T10:10:35.384144+00:00"
+      },
+      {
+        "sourceId": "source-9b27e5e588cd",
+        "checkedAt": "2026-12-21T10:10:36.212683+00:00"
+      },
+      {
+        "sourceId": "source-a1d3cdf4cbea",
+        "checkedAt": "2026-12-21T10:10:37.049577+00:00"
+      },
+      {
+        "sourceId": "source-c502ce59a4f5",
+        "checkedAt": "2026-12-21T10:10:37.884654+00:00"
+      },
+      {
+        "sourceId": "source-0c691cf654a5",
+        "checkedAt": "2026-12-21T10:10:38.700966+00:00"
+      },
+      {
+        "sourceId": "source-3fa0959a98c4",
+        "checkedAt": "2026-12-21T10:10:53.293107+00:00"
+      },
+      {
+        "sourceId": "source-13eb2fa65310",
+        "checkedAt": "2026-12-21T10:10:54.122047+00:00"
+      },
+      {
+        "sourceId": "source-e6f981013bda",
+        "checkedAt": "2026-12-21T10:10:54.953966+00:00"
+      },
+      {
+        "sourceId": "source-dee950f0e335",
+        "checkedAt": "2026-12-21T10:10:55.781289+00:00"
+      },
+      {
+        "sourceId": "source-75274d9be3a1",
+        "checkedAt": "2026-12-21T10:10:56.606867+00:00"
+      },
+      {
+        "sourceId": "source-4aa8131e974a",
+        "checkedAt": "2026-12-21T10:11:35+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (22 advertisements or supporting documents, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "caltech",
+    "checkedAt": "2026-12-21T10:18:24.873589+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-3e4dc1230661",
+      "source-fd1cfe6a551b"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-fd1cfe6a551b",
+        "checkedAt": "2026-12-21T10:04:04.139833+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "california-state-northridge",
+    "checkedAt": "2026-12-21T10:18:24.873594+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-5d2da03c9448",
+        "checkedAt": "2026-12-21T10:04:01.863102+00:00"
+      },
+      {
+        "sourceId": "source-7b75e6cb28cb",
+        "checkedAt": "2026-12-21T10:04:30.525764+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "carnegie-mellon",
+    "checkedAt": "2026-12-21T10:18:24.873598+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-488991baa7d1",
+      "source-702548789c63",
+      "source-7817c7cc3bf7",
+      "source-b006131a9ea0",
+      "source-f8bdcdc4d0d3"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-b006131a9ea0",
+        "checkedAt": "2026-12-21T10:04:03.363066+00:00"
+      },
+      {
+        "sourceId": "source-1f81a82e3778",
+        "checkedAt": "2026-12-21T10:04:23.896518+00:00"
+      },
+      {
+        "sourceId": "source-488991baa7d1",
+        "checkedAt": "2026-12-21T10:04:25.657748+00:00"
+      },
+      {
+        "sourceId": "source-702548789c63",
+        "checkedAt": "2026-12-21T10:04:29.853855+00:00"
+      },
+      {
+        "sourceId": "source-f8bdcdc4d0d3",
+        "checkedAt": "2026-12-21T10:04:34.390343+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "central-michigan",
+    "checkedAt": "2026-12-21T10:18:24.873603+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-54d855791242",
+        "checkedAt": "2026-12-21T10:06:07+00:00"
+      },
+      {
+        "sourceId": "source-0632384e366d",
+        "checkedAt": "2026-12-21T10:06:28+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "colorado-school-mines",
+    "checkedAt": "2026-12-21T10:18:24.873607+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-a9e974a0b4d7",
+      "source-d41236da1b73"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-a9e974a0b4d7",
+        "checkedAt": "2026-12-21T10:04:03.096889+00:00"
+      },
+      {
+        "sourceId": "source-d41236da1b73",
+        "checkedAt": "2026-12-21T10:04:47.607283+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "cornell-university",
+    "checkedAt": "2026-12-21T10:18:24.873613+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-1c71a7326096",
+      "source-4aaaf536ea0c",
+      "source-521ef59034d1",
+      "source-627a39eb7455",
+      "source-9fa09d5669a0",
+      "source-a59d4a5d82d2",
+      "source-aaf583b2c135",
+      "source-e1e02a466f35",
+      "source-f59221c06ef0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1c71a7326096",
+        "checkedAt": "2026-12-21T10:04:10.216776+00:00"
+      },
+      {
+        "sourceId": "source-521ef59034d1",
+        "checkedAt": "2026-12-21T10:04:10.435067+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 recruitment pages).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "desy",
+    "checkedAt": "2026-12-21T10:18:24.873618+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-4bd35945176e",
+      "source-775e5bf850f7",
+      "source-a9982f7e56c2"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-4bd35945176e",
+        "checkedAt": "2026-12-21T10:03:57.823801+00:00"
+      },
+      {
+        "sourceId": "source-a9982f7e56c2",
+        "checkedAt": "2026-12-21T10:03:57.938451+00:00"
+      },
+      {
+        "sourceId": "source-775e5bf850f7",
+        "checkedAt": "2026-12-21T10:04:18.542627+00:00"
+      },
+      {
+        "sourceId": "source-e5ba42c53948",
+        "checkedAt": "2026-12-21T10:04:18.600416+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "durham-university",
+    "checkedAt": "2026-12-21T10:18:24.873623+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-19cbdb644a34",
+      "source-554c38c80000",
+      "source-b6cb1230f9ac"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-b6cb1230f9ac",
+        "checkedAt": "2026-12-21T10:03:59.264768+00:00"
+      },
+      {
+        "sourceId": "source-604fd949d311",
+        "checkedAt": "2026-12-21T10:04:07.758641+00:00"
+      },
+      {
+        "sourceId": "source-707fc778105d",
+        "checkedAt": "2026-12-21T10:04:10.656950+00:00"
+      },
+      {
+        "sourceId": "source-3a4d8e011c9a",
+        "checkedAt": "2026-12-21T10:04:19.720267+00:00"
+      },
+      {
+        "sourceId": "source-554c38c80000",
+        "checkedAt": "2026-12-21T10:05:14.426456+00:00"
+      },
+      {
+        "sourceId": "source-19cbdb644a34",
+        "checkedAt": "2026-12-21T10:05:17.630279+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages, 4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "elte",
+    "checkedAt": "2026-12-21T10:18:24.873629+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-5272d43aac0e"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-24d7b92a63b0",
+        "checkedAt": "2026-12-21T10:03:53.211541+00:00"
+      },
+      {
+        "sourceId": "source-5272d43aac0e",
+        "checkedAt": "2026-12-21T10:04:14.907730+00:00"
+      },
+      {
+        "sourceId": "source-96b2a1fc3254",
+        "checkedAt": "2026-12-21T10:04:21.985083+00:00"
+      },
+      {
+        "sourceId": "source-5c214c3196fc",
+        "checkedAt": "2026-12-21T10:05:03.026296+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 advertisements or supporting documents, 1 department pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "federal-university-abc",
+    "checkedAt": "2026-12-21T10:18:24.873634+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0212fe9e0d08",
+      "source-23a3d6e6bca8",
+      "source-4f512ee00020",
+      "source-bf83c7d3e2b6",
+      "source-c6f3a29c0e2c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0212fe9e0d08",
+        "checkedAt": "2026-12-21T10:03:51.876746+00:00"
+      },
+      {
+        "sourceId": "source-23a3d6e6bca8",
+        "checkedAt": "2026-12-21T10:04:13.352416+00:00"
+      },
+      {
+        "sourceId": "source-4f512ee00020",
+        "checkedAt": "2026-12-21T10:04:20.666891+00:00"
+      },
+      {
+        "sourceId": "source-bf83c7d3e2b6",
+        "checkedAt": "2026-12-21T10:04:24.389449+00:00"
+      },
+      {
+        "sourceId": "source-c6f3a29c0e2c",
+        "checkedAt": "2026-12-21T10:04:26.067511+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (5 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "florida-state-university",
+    "checkedAt": "2026-12-21T10:18:24.873639+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-bd4c80cd09c9"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1fdd1f4f3e5d",
+        "checkedAt": "2026-12-21T10:04:25.419345+00:00"
+      },
+      {
+        "sourceId": "source-f0cc813619dd",
+        "checkedAt": "2026-12-21T10:04:53.266009+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "igfae",
+    "checkedAt": "2026-12-21T10:18:24.873645+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-2adf0c3441b2",
+      "source-6b5fcece38d9",
+      "source-9b95b752b436",
+      "source-9dece7c05f96",
+      "source-a91778bf9009"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-9f8292ac2811",
+        "checkedAt": "2026-12-21T10:03:51.876632+00:00"
+      },
+      {
+        "sourceId": "source-2c965c7b83a9",
+        "checkedAt": "2026-12-21T10:03:55.492925+00:00"
+      },
+      {
+        "sourceId": "source-5f76f5293cad",
+        "checkedAt": "2026-12-21T10:04:13.326682+00:00"
+      },
+      {
+        "sourceId": "source-45441f44409d",
+        "checkedAt": "2026-12-21T10:04:16.510302+00:00"
+      },
+      {
+        "sourceId": "source-d82d2ac97159",
+        "checkedAt": "2026-12-21T10:04:20.624316+00:00"
+      },
+      {
+        "sourceId": "source-dd747f06dda6",
+        "checkedAt": "2026-12-21T10:04:23.612020+00:00"
+      },
+      {
+        "sourceId": "source-1e3f22612344",
+        "checkedAt": "2026-12-21T10:04:24.366644+00:00"
+      },
+      {
+        "sourceId": "source-6b5fcece38d9",
+        "checkedAt": "2026-12-21T10:05:20.805572+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (7 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "george-washington-university",
+    "checkedAt": "2026-12-21T10:18:24.873650+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-49ab12f4730a",
+        "checkedAt": "2026-12-21T10:04:01.387442+00:00"
+      },
+      {
+        "sourceId": "source-49759308f2bc",
+        "checkedAt": "2026-12-21T10:04:34.625303+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "georgia-tech",
+    "checkedAt": "2026-12-21T10:18:24.873654+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-27f3be074a12",
+      "source-2a9f96ccebf3",
+      "source-2da2fc47b426",
+      "source-f70fc5b4d2fe"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2da2fc47b426",
+        "checkedAt": "2026-12-21T10:04:00.997138+00:00"
+      },
+      {
+        "sourceId": "source-2a9f96ccebf3",
+        "checkedAt": "2026-12-21T10:04:28.788669+00:00"
+      },
+      {
+        "sourceId": "source-bd42d5bb275e",
+        "checkedAt": "2026-12-21T10:04:45.198505+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "grinnell-college",
+    "checkedAt": "2026-12-21T10:18:24.873658+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-dbe71983fb4c",
+        "checkedAt": "2026-12-21T10:06:07+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "helsinki-institute-physics",
+    "checkedAt": "2026-12-21T10:18:24.873662+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-027c0a8cb93e",
+      "source-102778ff1f84",
+      "source-6a29a67ead4d",
+      "source-f303bd2d57f0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-102778ff1f84",
+        "checkedAt": "2026-12-21T10:04:05.748451+00:00"
+      },
+      {
+        "sourceId": "source-f303bd2d57f0",
+        "checkedAt": "2026-12-21T10:04:06.986053+00:00"
+      },
+      {
+        "sourceId": "source-027c0a8cb93e",
+        "checkedAt": "2026-12-21T10:04:56.527047+00:00"
+      },
+      {
+        "sourceId": "source-6a29a67ead4d",
+        "checkedAt": "2026-12-21T10:05:06.263723+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 department pages, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "hkust",
+    "checkedAt": "2026-12-21T10:18:24.873668+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-02b3e5972587",
+      "source-0a4852140122",
+      "source-565607abe2f3",
+      "source-b49e390adb23"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-565607abe2f3",
+        "checkedAt": "2026-12-21T10:04:05.465461+00:00"
+      },
+      {
+        "sourceId": "source-02b3e5972587",
+        "checkedAt": "2026-12-21T10:04:12.645995+00:00"
+      },
+      {
+        "sourceId": "source-0a4852140122",
+        "checkedAt": "2026-12-21T10:04:20.082447+00:00"
+      },
+      {
+        "sourceId": "source-b49e390adb23",
+        "checkedAt": "2026-12-21T10:04:35.973233+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "ictp-saifr",
+    "checkedAt": "2026-12-21T10:18:24.873672+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-2a0497a7a4c4",
+      "source-a3071aae25d7",
+      "source-aeaee72997fa"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2a0497a7a4c4",
+        "checkedAt": "2026-12-21T10:03:53.533784+00:00"
+      },
+      {
+        "sourceId": "source-a3071aae25d7",
+        "checkedAt": "2026-12-21T10:04:15.034371+00:00"
+      },
+      {
+        "sourceId": "source-aeaee72997fa",
+        "checkedAt": "2026-12-21T10:04:22.080039+00:00"
+      },
+      {
+        "sourceId": "source-61747b79380e",
+        "checkedAt": "2026-12-21T10:04:31.665435+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "imperial-college-london",
+    "checkedAt": "2026-12-21T10:18:24.873678+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-019793a6a784",
+      "source-1ea8777c3ef3",
+      "source-2e73a33989ed",
+      "source-4abfc7034cdc",
+      "source-71fe417d1501",
+      "source-7368325cdc63",
+      "source-871cca6e5500",
+      "source-922cdac5a1e4",
+      "source-e73c40f72b53",
+      "source-e94d0521847e",
+      "source-fad02182d75d"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-922cdac5a1e4",
+        "checkedAt": "2026-12-21T10:03:51.878728+00:00"
+      },
+      {
+        "sourceId": "source-019793a6a784",
+        "checkedAt": "2026-12-21T10:04:14.298755+00:00"
+      },
+      {
+        "sourceId": "source-1ea8777c3ef3",
+        "checkedAt": "2026-12-21T10:04:20.847727+00:00"
+      },
+      {
+        "sourceId": "source-2e73a33989ed",
+        "checkedAt": "2026-12-21T10:04:24.861204+00:00"
+      },
+      {
+        "sourceId": "source-fad02182d75d",
+        "checkedAt": "2026-12-21T10:04:26.099587+00:00"
+      },
+      {
+        "sourceId": "source-e73c40f72b53",
+        "checkedAt": "2026-12-21T10:04:57.328170+00:00"
+      },
+      {
+        "sourceId": "source-4abfc7034cdc",
+        "checkedAt": "2026-12-21T10:05:20.015592+00:00"
+      },
+      {
+        "sourceId": "source-7368325cdc63",
+        "checkedAt": "2026-12-21T10:05:21.603789+00:00"
+      },
+      {
+        "sourceId": "source-e94d0521847e",
+        "checkedAt": "2026-12-21T10:05:25.571340+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 department pages, 8 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "iit-madras",
+    "checkedAt": "2026-12-21T10:18:24.873685+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-198898899ed7",
+      "source-2049783e7a38",
+      "source-6b95102e3231",
+      "source-6fc7710e5cad",
+      "source-9ba1ec81e1c4",
+      "source-b844a9ba1236",
+      "source-c1a5488a47c1"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-198898899ed7",
+        "checkedAt": "2026-12-21T10:03:57.667912+00:00"
+      },
+      {
+        "sourceId": "source-6b95102e3231",
+        "checkedAt": "2026-12-21T10:03:58.340950+00:00"
+      },
+      {
+        "sourceId": "source-b844a9ba1236",
+        "checkedAt": "2026-12-21T10:04:05.651808+00:00"
+      },
+      {
+        "sourceId": "source-2049783e7a38",
+        "checkedAt": "2026-12-21T10:04:07.377181+00:00"
+      },
+      {
+        "sourceId": "source-9ba1ec81e1c4",
+        "checkedAt": "2026-12-21T10:04:11.373902+00:00"
+      },
+      {
+        "sourceId": "source-6fc7710e5cad",
+        "checkedAt": "2026-12-21T10:04:18.453373+00:00"
+      },
+      {
+        "sourceId": "source-c1a5488a47c1",
+        "checkedAt": "2026-12-21T10:04:18.960714+00:00"
+      },
+      {
+        "sourceId": "source-10c75de040b9",
+        "checkedAt": "2026-12-21T10:05:13.597149+00:00"
+      },
+      {
+        "sourceId": "source-e59e794b61a5",
+        "checkedAt": "2026-12-21T10:05:24.770249+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 4 department pages, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "ifae",
+    "checkedAt": "2026-12-21T10:18:24.873690+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-3d0ed61561ac",
+      "source-4b910fd737a5",
+      "source-55231d7006aa",
+      "source-cfaef6d207a0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-e0992a517b3b",
+        "checkedAt": "2026-12-21T10:03:57.864700+00:00"
+      },
+      {
+        "sourceId": "source-3d0ed61561ac",
+        "checkedAt": "2026-12-21T10:04:18.542945+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "ihep-cas",
+    "checkedAt": "2026-12-21T10:18:24.873694+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-08922ee3c1ba",
+      "source-22faf5aa715c",
+      "source-36b19483d408",
+      "source-3d9c9a305a95",
+      "source-40ed279b1902",
+      "source-546ee32f4af1",
+      "source-5503ea4a813c",
+      "source-7aa55634f621",
+      "source-91cad0559e95",
+      "source-a4e176f8af0e",
+      "source-b36141b5cd17",
+      "source-bfc57f35426c",
+      "source-d0064285e7b3",
+      "source-d2dfc4cfe02f",
+      "source-e001da596b39",
+      "source-e00b41715349",
+      "source-f31fb8133e84"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-3d9c9a305a95",
+        "checkedAt": "2026-12-21T10:03:54.998283+00:00"
+      },
+      {
+        "sourceId": "source-d0064285e7b3",
+        "checkedAt": "2026-12-21T10:04:04.557352+00:00"
+      },
+      {
+        "sourceId": "source-40ed279b1902",
+        "checkedAt": "2026-12-21T10:04:16.069364+00:00"
+      },
+      {
+        "sourceId": "source-e001da596b39",
+        "checkedAt": "2026-12-21T10:04:23.072643+00:00"
+      },
+      {
+        "sourceId": "source-4d42cdc1ff11",
+        "checkedAt": "2026-12-21T10:04:36.221818+00:00"
+      },
+      {
+        "sourceId": "source-cf8acf1c8536",
+        "checkedAt": "2026-12-21T10:04:46.001651+00:00"
+      },
+      {
+        "sourceId": "source-ea9df1e1ab1e",
+        "checkedAt": "2026-12-21T10:04:50.844789+00:00"
+      },
+      {
+        "sourceId": "source-ec0bcbaad2fe",
+        "checkedAt": "2026-12-21T10:04:51.638392+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (6 advertisements or supporting documents, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "3 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "iop-bhubaneswar",
+    "checkedAt": "2026-12-21T10:18:24.873699+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-35f6965f0963",
+      "source-871d432d25ec"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-871d432d25ec",
+        "checkedAt": "2026-12-21T10:04:04.593701+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "itp-chinese-academy-sciences",
+    "checkedAt": "2026-12-21T10:18:24.873702+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-d47bc6536ea8",
+        "checkedAt": "2026-12-21T10:04:48.424672+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "jaxa-isas-sagamihara",
+    "checkedAt": "2026-12-21T10:18:24.873705+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-25dbc62f56a9",
+      "source-c2d9f6379a42",
+      "source-eb0bd371f4cc"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-25dbc62f56a9",
+        "checkedAt": "2026-12-21T10:03:58.686016+00:00"
+      },
+      {
+        "sourceId": "source-c2d9f6379a42",
+        "checkedAt": "2026-12-21T10:04:19.425125+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "james-madison",
+    "checkedAt": "2026-12-21T10:18:24.873709+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-20b204f422a2",
+      "source-59abf896e8f8",
+      "source-70769475c860",
+      "source-7351354ac384",
+      "source-77c98a46829b",
+      "source-c20571552e35",
+      "source-de60cbacd041"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1dc2afc552d4",
+        "checkedAt": "2026-12-21T10:04:00.243464+00:00"
+      },
+      {
+        "sourceId": "source-c20571552e35",
+        "checkedAt": "2026-12-21T10:04:10.839121+00:00"
+      },
+      {
+        "sourceId": "source-de60cbacd041",
+        "checkedAt": "2026-12-21T10:04:40.965483+00:00"
+      },
+      {
+        "sourceId": "source-20b204f422a2",
+        "checkedAt": "2026-12-21T10:04:46.433437+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "jilin-university",
+    "checkedAt": "2026-12-21T10:18:24.873714+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-1504cbd84660",
+      "source-24e5e4faae16",
+      "source-3bee74ff9505",
+      "source-40c4dc00ea0d",
+      "source-d4c16030a61a",
+      "source-ebfd5336f40f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-d4c16030a61a",
+        "checkedAt": "2026-12-21T10:04:10.918897+00:00"
+      },
+      {
+        "sourceId": "source-ebfd5336f40f",
+        "checkedAt": "2026-12-21T10:04:10.975704+00:00"
+      },
+      {
+        "sourceId": "source-40c4dc00ea0d",
+        "checkedAt": "2026-12-21T10:04:11.091544+00:00"
+      },
+      {
+        "sourceId": "source-1504cbd84660",
+        "checkedAt": "2026-12-21T10:04:12.547041+00:00"
+      },
+      {
+        "sourceId": "source-24e5e4faae16",
+        "checkedAt": "2026-12-21T10:04:27.186579+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "johns-hopkins",
+    "checkedAt": "2026-12-21T10:18:24.873718+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-8c68d269d3ba",
+      "source-bfda4ef37627",
+      "source-e42854fb1d44"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-e42854fb1d44",
+        "checkedAt": "2026-12-21T10:04:03.983684+00:00"
+      },
+      {
+        "sourceId": "source-8d233c86f021",
+        "checkedAt": "2026-12-21T10:04:11.759791+00:00"
+      },
+      {
+        "sourceId": "source-8c68d269d3ba",
+        "checkedAt": "2026-12-21T10:04:30.669393+00:00"
+      },
+      {
+        "sourceId": "source-bfda4ef37627",
+        "checkedAt": "2026-12-21T10:04:34.111107+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 advertisements or supporting documents, 1 department pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "3 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "kek-tokai",
+    "checkedAt": "2026-12-21T10:18:24.873722+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-162be672afd7",
+      "source-553802c0f38d",
+      "source-c4ac888fa0a5"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-c4ac888fa0a5",
+        "checkedAt": "2026-12-21T10:04:24.439323+00:00"
+      },
+      {
+        "sourceId": "source-553802c0f38d",
+        "checkedAt": "2026-12-21T10:04:26.096492+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "kek-tsukuba",
+    "checkedAt": "2026-12-21T10:18:24.873727+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-083231bec761",
+      "source-0e5037a7d40b",
+      "source-162be672afd7",
+      "source-1cf295615ed6",
+      "source-eca436765c3c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-37baa4327a75",
+        "checkedAt": "2026-12-21T10:03:51.879392+00:00"
+      },
+      {
+        "sourceId": "source-481ea35755b9",
+        "checkedAt": "2026-12-21T10:04:13.696393+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "kek-multicampus",
+    "checkedAt": "2026-12-21T10:18:24.873731+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-162be672afd7",
+      "source-c94dbc10d72c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-c94dbc10d72c",
+        "checkedAt": "2026-12-21T10:04:20.680628+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "kth-royal-institute-technology",
+    "checkedAt": "2026-12-21T10:18:24.873734+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-9a211adacd3c",
+      "source-fd7b9813c12a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-fd7b9813c12a",
+        "checkedAt": "2026-12-21T10:04:04.217184+00:00"
+      },
+      {
+        "sourceId": "source-9a211adacd3c",
+        "checkedAt": "2026-12-21T10:04:42.779596+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "kings-college-london",
+    "checkedAt": "2026-12-21T10:18:24.873738+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-40b659999a0d",
+      "source-72cebdccf7a6"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-72cebdccf7a6",
+        "checkedAt": "2026-12-21T10:04:02.211772+00:00"
+      },
+      {
+        "sourceId": "source-40b659999a0d",
+        "checkedAt": "2026-12-21T10:04:32.157085+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "kyoto-university",
+    "checkedAt": "2026-12-21T10:18:24.873742+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-dd7f587bf08b"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1e7a12c7e00d",
+        "checkedAt": "2026-12-21T10:03:53.121769+00:00"
+      },
+      {
+        "sourceId": "source-dd7f587bf08b",
+        "checkedAt": "2026-12-21T10:04:14.907878+00:00"
+      },
+      {
+        "sourceId": "source-b2f146ffa109",
+        "checkedAt": "2026-12-21T10:04:21.848898+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "cnrs-l2it",
+    "checkedAt": "2026-12-21T10:18:24.873746+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0efa84149b59",
+      "source-5ae0521ebfb6",
+      "source-d732b60e293e",
+      "source-f0cfe82487f5"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-d732b60e293e",
+        "checkedAt": "2026-12-21T10:04:08.972283+00:00"
+      },
+      {
+        "sourceId": "source-5ae0521ebfb6",
+        "checkedAt": "2026-12-21T10:04:14.127975+00:00"
+      },
+      {
+        "sourceId": "source-0efa84149b59",
+        "checkedAt": "2026-12-21T10:05:07.045838+00:00"
+      },
+      {
+        "sourceId": "source-f0cfe82487f5",
+        "checkedAt": "2026-12-21T10:05:11.977450+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "lehigh",
+    "checkedAt": "2026-12-21T10:18:24.873750+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0bbb01cd7e99",
+      "source-8afad470e8a7",
+      "source-ac76661b07d9"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-fbcc287218eb",
+        "checkedAt": "2026-12-21T10:04:34.858832+00:00"
+      },
+      {
+        "sourceId": "source-7b46f2fbc0b7",
+        "checkedAt": "2026-12-21T10:04:39.470165+00:00"
+      },
+      {
+        "sourceId": "source-8afad470e8a7",
+        "checkedAt": "2026-12-21T10:04:41.117691+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "aip-potsdam",
+    "checkedAt": "2026-12-21T10:18:24.873754+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-a9271858649f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-a9271858649f",
+        "checkedAt": "2026-12-21T10:04:04.595687+00:00"
+      },
+      {
+        "sourceId": "source-7b7be7e8adb7",
+        "checkedAt": "2026-12-21T10:04:38.682317+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "leiden-university",
+    "checkedAt": "2026-12-21T10:18:24.873758+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-87fdb8752e5f",
+        "checkedAt": "2026-12-21T10:04:04.746329+00:00"
+      },
+      {
+        "sourceId": "source-c79ef0e4444c",
+        "checkedAt": "2026-12-21T10:04:37.336350+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "louisiana-state-university",
+    "checkedAt": "2026-12-21T10:18:24.873761+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-2e8b4d085694",
+      "source-3a195e767849",
+      "source-8c5c64b731c6",
+      "source-be8a49d2a900"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-3a195e767849",
+        "checkedAt": "2026-12-21T10:04:01.063929+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 recruitment pages).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "marietta-blau-institute",
+    "checkedAt": "2026-12-21T10:18:24.873766+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-7fe164f17165",
+        "checkedAt": "2026-12-21T10:03:56.403156+00:00"
+      },
+      {
+        "sourceId": "source-9ea21eb5c79f",
+        "checkedAt": "2026-12-21T10:04:17.671549+00:00"
+      },
+      {
+        "sourceId": "source-4ad439b3e503",
+        "checkedAt": "2026-12-21T10:04:35.425366+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "masaryk-university",
+    "checkedAt": "2026-12-21T10:18:24.873770+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-67a4a5792f2c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-67a4a5792f2c",
+        "checkedAt": "2026-12-21T10:04:05.106738+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "mit",
+    "checkedAt": "2026-12-21T10:18:24.873773+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-bd4e952202e6",
+      "source-d06c4534a738",
+      "source-fbd0cce5ef6d"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-d06c4534a738",
+        "checkedAt": "2026-12-21T10:04:09.693858+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 department pages).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "maynooth-university",
+    "checkedAt": "2026-12-21T10:18:24.873777+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-e60fd45f139a",
+      "source-f2a8aa823333"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-155f7170ecf5",
+        "checkedAt": "2026-12-21T10:03:52.683619+00:00"
+      },
+      {
+        "sourceId": "source-f2a8aa823333",
+        "checkedAt": "2026-12-21T10:03:57.234649+00:00"
+      },
+      {
+        "sourceId": "source-e60fd45f139a",
+        "checkedAt": "2026-12-21T10:04:18.141908+00:00"
+      },
+      {
+        "sourceId": "source-facbcaed5541",
+        "checkedAt": "2026-12-21T10:04:36.883795+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 department pages, 1 recruitment pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "3 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "mcgill",
+    "checkedAt": "2026-12-21T10:18:24.873799+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-76b9168ae78b",
+      "source-98d3ce503398"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-98d3ce503398",
+        "checkedAt": "2026-12-21T10:03:56.777566+00:00"
+      },
+      {
+        "sourceId": "source-8f4fafacd05d",
+        "checkedAt": "2026-12-21T10:04:02.596048+00:00"
+      },
+      {
+        "sourceId": "source-76b9168ae78b",
+        "checkedAt": "2026-12-21T10:04:17.745380+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "msu-itmp",
+    "checkedAt": "2026-12-21T10:18:24.873804+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-970b9787ef60"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-970b9787ef60",
+        "checkedAt": "2026-12-21T10:04:29+00:00"
+      },
+      {
+        "sourceId": "source-1ce783ec4168",
+        "checkedAt": "2026-12-21T10:16:43+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "nagoya-physics",
+    "checkedAt": "2026-12-21T10:18:24.873808+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-f7c8e23feeed"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-f7c8e23feeed",
+        "checkedAt": "2026-12-21T10:05:59+00:00"
+      },
+      {
+        "sourceId": "source-ee1678aaa4b9",
+        "checkedAt": "2026-12-21T10:16:43+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "naoj-mitaka",
+    "checkedAt": "2026-12-21T10:18:24.873811+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-42e7a599a4fd"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-42e7a599a4fd",
+        "checkedAt": "2026-12-21T10:04:01.207449+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "national-cheng-kung",
+    "checkedAt": "2026-12-21T10:18:24.873814+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-746beb9c0b1b",
+      "source-87b1907006c6"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-c2e4e87d437d",
+        "checkedAt": "2026-12-21T10:04:11.398028+00:00"
+      },
+      {
+        "sourceId": "source-746beb9c0b1b",
+        "checkedAt": "2026-12-21T10:04:32.733524+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "national-taiwan-university",
+    "checkedAt": "2026-12-21T10:18:24.873818+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-23b8ab2e6730",
+      "source-a8224d875a1d",
+      "source-f149cb86e5f4"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-23b8ab2e6730",
+        "checkedAt": "2026-12-21T10:04:00.524013+00:00"
+      },
+      {
+        "sourceId": "source-f149cb86e5f4",
+        "checkedAt": "2026-12-21T10:04:08.892490+00:00"
+      },
+      {
+        "sourceId": "source-50d7f6e05785",
+        "checkedAt": "2026-12-21T10:04:30.313423+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "national-tsing-hua-university",
+    "checkedAt": "2026-12-21T10:18:24.873822+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-1b0c5db932c5",
+      "source-291b9b42ca9d",
+      "source-30e387666a6b",
+      "source-60a0ea6e1b87",
+      "source-6d883cea149d",
+      "source-904b9ca6a039",
+      "source-9c5f6a06f1ca",
+      "source-cc2d95d60065",
+      "source-cce3876f7389",
+      "source-d35eaad3806e",
+      "source-e8135e220bb7"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-6d883cea149d",
+        "checkedAt": "2026-12-21T10:03:51.876427+00:00"
+      },
+      {
+        "sourceId": "source-904b9ca6a039",
+        "checkedAt": "2026-12-21T10:04:13.262300+00:00"
+      },
+      {
+        "sourceId": "source-cce3876f7389",
+        "checkedAt": "2026-12-21T10:04:20.547101+00:00"
+      },
+      {
+        "sourceId": "source-d35eaad3806e",
+        "checkedAt": "2026-12-21T10:04:24.365393+00:00"
+      },
+      {
+        "sourceId": "source-291b9b42ca9d",
+        "checkedAt": "2026-12-21T10:04:25.826258+00:00"
+      },
+      {
+        "sourceId": "source-cc2d95d60065",
+        "checkedAt": "2026-12-21T10:04:28.433618+00:00"
+      },
+      {
+        "sourceId": "source-e8135e220bb7",
+        "checkedAt": "2026-12-21T10:04:30.312767+00:00"
+      },
+      {
+        "sourceId": "source-1b0c5db932c5",
+        "checkedAt": "2026-12-21T10:04:31.616624+00:00"
+      },
+      {
+        "sourceId": "source-9c5f6a06f1ca",
+        "checkedAt": "2026-12-21T10:04:46.955652+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages, 7 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "national-yang-ming-chiao-tung",
+    "checkedAt": "2026-12-21T10:18:24.873829+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-236c3105e6fe",
+      "source-3b98e68ca141",
+      "source-406226a10ed4",
+      "source-7c1ef0720090",
+      "source-7dc541b104d7"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-3b98e68ca141",
+        "checkedAt": "2026-12-21T10:03:56.052334+00:00"
+      },
+      {
+        "sourceId": "source-406226a10ed4",
+        "checkedAt": "2026-12-21T10:04:17.056452+00:00"
+      },
+      {
+        "sourceId": "source-daade525bb22",
+        "checkedAt": "2026-12-21T10:04:39.251582+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "nuclear-physics-institute-cas",
+    "checkedAt": "2026-12-21T10:18:24.873833+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-5b24ba53b5ef",
+      "source-8daf45e62f08",
+      "source-a2e86e11ec37"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-8daf45e62f08",
+        "checkedAt": "2026-12-21T10:04:06.733819+00:00"
+      },
+      {
+        "sourceId": "source-5b24ba53b5ef",
+        "checkedAt": "2026-12-21T10:05:01.392366+00:00"
+      },
+      {
+        "sourceId": "source-a2e86e11ec37",
+        "checkedAt": "2026-12-21T10:05:05.449360+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "penn-state-university-park",
+    "checkedAt": "2026-12-21T10:18:24.873837+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-92298534f83f",
+      "source-cf0a13e01f21",
+      "source-de00024c8380"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2c8a7152bad0",
+        "checkedAt": "2026-12-21T10:03:53.711440+00:00"
+      },
+      {
+        "sourceId": "source-7dc77c4ca691",
+        "checkedAt": "2026-12-21T10:04:15.042645+00:00"
+      },
+      {
+        "sourceId": "source-e5679ac7bc07",
+        "checkedAt": "2026-12-21T10:04:22.136746+00:00"
+      },
+      {
+        "sourceId": "source-a3cb874e429b",
+        "checkedAt": "2026-12-21T10:04:32.254884+00:00"
+      },
+      {
+        "sourceId": "source-cf0a13e01f21",
+        "checkedAt": "2026-12-21T10:04:38.103365+00:00"
+      },
+      {
+        "sourceId": "source-de00024c8380",
+        "checkedAt": "2026-12-21T10:04:40.348652+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (4 advertisements or supporting documents, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "scripps-pitzer-natural-sciences",
+    "checkedAt": "2026-12-21T10:18:24.873842+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-e048112ebd89",
+      "source-f55836612e80"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-14809006faca",
+        "checkedAt": "2026-12-21T10:04:12.875035+00:00"
+      },
+      {
+        "sourceId": "source-b8fde9437aaf",
+        "checkedAt": "2026-12-21T10:04:33.654471+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "purdue",
+    "checkedAt": "2026-12-21T10:18:24.873845+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-72ddb0dd1611",
+      "source-748b937d1a45",
+      "source-e53fdad2cca6"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-635ef7b4362f",
+        "checkedAt": "2026-12-21T10:04:02.089385+00:00"
+      },
+      {
+        "sourceId": "source-748b937d1a45",
+        "checkedAt": "2026-12-21T10:04:33.280923+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "rwth-aachen",
+    "checkedAt": "2026-12-21T10:18:24.873849+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-2426aa49dd3f",
+      "source-7a82a261843f",
+      "source-7b59da0047d3",
+      "source-a42ddf0e6cd1"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2426aa49dd3f",
+        "checkedAt": "2026-12-21T10:04:06.376247+00:00"
+      },
+      {
+        "sourceId": "source-a42ddf0e6cd1",
+        "checkedAt": "2026-12-21T10:04:10.793905+00:00"
+      },
+      {
+        "sourceId": "source-7b59da0047d3",
+        "checkedAt": "2026-12-21T10:04:58.161381+00:00"
+      },
+      {
+        "sourceId": "source-7a82a261843f",
+        "checkedAt": "2026-12-21T10:05:22.406532+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "3 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "rice-university",
+    "checkedAt": "2026-12-21T10:18:24.873853+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-03cb0a76e99e",
+      "source-4888263dabf6",
+      "source-6acec7cd59f6",
+      "source-8f18190062fd"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-a88a59ead1f3",
+        "checkedAt": "2026-12-21T10:04:32.078030+00:00"
+      },
+      {
+        "sourceId": "source-8f18190062fd",
+        "checkedAt": "2026-12-21T10:04:34.914111+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "rikkyo-tokyo",
+    "checkedAt": "2026-12-21T10:18:24.873857+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-6d31be9cef30",
+      "source-d022396acee4"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-f77ec2296ea4",
+        "checkedAt": "2026-12-21T10:03:29+00:00"
+      },
+      {
+        "sourceId": "source-6d31be9cef30",
+        "checkedAt": "2026-12-21T10:03:42+00:00"
+      },
+      {
+        "sourceId": "source-d022396acee4",
+        "checkedAt": "2026-12-21T10:03:42+00:00"
+      },
+      {
+        "sourceId": "source-baeb8de4d8b2",
+        "checkedAt": "2026-12-21T10:05:51+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 department pages, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "sgt-university",
+    "checkedAt": "2026-12-21T10:18:24.873861+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-28440de2153b",
+      "source-73757e2bbd64",
+      "source-fd9c424c9779"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-fd9c424c9779",
+        "checkedAt": "2026-12-21T10:04:05.877177+00:00"
+      },
+      {
+        "sourceId": "source-28440de2153b",
+        "checkedAt": "2026-12-21T10:04:27.985863+00:00"
+      },
+      {
+        "sourceId": "source-73757e2bbd64",
+        "checkedAt": "2026-12-21T10:04:38.643346+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "srm-university-ap",
+    "checkedAt": "2026-12-21T10:18:24.873865+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-f66d39ba00db"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-f66d39ba00db",
+        "checkedAt": "2026-12-21T10:03:58.846558+00:00"
+      },
+      {
+        "sourceId": "source-72415b80ecb6",
+        "checkedAt": "2026-12-21T10:04:19.431915+00:00"
+      },
+      {
+        "sourceId": "source-3aebf646f920",
+        "checkedAt": "2026-12-21T10:05:19.214310+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "sapienza-university-rome",
+    "checkedAt": "2026-12-21T10:18:24.873870+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-8e92f6ea73e6",
+      "source-ae29f2cd630f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-8e92f6ea73e6",
+        "checkedAt": "2026-12-21T10:04:12.010168+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "shinshu-university",
+    "checkedAt": "2026-12-21T10:18:24.873874+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-09f03ecc5112",
+      "source-0b2176be27a0",
+      "source-1d920f643fd8",
+      "source-425f34ac7a47",
+      "source-a758a17514fb",
+      "source-f34080163a2c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-285d11a1654b",
+        "checkedAt": "2026-12-21T10:03:53.236417+00:00"
+      },
+      {
+        "sourceId": "source-5823640765db",
+        "checkedAt": "2026-12-21T10:04:14.955345+00:00"
+      },
+      {
+        "sourceId": "source-425f34ac7a47",
+        "checkedAt": "2026-12-21T10:04:22.012591+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 department pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "simon-fraser",
+    "checkedAt": "2026-12-21T10:18:24.873877+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-91eca797df6e"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-91eca797df6e",
+        "checkedAt": "2026-12-21T10:04:02.976243+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "south-dakota-mines",
+    "checkedAt": "2026-12-21T10:18:24.873881+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-5b0d203cbfc3",
+        "checkedAt": "2026-12-21T10:09:49.089537+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "southern-methodist",
+    "checkedAt": "2026-12-21T10:18:24.873884+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-24d351b75b24",
+      "source-70288d2f51b1",
+      "source-dcd62b1d3882"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-24d351b75b24",
+        "checkedAt": "2026-12-21T10:04:10.145065+00:00"
+      },
+      {
+        "sourceId": "source-819a33aaec41",
+        "checkedAt": "2026-12-21T10:04:29.389934+00:00"
+      },
+      {
+        "sourceId": "source-dcd62b1d3882",
+        "checkedAt": "2026-12-21T10:04:39.787692+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "stony-brook-university",
+    "checkedAt": "2026-12-21T10:18:24.873888+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-10cb24e9665f",
+      "source-140c081397cc",
+      "source-5a5fa3a1e80f",
+      "source-5c9cd621f858"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5a5fa3a1e80f",
+        "checkedAt": "2026-12-21T10:03:59.621625+00:00"
+      },
+      {
+        "sourceId": "source-5c9cd621f858",
+        "checkedAt": "2026-12-21T10:04:36.217632+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "swarthmore-college",
+    "checkedAt": "2026-12-21T10:18:24.873892+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-236244664e4d",
+        "checkedAt": "2026-12-21T10:04:20.465350+00:00"
+      },
+      {
+        "sourceId": "source-4d60f836977c",
+        "checkedAt": "2026-12-21T10:04:27.348977+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "tifr-mumbai",
+    "checkedAt": "2026-12-21T10:18:24.873896+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-3ba051a37ffe",
+      "source-70fdadc86184",
+      "source-87c516b49d2a",
+      "source-909384e028d2",
+      "source-e54e87259020",
+      "source-f6f752d12e95"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-87c516b49d2a",
+        "checkedAt": "2026-12-21T10:03:53.828170+00:00"
+      },
+      {
+        "sourceId": "source-6247f6822e3e",
+        "checkedAt": "2026-12-21T10:03:56.288347+00:00"
+      },
+      {
+        "sourceId": "source-909384e028d2",
+        "checkedAt": "2026-12-21T10:04:02.875073+00:00"
+      },
+      {
+        "sourceId": "source-3ba051a37ffe",
+        "checkedAt": "2026-12-21T10:04:09.553023+00:00"
+      },
+      {
+        "sourceId": "source-e54e87259020",
+        "checkedAt": "2026-12-21T10:04:15.196907+00:00"
+      },
+      {
+        "sourceId": "source-f6f752d12e95",
+        "checkedAt": "2026-12-21T10:04:17.313523+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 3 department pages, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "3 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "tel-aviv-university",
+    "checkedAt": "2026-12-21T10:18:24.873901+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-cd17862a9593",
+      "source-f16c899bc6e3"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-cd17862a9593",
+        "checkedAt": "2026-12-21T10:04:37.567751+00:00"
+      },
+      {
+        "sourceId": "source-f16c899bc6e3",
+        "checkedAt": "2026-12-21T10:04:42.651362+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "tennessee-tech",
+    "checkedAt": "2026-12-21T10:18:24.873905+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-69745461e3ff",
+      "source-ac612f46fb18"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-a0684fd9e695",
+        "checkedAt": "2026-12-21T10:04:03.056735+00:00"
+      },
+      {
+        "sourceId": "source-ac612f46fb18",
+        "checkedAt": "2026-12-21T10:04:03.255456+00:00"
+      },
+      {
+        "sourceId": "source-c344b1bc01f9",
+        "checkedAt": "2026-12-21T10:04:34.563545+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "3 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "texas-tech-university",
+    "checkedAt": "2026-12-21T10:18:24.873909+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-4f3a94845958"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-4f3a94845958",
+        "checkedAt": "2026-12-21T10:04:01.576843+00:00"
+      },
+      {
+        "sourceId": "source-38df584fe5ea",
+        "checkedAt": "2026-12-21T10:04:30.523433+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "cuny-city-college",
+    "checkedAt": "2026-12-21T10:18:24.873913+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-7b58d9811257",
+      "source-e732424bdfa0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-7b58d9811257",
+        "checkedAt": "2026-12-21T10:04:02.215716+00:00"
+      },
+      {
+        "sourceId": "source-e732424bdfa0",
+        "checkedAt": "2026-12-21T10:04:50.032794+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "ohio-state",
+    "checkedAt": "2026-12-21T10:18:24.873919+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-030e4d153662",
+      "source-36b7365a3a1d",
+      "source-54bb3190809b",
+      "source-54c01505a8b5",
+      "source-7428befd0371",
+      "source-c4848dddba3c",
+      "source-da3f7d1a5ab3",
+      "source-e47c08c8b197",
+      "source-e988b7682394",
+      "source-f8065ee40210"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-f06894f7be37",
+        "checkedAt": "2026-12-21T10:03:55.294900+00:00"
+      },
+      {
+        "sourceId": "source-0f7f30566d2f",
+        "checkedAt": "2026-12-21T10:04:16.369481+00:00"
+      },
+      {
+        "sourceId": "source-54bb3190809b",
+        "checkedAt": "2026-12-21T10:04:23.184629+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "3 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-of-tampa",
+    "checkedAt": "2026-12-21T10:18:24.873923+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-d46d4acd6f90"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-d46d4acd6f90",
+        "checkedAt": "2026-12-21T10:04:03.937785+00:00"
+      },
+      {
+        "sourceId": "source-e373999d09de",
+        "checkedAt": "2026-12-21T10:04:35.014531+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "tsinghua-university",
+    "checkedAt": "2026-12-21T10:18:24.873928+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-c51e23c76cb0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-c51e23c76cb0",
+        "checkedAt": "2026-12-21T10:04:36.507027+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "tdli-sjtu",
+    "checkedAt": "2026-12-21T10:18:24.873931+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-109ec5023450",
+      "source-655be499317c",
+      "source-780cd7eefb80",
+      "source-8c272d2abb01",
+      "source-ade102d95da8"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-8c272d2abb01",
+        "checkedAt": "2026-12-21T10:04:02.515285+00:00"
+      },
+      {
+        "sourceId": "source-780cd7eefb80",
+        "checkedAt": "2026-12-21T10:04:33.831924+00:00"
+      },
+      {
+        "sourceId": "source-655be499317c",
+        "checkedAt": "2026-12-21T10:09:49.637342+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "uaeu-al-ain",
+    "checkedAt": "2026-12-21T10:18:24.873936+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-9b66b5e92ad3"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-32228f8996d9",
+        "checkedAt": "2026-12-21T10:03:36+00:00"
+      },
+      {
+        "sourceId": "source-72728183da30",
+        "checkedAt": "2026-12-21T10:03:36+00:00"
+      },
+      {
+        "sourceId": "source-9b66b5e92ad3",
+        "checkedAt": "2026-12-21T10:03:46+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 department pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "universidad-andres-bello",
+    "checkedAt": "2026-12-21T10:18:24.873940+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-32abccb7d126",
+      "source-f3c91565265f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-32abccb7d126",
+        "checkedAt": "2026-12-21T10:04:06.383540+00:00"
+      },
+      {
+        "sourceId": "source-f3c91565265f",
+        "checkedAt": "2026-12-21T10:05:02.215235+00:00"
+      },
+      {
+        "sourceId": "source-2e487b1290bc",
+        "checkedAt": "2026-12-21T10:05:09.529542+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "unc-famaf-cordoba",
+    "checkedAt": "2026-12-21T10:18:24.873944+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-69be90aba35b",
+        "checkedAt": "2026-12-21T10:04:24+00:00"
+      },
+      {
+        "sourceId": "source-6d7741c298fb",
+        "checkedAt": "2026-12-21T10:04:24+00:00"
+      },
+      {
+        "sourceId": "source-64c0fe9caea0",
+        "checkedAt": "2026-12-21T10:04:24+00:00"
+      },
+      {
+        "sourceId": "source-0e18784c3b71",
+        "checkedAt": "2026-12-21T10:16:43+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (4 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "universidad-san-sebastian",
+    "checkedAt": "2026-12-21T10:18:24.873948+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-ed6bcd93d45f",
+        "checkedAt": "2026-12-21T10:04:52.442287+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "uchile-ciencias",
+    "checkedAt": "2026-12-21T10:18:24.873952+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-70b0a2245693"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0c7738d8a9b3",
+        "checkedAt": "2026-12-21T10:03:42+00:00"
+      },
+      {
+        "sourceId": "source-16b348f5366a",
+        "checkedAt": "2026-12-21T10:04:56+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-biobio",
+    "checkedAt": "2026-12-21T10:18:24.873956+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-8ec348b8de09",
+      "source-9bd8d381afe7",
+      "source-e05aa6cc6af2"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-ea16f0bcea00",
+        "checkedAt": "2026-12-21T10:03:54.473960+00:00"
+      },
+      {
+        "sourceId": "source-8ec348b8de09",
+        "checkedAt": "2026-12-21T10:04:15.498056+00:00"
+      },
+      {
+        "sourceId": "source-e05aa6cc6af2",
+        "checkedAt": "2026-12-21T10:04:22.390299+00:00"
+      },
+      {
+        "sourceId": "source-9bd8d381afe7",
+        "checkedAt": "2026-12-21T10:05:08.700568+00:00"
+      },
+      {
+        "sourceId": "source-879715393ec6",
+        "checkedAt": "2026-12-21T10:05:10.346769+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "unicamp-ifgw",
+    "checkedAt": "2026-12-21T10:18:24.873961+00:00",
+    "outcome": "complete",
+    "directorySourceIds": [
+      "source-054d716c8de0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-77ef7589eef4",
+        "checkedAt": "2026-12-21T10:03:42+00:00"
+      },
+      {
+        "sourceId": "source-054d716c8de0",
+        "checkedAt": "2026-12-21T10:07:04.666365+00:00"
+      },
+      {
+        "sourceId": "source-26f3ef21af7b",
+        "checkedAt": "2026-12-21T10:07:40.352641+00:00"
+      },
+      {
+        "sourceId": "source-b42db89cbca3",
+        "checkedAt": "2026-12-21T10:07:40.354344+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-054d716c8de0"
+    ],
+    "coverage": "Open Professor Doutor calls filtered to IFGW. Both entries on page 1 of 1.",
+    "summary": "Reviewed all entries in the specified vacancy lists on December 21.",
+    "limitations": [
+      "Limited to the named lists. Other departments and separate application portals are outside this review."
+    ]
+  },
+  {
+    "institutionId": "university-sao-paulo",
+    "checkedAt": "2026-12-21T10:18:24.873966+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-10cf3e15d283",
+      "source-259194fcc9bf",
+      "source-39a5633d4e9e",
+      "source-3ae745ca5e16",
+      "source-3c7eb8767682",
+      "source-42954feea8ce",
+      "source-477fae1a8145",
+      "source-493153e601d3",
+      "source-7eb77c7b3c38",
+      "source-8c7595772e35",
+      "source-8c8795b0b835",
+      "source-ca65d4da1c48",
+      "source-d001bba37d5a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-7eb77c7b3c38",
+        "checkedAt": "2026-12-21T10:03:51.876293+00:00"
+      },
+      {
+        "sourceId": "source-578ff42dc80c",
+        "checkedAt": "2026-12-21T10:03:53.726001+00:00"
+      },
+      {
+        "sourceId": "source-ca65d4da1c48",
+        "checkedAt": "2026-12-21T10:03:54.532816+00:00"
+      },
+      {
+        "sourceId": "source-8c8795b0b835",
+        "checkedAt": "2026-12-21T10:04:08.526707+00:00"
+      },
+      {
+        "sourceId": "source-d001bba37d5a",
+        "checkedAt": "2026-12-21T10:04:13.247189+00:00"
+      },
+      {
+        "sourceId": "source-39a5633d4e9e",
+        "checkedAt": "2026-12-21T10:04:20.526356+00:00"
+      },
+      {
+        "sourceId": "source-3c7eb8767682",
+        "checkedAt": "2026-12-21T10:04:22.596230+00:00"
+      },
+      {
+        "sourceId": "source-42954feea8ce",
+        "checkedAt": "2026-12-21T10:04:24.186869+00:00"
+      },
+      {
+        "sourceId": "source-493153e601d3",
+        "checkedAt": "2026-12-21T10:04:25.761370+00:00"
+      },
+      {
+        "sourceId": "source-8c7595772e35",
+        "checkedAt": "2026-12-21T10:04:26.989319+00:00"
+      },
+      {
+        "sourceId": "source-259194fcc9bf",
+        "checkedAt": "2026-12-21T10:04:28.192853+00:00"
+      },
+      {
+        "sourceId": "source-477fae1a8145",
+        "checkedAt": "2026-12-21T10:04:29.506916+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 11 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-barcelona",
+    "checkedAt": "2026-12-21T10:18:24.873975+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-23f38efb4235",
+      "source-5cbc7c4c19fd",
+      "source-99b0fe30d16f",
+      "source-c132bbe00c29"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5cbc7c4c19fd",
+        "checkedAt": "2026-12-21T10:03:53.755950+00:00"
+      },
+      {
+        "sourceId": "source-c694d24a3e4b",
+        "checkedAt": "2026-12-21T10:04:03.786139+00:00"
+      },
+      {
+        "sourceId": "source-8678d2cb76cd",
+        "checkedAt": "2026-12-21T10:04:15.092371+00:00"
+      },
+      {
+        "sourceId": "source-c132bbe00c29",
+        "checkedAt": "2026-12-21T10:04:22.245251+00:00"
+      },
+      {
+        "sourceId": "source-23f38efb4235",
+        "checkedAt": "2026-12-21T10:04:26.228294+00:00"
+      },
+      {
+        "sourceId": "source-5fef8af5fff3",
+        "checkedAt": "2026-12-21T10:04:37.833530+00:00"
+      },
+      {
+        "sourceId": "source-99b0fe30d16f",
+        "checkedAt": "2026-12-21T10:04:41.986965+00:00"
+      },
+      {
+        "sourceId": "source-e3c5f31d0616",
+        "checkedAt": "2026-12-21T10:04:49.226615+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (4 advertisements or supporting documents, 4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-bonn",
+    "checkedAt": "2026-12-21T10:18:24.873981+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-1728ff33ac4d",
+      "source-26e7824ddbf3",
+      "source-63e4890a96b0",
+      "source-fc553af85e36"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-26e7824ddbf3",
+        "checkedAt": "2026-12-21T10:03:58.436719+00:00"
+      },
+      {
+        "sourceId": "source-fc553af85e36",
+        "checkedAt": "2026-12-21T10:04:19.300265+00:00"
+      },
+      {
+        "sourceId": "source-63e4890a96b0",
+        "checkedAt": "2026-12-21T10:05:11.159377+00:00"
+      },
+      {
+        "sourceId": "source-1728ff33ac4d",
+        "checkedAt": "2026-12-21T10:05:15.230704+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-british-columbia",
+    "checkedAt": "2026-12-21T10:18:24.873985+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-b3d990634f45",
+        "checkedAt": "2026-12-21T10:04:05.685595+00:00"
+      },
+      {
+        "sourceId": "source-3dada773adec",
+        "checkedAt": "2026-12-21T10:04:55.715080+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "uc-santa-cruz",
+    "checkedAt": "2026-12-21T10:18:24.873990+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-1c169ee10bd0",
+        "checkedAt": "2026-12-21T10:04:00.095675+00:00"
+      },
+      {
+        "sourceId": "source-23a161132ed8",
+        "checkedAt": "2026-12-21T10:04:25.572110+00:00"
+      },
+      {
+        "sourceId": "source-82c125b9708a",
+        "checkedAt": "2026-12-21T10:04:40.289488+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "cambridge-ioa",
+    "checkedAt": "2026-12-21T10:18:24.873994+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-04fc828bc490",
+        "checkedAt": "2026-12-21T10:04:21.022036+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-cape-town",
+    "checkedAt": "2026-12-21T10:18:24.873998+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-34132fb1d163",
+      "source-71efdfb858a2",
+      "source-819437de9adb"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2dacb2da7a42",
+        "checkedAt": "2026-12-21T10:03:56.012381+00:00"
+      },
+      {
+        "sourceId": "source-34132fb1d163",
+        "checkedAt": "2026-12-21T10:04:05.324819+00:00"
+      },
+      {
+        "sourceId": "source-71efdfb858a2",
+        "checkedAt": "2026-12-21T10:04:05.691475+00:00"
+      },
+      {
+        "sourceId": "source-819437de9adb",
+        "checkedAt": "2026-12-21T10:04:17.026302+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "chicago",
+    "checkedAt": "2026-12-21T10:18:24.874006+00:00",
+    "outcome": "complete",
+    "directorySourceIds": [
+      "source-11f2528e107c",
+      "source-1e6b6eb05139",
+      "source-2685a30776be",
+      "source-2efacfd444d6",
+      "source-3b9aabf394b9",
+      "source-5216e6f956c6",
+      "source-77ee45d40683",
+      "source-89dd08352d1f",
+      "source-a756d912f3f6",
+      "source-d523655dabc8",
+      "source-d71bb088d2ac",
+      "source-d9818668a6ec",
+      "source-e8812febb2d0",
+      "source-eaba48dae837",
+      "source-eb424c0dd23f",
+      "source-f3f2af2d0966",
+      "source-f8c2803b1978"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-eaba48dae837",
+        "checkedAt": "2026-12-21T10:04:04.044466+00:00"
+      },
+      {
+        "sourceId": "source-f8c2803b1978",
+        "checkedAt": "2026-12-21T10:04:05.465802+00:00"
+      },
+      {
+        "sourceId": "source-1e6b6eb05139",
+        "checkedAt": "2026-12-21T10:04:23.645801+00:00"
+      },
+      {
+        "sourceId": "source-2685a30776be",
+        "checkedAt": "2026-12-21T10:04:23.979654+00:00"
+      },
+      {
+        "sourceId": "source-2efacfd444d6",
+        "checkedAt": "2026-12-21T10:04:25.508854+00:00"
+      },
+      {
+        "sourceId": "source-5216e6f956c6",
+        "checkedAt": "2026-12-21T10:04:26.768315+00:00"
+      },
+      {
+        "sourceId": "source-6cef3912a8a5",
+        "checkedAt": "2026-12-21T10:04:27.613092+00:00"
+      },
+      {
+        "sourceId": "source-77ee45d40683",
+        "checkedAt": "2026-12-21T10:04:28.249535+00:00"
+      },
+      {
+        "sourceId": "source-3b9aabf394b9",
+        "checkedAt": "2026-12-21T10:04:31.352440+00:00"
+      },
+      {
+        "sourceId": "source-bbe8d8c3a373",
+        "checkedAt": "2026-12-21T10:04:32.535936+00:00"
+      },
+      {
+        "sourceId": "source-d71bb088d2ac",
+        "checkedAt": "2026-12-21T10:04:33.455565+00:00"
+      },
+      {
+        "sourceId": "source-e8812febb2d0",
+        "checkedAt": "2026-12-21T10:04:35.318582+00:00"
+      },
+      {
+        "sourceId": "source-eb424c0dd23f",
+        "checkedAt": "2026-12-21T10:04:35.765103+00:00"
+      },
+      {
+        "sourceId": "source-f3f2af2d0966",
+        "checkedAt": "2026-12-21T10:04:36.427175+00:00"
+      },
+      {
+        "sourceId": "source-d523655dabc8",
+        "checkedAt": "2026-12-21T10:04:37.777338+00:00"
+      },
+      {
+        "sourceId": "source-d9818668a6ec",
+        "checkedAt": "2026-12-21T10:04:38.707282+00:00"
+      },
+      {
+        "sourceId": "source-11f2528e107c",
+        "checkedAt": "2026-12-21T10:05:57+00:00"
+      },
+      {
+        "sourceId": "source-a756d912f3f6",
+        "checkedAt": "2026-12-21T10:05:57+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-eaba48dae837",
+      "source-f8c2803b1978"
+    ],
+    "coverage": "Chicago Physics, Faculty section. All four links on the single page matched the two theory ranks and the joint experimental search. Postdoctoral and undergraduate roles excluded. Chicago Astronomy and Astrophysics, Faculty opportunities. Both general ranks match the existing search. Both Origins of Life listings were outside scope. All four entries on one page.",
+    "summary": "Reviewed all entries in the specified vacancy lists on December 21.",
+    "limitations": [
+      "10 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "Limited to the named lists. Other departments and separate application portals are outside this review."
+    ]
+  },
+  {
+    "institutionId": "university-copenhagen",
+    "checkedAt": "2026-12-21T10:18:24.874011+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-20ba0b4f263a",
+      "source-560f07e8dbca",
+      "source-65f494a662b1",
+      "source-7e8fd4f50f65",
+      "source-ad10676e71e3",
+      "source-c126bd8cca0f",
+      "source-e53d348a56af",
+      "source-f3071427e999"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-20ba0b4f263a",
+        "checkedAt": "2026-12-21T10:03:57.644807+00:00"
+      },
+      {
+        "sourceId": "source-65f494a662b1",
+        "checkedAt": "2026-12-21T10:04:04.996758+00:00"
+      },
+      {
+        "sourceId": "source-ad10676e71e3",
+        "checkedAt": "2026-12-21T10:04:07.208722+00:00"
+      },
+      {
+        "sourceId": "source-e53d348a56af",
+        "checkedAt": "2026-12-21T10:04:07.919581+00:00"
+      },
+      {
+        "sourceId": "source-c126bd8cca0f",
+        "checkedAt": "2026-12-21T10:04:18.424632+00:00"
+      },
+      {
+        "sourceId": "source-560f07e8dbca",
+        "checkedAt": "2026-12-21T10:04:31.040259+00:00"
+      },
+      {
+        "sourceId": "source-f3071427e999",
+        "checkedAt": "2026-12-21T10:05:00.596970+00:00"
+      },
+      {
+        "sourceId": "source-7e8fd4f50f65",
+        "checkedAt": "2026-12-21T10:05:07.877082+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 department pages, 6 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-of-cyprus",
+    "checkedAt": "2026-12-21T10:18:24.874017+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-f7898e8d2b69",
+        "checkedAt": "2026-12-21T10:04:04.140146+00:00"
+      },
+      {
+        "sourceId": "source-f4d3688ba31b",
+        "checkedAt": "2026-12-21T10:04:54.074746+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-of-florida",
+    "checkedAt": "2026-12-21T10:18:24.874021+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0fad04cf603a",
+      "source-181b4fcf0f3c",
+      "source-1ef98d66d22a",
+      "source-1f41292cf72b",
+      "source-67914975f6c3",
+      "source-a0dbe8d81c2b",
+      "source-bb2aaffab877",
+      "source-d095cca96d1a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-67914975f6c3",
+        "checkedAt": "2026-12-21T10:03:53.062363+00:00"
+      },
+      {
+        "sourceId": "source-a0dbe8d81c2b",
+        "checkedAt": "2026-12-21T10:04:14.593955+00:00"
+      },
+      {
+        "sourceId": "source-1ef98d66d22a",
+        "checkedAt": "2026-12-21T10:04:20.211723+00:00"
+      },
+      {
+        "sourceId": "source-0fad04cf603a",
+        "checkedAt": "2026-12-21T10:04:21.792339+00:00"
+      },
+      {
+        "sourceId": "source-1f41292cf72b",
+        "checkedAt": "2026-12-21T10:04:25.393648+00:00"
+      },
+      {
+        "sourceId": "source-429df7371393",
+        "checkedAt": "2026-12-21T10:04:26.384876+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "5 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-geneva",
+    "checkedAt": "2026-12-21T10:18:24.874026+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-28c97bf380a1",
+      "source-482d6595f95e",
+      "source-4f461de8cbad",
+      "source-79ac17e5ee0d",
+      "source-a0ab1a577282",
+      "source-e2ce2f6e02fa"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-482d6595f95e",
+        "checkedAt": "2026-12-21T10:03:54.955064+00:00"
+      },
+      {
+        "sourceId": "source-28c97bf380a1",
+        "checkedAt": "2026-12-21T10:03:57.631673+00:00"
+      },
+      {
+        "sourceId": "source-4f461de8cbad",
+        "checkedAt": "2026-12-21T10:04:15.996086+00:00"
+      },
+      {
+        "sourceId": "source-a3c2f20ad7b1",
+        "checkedAt": "2026-12-21T10:04:18.424374+00:00"
+      },
+      {
+        "sourceId": "source-e2ce2f6e02fa",
+        "checkedAt": "2026-12-21T10:04:22.998845+00:00"
+      },
+      {
+        "sourceId": "source-79ac17e5ee0d",
+        "checkedAt": "2026-12-21T10:04:58.995161+00:00"
+      },
+      {
+        "sourceId": "source-a0ab1a577282",
+        "checkedAt": "2026-12-21T10:05:04.632164+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 department pages, 4 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "6 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-georgia-athens",
+    "checkedAt": "2026-12-21T10:18:24.874032+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-f194efc76b45",
+        "checkedAt": "2026-12-21T10:03:49+00:00"
+      },
+      {
+        "sourceId": "source-a0265ae196cd",
+        "checkedAt": "2026-12-21T10:03:54+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-haifa",
+    "checkedAt": "2026-12-21T10:18:24.874036+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-12f6a3f844fe",
+      "source-1586983c8187",
+      "source-4f0e6e41aa51"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-4f0e6e41aa51",
+        "checkedAt": "2026-12-21T10:03:54.526799+00:00"
+      },
+      {
+        "sourceId": "source-1586983c8187",
+        "checkedAt": "2026-12-21T10:04:15.536359+00:00"
+      },
+      {
+        "sourceId": "source-12f6a3f844fe",
+        "checkedAt": "2026-12-21T10:04:22.527971+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 department pages, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-of-houston",
+    "checkedAt": "2026-12-21T10:18:24.874041+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-10ab972596ca",
+      "source-5bc4995ee4b7",
+      "source-9521cfe88683",
+      "source-e485ec3ebefc"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-10ab972596ca",
+        "checkedAt": "2026-12-21T10:03:53.062959+00:00"
+      },
+      {
+        "sourceId": "source-1cbb77ae56d2",
+        "checkedAt": "2026-12-21T10:04:14.606414+00:00"
+      },
+      {
+        "sourceId": "source-e485ec3ebefc",
+        "checkedAt": "2026-12-21T10:04:21.843590+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-of-kentucky",
+    "checkedAt": "2026-12-21T10:18:24.874045+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-209c7e441f91",
+      "source-3468f8d8c61c",
+      "source-36f796be2e22",
+      "source-37b33c2de390",
+      "source-579e32ceb35d",
+      "source-a4a6b32423df",
+      "source-aab1d139d6db",
+      "source-ad3687e3339a",
+      "source-c8ff19d82591",
+      "source-e628677692c2",
+      "source-e82fe1079737"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-209c7e441f91",
+        "checkedAt": "2026-12-21T10:04:00.440898+00:00"
+      },
+      {
+        "sourceId": "source-37b33c2de390",
+        "checkedAt": "2026-12-21T10:04:27.223184+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-melbourne",
+    "checkedAt": "2026-12-21T10:18:24.874049+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-39d73d0166b6",
+      "source-6dc8aa51268d",
+      "source-e1c911449308"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-e1f527cee680",
+        "checkedAt": "2026-12-21T10:03:54.551704+00:00"
+      },
+      {
+        "sourceId": "source-e1c911449308",
+        "checkedAt": "2026-12-21T10:04:07.176113+00:00"
+      },
+      {
+        "sourceId": "source-39d73d0166b6",
+        "checkedAt": "2026-12-21T10:04:15.866195+00:00"
+      },
+      {
+        "sourceId": "source-6dc8aa51268d",
+        "checkedAt": "2026-12-21T10:04:22.861589+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 2 recruitment pages).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "michigan-ann-arbor",
+    "checkedAt": "2026-12-21T10:18:24.874054+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0de3fae08739",
+      "source-1abc8ad038f1",
+      "source-6c006fa5dd23"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1abc8ad038f1",
+        "checkedAt": "2026-12-21T10:03:59.127157+00:00"
+      },
+      {
+        "sourceId": "source-dd2ee6a5575f",
+        "checkedAt": "2026-12-21T10:04:03.964487+00:00"
+      },
+      {
+        "sourceId": "source-6c006fa5dd23",
+        "checkedAt": "2026-12-21T10:04:19.454748+00:00"
+      },
+      {
+        "sourceId": "source-c09d962a1c87",
+        "checkedAt": "2026-12-21T10:04:32.989125+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 department pages, 1 recruitment pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "3 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-naples-federico-ii",
+    "checkedAt": "2026-12-21T10:18:24.874061+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-511ed0f051df",
+      "source-73d3f9f128c8",
+      "source-7bf52b9703d7",
+      "source-8134c947a191",
+      "source-89a12b9d835d",
+      "source-9df9323cffaf",
+      "source-c0e1208cba8b",
+      "source-da6ed0d0c8b1",
+      "source-e3b300a3a1de",
+      "source-f3f7bf018f58"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-c437055ba275",
+        "checkedAt": "2026-12-21T10:03:51.876037+00:00"
+      },
+      {
+        "sourceId": "source-41a74b3e5b38",
+        "checkedAt": "2026-12-21T10:04:13.119223+00:00"
+      },
+      {
+        "sourceId": "source-1a7062e4f2ce",
+        "checkedAt": "2026-12-21T10:04:20.478057+00:00"
+      },
+      {
+        "sourceId": "source-ea266fb1d145",
+        "checkedAt": "2026-12-21T10:04:24.047748+00:00"
+      },
+      {
+        "sourceId": "source-9458e5a41167",
+        "checkedAt": "2026-12-21T10:04:25.675585+00:00"
+      },
+      {
+        "sourceId": "source-fa6fae1f89a3",
+        "checkedAt": "2026-12-21T10:04:27.061642+00:00"
+      },
+      {
+        "sourceId": "source-a66fedb80372",
+        "checkedAt": "2026-12-21T10:04:27.961932+00:00"
+      },
+      {
+        "sourceId": "source-f495c996dde5",
+        "checkedAt": "2026-12-21T10:04:29.386839+00:00"
+      },
+      {
+        "sourceId": "source-b9a7ad518f06",
+        "checkedAt": "2026-12-21T10:04:30.311599+00:00"
+      },
+      {
+        "sourceId": "source-8c1fbd8c4344",
+        "checkedAt": "2026-12-21T10:04:31.664068+00:00"
+      },
+      {
+        "sourceId": "source-fab9bf7b568f",
+        "checkedAt": "2026-12-21T10:04:32.584152+00:00"
+      },
+      {
+        "sourceId": "source-99a53bcefc2b",
+        "checkedAt": "2026-12-21T10:04:33.952535+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (12 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "5 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-nebraska-lincoln",
+    "checkedAt": "2026-12-21T10:18:24.874066+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-d4389945a20f",
+        "checkedAt": "2026-12-21T10:04:03.793998+00:00"
+      },
+      {
+        "sourceId": "source-b9c65bf8d8ab",
+        "checkedAt": "2026-12-21T10:04:44.389191+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "unsw-sydney",
+    "checkedAt": "2026-12-21T10:18:24.874070+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-843f93f794c7",
+        "checkedAt": "2026-12-21T10:04:02.483217+00:00"
+      },
+      {
+        "sourceId": "source-e552f23647b6",
+        "checkedAt": "2026-12-21T10:04:35.453864+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "oklahoma",
+    "checkedAt": "2026-12-21T10:18:24.874075+00:00",
+    "outcome": "complete",
+    "directorySourceIds": [
+      "source-7d5f722047fe"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-7d5f722047fe",
+        "checkedAt": "2026-12-21T10:04:02.395415+00:00"
+      },
+      {
+        "sourceId": "source-e16f435343ed",
+        "checkedAt": "2026-12-21T10:04:33.918034+00:00"
+      },
+      {
+        "sourceId": "source-c98e47e8a2f0",
+        "checkedAt": "2026-12-21T10:04:37.034679+00:00"
+      },
+      {
+        "sourceId": "source-63c1ad45e132",
+        "checkedAt": "2026-12-21T10:06:07+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-7d5f722047fe"
+    ],
+    "coverage": "Norman Physics and Astronomy faculty section. Both faculty entries on the one-page list reviewed. Interfolio 197383 is a new teaching search and 193146 is the existing experimental search.",
+    "summary": "Reviewed all entries in the specified vacancy lists on December 21.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "Limited to the named lists. Other departments and separate application portals are outside this review."
+    ]
+  },
+  {
+    "institutionId": "university-oxford",
+    "checkedAt": "2026-12-21T10:18:24.874079+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0861afe9c823",
+      "source-7c9d5657b176",
+      "source-81459c9f4c89",
+      "source-a5c235978264",
+      "source-bf0a004d510f",
+      "source-d17020f07949",
+      "source-dad30c150d92",
+      "source-e20c0258f84c",
+      "source-ee3e60faaf8a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-ee3e60faaf8a",
+        "checkedAt": "2026-12-21T10:03:55.111797+00:00"
+      },
+      {
+        "sourceId": "source-d17020f07949",
+        "checkedAt": "2026-12-21T10:04:14.520759+00:00"
+      },
+      {
+        "sourceId": "source-0861afe9c823",
+        "checkedAt": "2026-12-21T10:04:16.229351+00:00"
+      },
+      {
+        "sourceId": "source-9c98d5f12f83",
+        "checkedAt": "2026-12-21T10:04:21.763330+00:00"
+      },
+      {
+        "sourceId": "source-dad30c150d92",
+        "checkedAt": "2026-12-21T10:04:23.169194+00:00"
+      },
+      {
+        "sourceId": "source-301440401ed3",
+        "checkedAt": "2026-12-21T10:04:25.321196+00:00"
+      },
+      {
+        "sourceId": "source-bf0a004d510f",
+        "checkedAt": "2026-12-21T10:04:54.897621+00:00"
+      },
+      {
+        "sourceId": "source-a5c235978264",
+        "checkedAt": "2026-12-21T10:05:03.818597+00:00"
+      },
+      {
+        "sourceId": "source-7c9d5657b176",
+        "checkedAt": "2026-12-21T10:05:23.190785+00:00"
+      },
+      {
+        "sourceId": "source-e20c0258f84c",
+        "checkedAt": "2026-12-21T10:05:23.984091+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 8 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "6 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-of-pittsburgh",
+    "checkedAt": "2026-12-21T10:18:24.874084+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-441a9face2b8",
+      "source-469f3bdb717f",
+      "source-7aef042c3788",
+      "source-d96821079d00",
+      "source-ebe3339fbcaa"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-130b8fa6d4f9",
+        "checkedAt": "2026-12-21T10:03:55.987235+00:00"
+      },
+      {
+        "sourceId": "source-469f3bdb717f",
+        "checkedAt": "2026-12-21T10:04:01.225499+00:00"
+      },
+      {
+        "sourceId": "source-ea60a2b57601",
+        "checkedAt": "2026-12-21T10:04:16.931490+00:00"
+      },
+      {
+        "sourceId": "source-8fa790b8392b",
+        "checkedAt": "2026-12-21T10:04:31.153604+00:00"
+      },
+      {
+        "sourceId": "source-441a9face2b8",
+        "checkedAt": "2026-12-21T10:04:32.985201+00:00"
+      },
+      {
+        "sourceId": "source-4ea9ca63e1af",
+        "checkedAt": "2026-12-21T10:04:37.034820+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (4 advertisements or supporting documents, 1 department pages, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "ustc-hefei",
+    "checkedAt": "2026-12-21T10:18:24.874090+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0f696514dba4"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0f696514dba4",
+        "checkedAt": "2026-12-21T10:03:59.984648+00:00"
+      },
+      {
+        "sourceId": "source-acc8a6c011e6",
+        "checkedAt": "2026-12-21T10:04:43.589115+00:00"
+      },
+      {
+        "sourceId": "source-cf8cf2117c2a",
+        "checkedAt": "2026-12-21T10:04:46.805341+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "ut-austin",
+    "checkedAt": "2026-12-21T10:18:24.874095+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0ce93ff7d632",
+      "source-4d47c0e1d054",
+      "source-5cfd36028bdc",
+      "source-5ed7eddddc25",
+      "source-6a89b4bce9a8",
+      "source-91d892746dd7",
+      "source-96474dc3f22f",
+      "source-bb64ee2ea52f",
+      "source-e5060b9e0326",
+      "source-f3922c55ae38"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0ce93ff7d632",
+        "checkedAt": "2026-12-21T10:03:52.524384+00:00"
+      },
+      {
+        "sourceId": "source-e5060b9e0326",
+        "checkedAt": "2026-12-21T10:03:57.473551+00:00"
+      },
+      {
+        "sourceId": "source-4d47c0e1d054",
+        "checkedAt": "2026-12-21T10:04:11.289851+00:00"
+      },
+      {
+        "sourceId": "source-097e30cbc26f",
+        "checkedAt": "2026-12-21T10:04:12.851936+00:00"
+      },
+      {
+        "sourceId": "source-ddc92035ca2e",
+        "checkedAt": "2026-12-21T10:04:14.432698+00:00"
+      },
+      {
+        "sourceId": "source-5ed7eddddc25",
+        "checkedAt": "2026-12-21T10:04:18.227054+00:00"
+      },
+      {
+        "sourceId": "source-6a89b4bce9a8",
+        "checkedAt": "2026-12-21T10:04:21.763158+00:00"
+      },
+      {
+        "sourceId": "source-bb64ee2ea52f",
+        "checkedAt": "2026-12-21T10:04:25.127121+00:00"
+      },
+      {
+        "sourceId": "source-5cfd36028bdc",
+        "checkedAt": "2026-12-21T10:04:28.194134+00:00"
+      },
+      {
+        "sourceId": "source-915355a557a4",
+        "checkedAt": "2026-12-21T10:04:31.353084+00:00"
+      },
+      {
+        "sourceId": "source-96474dc3f22f",
+        "checkedAt": "2026-12-21T10:04:31.806080+00:00"
+      },
+      {
+        "sourceId": "source-79c7dec84d5c",
+        "checkedAt": "2026-12-21T10:04:34.365389+00:00"
+      },
+      {
+        "sourceId": "source-fdac0eda3958",
+        "checkedAt": "2026-12-21T10:04:43.185896+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (5 advertisements or supporting documents, 8 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "9 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-tokyo-hongo",
+    "checkedAt": "2026-12-21T10:18:24.874102+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-61f5738c068f",
+      "source-71d80c1125a8"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-61f5738c068f",
+        "checkedAt": "2026-12-21T10:03:56.227810+00:00"
+      },
+      {
+        "sourceId": "source-71d80c1125a8",
+        "checkedAt": "2026-12-21T10:04:17.125709+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "icrr-kashiwa",
+    "checkedAt": "2026-12-21T10:18:24.874106+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-434e629eb76f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-434e629eb76f",
+        "checkedAt": "2026-12-21T10:03:58.089656+00:00"
+      },
+      {
+        "sourceId": "source-dff991a4cf7e",
+        "checkedAt": "2026-12-21T10:04:18.845035+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-tubingen",
+    "checkedAt": "2026-12-21T10:18:24.874110+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-704c2dd46d78"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-ad73d3470d5e",
+        "checkedAt": "2026-12-21T10:03:56.892065+00:00"
+      },
+      {
+        "sourceId": "source-704c2dd46d78",
+        "checkedAt": "2026-12-21T10:04:17.770886+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "victoria",
+    "checkedAt": "2026-12-21T10:18:24.874114+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-85254c1f991f",
+      "source-de37bf41e003"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-85254c1f991f",
+        "checkedAt": "2026-12-21T10:03:56.769165+00:00"
+      },
+      {
+        "sourceId": "source-de37bf41e003",
+        "checkedAt": "2026-12-21T10:04:17.718313+00:00"
+      },
+      {
+        "sourceId": "source-eb6330222098",
+        "checkedAt": "2026-12-21T10:04:42.095503+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-warsaw",
+    "checkedAt": "2026-12-21T10:18:24.874120+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0f194786ad6f",
+      "source-1632b9ad7c40",
+      "source-3e33db7223bb",
+      "source-786ae6bab197",
+      "source-a1eee8c8d78f",
+      "source-a4f9a327d06f",
+      "source-e22455fcbaea"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-e07b764e79ae",
+        "checkedAt": "2026-12-21T10:03:51.876162+00:00"
+      },
+      {
+        "sourceId": "source-121e5d8cb7a6",
+        "checkedAt": "2026-12-21T10:04:13.196330+00:00"
+      },
+      {
+        "sourceId": "source-3e33db7223bb",
+        "checkedAt": "2026-12-21T10:04:16.387822+00:00"
+      },
+      {
+        "sourceId": "source-64f77e467a41",
+        "checkedAt": "2026-12-21T10:04:20.496209+00:00"
+      },
+      {
+        "sourceId": "source-a1eee8c8d78f",
+        "checkedAt": "2026-12-21T10:04:23.341731+00:00"
+      },
+      {
+        "sourceId": "source-c94c79093945",
+        "checkedAt": "2026-12-21T10:04:24.090162+00:00"
+      },
+      {
+        "sourceId": "source-15e552d9c75b",
+        "checkedAt": "2026-12-21T10:04:25.715575+00:00"
+      },
+      {
+        "sourceId": "source-8f5759158f0e",
+        "checkedAt": "2026-12-21T10:04:27.347230+00:00"
+      },
+      {
+        "sourceId": "source-f60cb7ca729c",
+        "checkedAt": "2026-12-21T10:04:28.966693+00:00"
+      },
+      {
+        "sourceId": "source-9429c8818df4",
+        "checkedAt": "2026-12-21T10:04:31.039298+00:00"
+      },
+      {
+        "sourceId": "source-56f598858e09",
+        "checkedAt": "2026-12-21T10:04:32.847404+00:00"
+      },
+      {
+        "sourceId": "source-255d7d96c759",
+        "checkedAt": "2026-12-21T10:04:34.655085+00:00"
+      },
+      {
+        "sourceId": "source-b50a6f8d0908",
+        "checkedAt": "2026-12-21T10:04:36.469186+00:00"
+      },
+      {
+        "sourceId": "source-ae909287852d",
+        "checkedAt": "2026-12-21T10:04:38.088816+00:00"
+      },
+      {
+        "sourceId": "source-1632b9ad7c40",
+        "checkedAt": "2026-12-21T10:05:16.840633+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (12 advertisements or supporting documents, 3 recruitment pages).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "4 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "uw-bothell",
+    "checkedAt": "2026-12-21T10:18:24.874127+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-9630338036da",
+      "source-a69fd7446a5e"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-a69fd7446a5e",
+        "checkedAt": "2026-12-21T10:04:03.060104+00:00"
+      },
+      {
+        "sourceId": "source-8878aba24048",
+        "checkedAt": "2026-12-21T10:04:30.196726+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-western-australia",
+    "checkedAt": "2026-12-21T10:18:24.874131+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-95c530ce4758"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-95c530ce4758",
+        "checkedAt": "2026-12-21T10:04:04.845127+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "uw-milwaukee",
+    "checkedAt": "2026-12-21T10:18:24.874134+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-e62ac87e5143",
+        "checkedAt": "2026-12-21T10:04:35.974856+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "uib",
+    "checkedAt": "2026-12-21T10:18:24.874139+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-079301940f76",
+      "source-0ce0dfc75113",
+      "source-10800726e37d",
+      "source-1c0c64698454",
+      "source-23f5d90044ea",
+      "source-46b1e783a2d4",
+      "source-7fd1071baf33",
+      "source-a9c90677a3a6",
+      "source-aa384d63a25d",
+      "source-ab72c72fbc91",
+      "source-fe1ebdbcaf1d"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-aa384d63a25d",
+        "checkedAt": "2026-12-21T10:03:52.367049+00:00"
+      },
+      {
+        "sourceId": "source-079301940f76",
+        "checkedAt": "2026-12-21T10:04:07.376329+00:00"
+      },
+      {
+        "sourceId": "source-7fd1071baf33",
+        "checkedAt": "2026-12-21T10:04:07.458854+00:00"
+      },
+      {
+        "sourceId": "source-ab72c72fbc91",
+        "checkedAt": "2026-12-21T10:04:14.301450+00:00"
+      },
+      {
+        "sourceId": "source-23f5d90044ea",
+        "checkedAt": "2026-12-21T10:04:20.931889+00:00"
+      },
+      {
+        "sourceId": "source-7ba8f9149191",
+        "checkedAt": "2026-12-21T10:04:25.098083+00:00"
+      },
+      {
+        "sourceId": "source-dc6ee708e06d",
+        "checkedAt": "2026-12-21T10:04:26.126698+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents, 5 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-western-cape",
+    "checkedAt": "2026-12-21T10:18:24.874143+00:00",
+    "outcome": "complete",
+    "directorySourceIds": [
+      "source-11c22a3c5fce"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-e6f4aeae8f4e",
+        "checkedAt": "2026-12-21T10:03:57.161481+00:00"
+      },
+      {
+        "sourceId": "source-11c22a3c5fce",
+        "checkedAt": "2026-12-21T10:04:18.039179+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-11c22a3c5fce"
+    ],
+    "coverage": "UWC View All Jobs. One results page reviewed through the final Physics and Astronomy row, which still lists December 20. No additional eligible search identified.",
+    "summary": "Reviewed all entries in the specified vacancy lists on December 21.",
+    "limitations": [
+      "Limited to the named lists. Other departments and separate application portals are outside this review."
+    ]
+  },
+  {
+    "institutionId": "universite-laval",
+    "checkedAt": "2026-12-21T10:18:24.874146+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-78ebcc015d13",
+      "source-c751a5b2c81e"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-78ebcc015d13",
+        "checkedAt": "2026-12-21T10:03:56.303796+00:00"
+      },
+      {
+        "sourceId": "source-c751a5b2c81e",
+        "checkedAt": "2026-12-21T10:04:17.355431+00:00"
+      },
+      {
+        "sourceId": "source-a46de1f149ca",
+        "checkedAt": "2026-12-21T10:04:32.740310+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 2 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "university-of-liege",
+    "checkedAt": "2026-12-21T10:18:24.874152+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-8bfd170e1a54",
+        "checkedAt": "2026-12-21T10:03:53.947435+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "utsunomiya-university",
+    "checkedAt": "2026-12-21T10:18:24.874155+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-1a750e1437d9",
+      "source-2a1a47618b1c",
+      "source-c584b1c1ef61"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1a750e1437d9",
+        "checkedAt": "2026-12-21T10:04:08.201477+00:00"
+      },
+      {
+        "sourceId": "source-2a1a47618b1c",
+        "checkedAt": "2026-12-21T10:04:08.867898+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "vanderbilt",
+    "checkedAt": "2026-12-21T10:18:24.874160+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-0ac2af8dbf23",
+      "source-1f5a44daae91",
+      "source-341497733aff",
+      "source-4909419cea97",
+      "source-4b3b4bc7495f",
+      "source-84d900fb89a3",
+      "source-afc6d7a9f201",
+      "source-f90ed5afaf23"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0ff3b4d7bf37",
+        "checkedAt": "2026-12-21T10:03:51.875942+00:00"
+      },
+      {
+        "sourceId": "source-84d900fb89a3",
+        "checkedAt": "2026-12-21T10:04:07.002064+00:00"
+      },
+      {
+        "sourceId": "source-341497733aff",
+        "checkedAt": "2026-12-21T10:04:26.229711+00:00"
+      },
+      {
+        "sourceId": "source-4909419cea97",
+        "checkedAt": "2026-12-21T10:04:28.968171+00:00"
+      },
+      {
+        "sourceId": "source-4b3b4bc7495f",
+        "checkedAt": "2026-12-21T10:04:29.718678+00:00"
+      },
+      {
+        "sourceId": "source-1f5a44daae91",
+        "checkedAt": "2026-12-21T10:04:44.827030+00:00"
+      },
+      {
+        "sourceId": "source-0ac2af8dbf23",
+        "checkedAt": "2026-12-21T10:04:45.906944+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 1 department pages, 5 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "villanova",
+    "checkedAt": "2026-12-21T10:18:24.874166+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-1bb3b34b7872",
+      "source-3d2993ad1d2c",
+      "source-5f48455ab933",
+      "source-606cd3631958",
+      "source-8c1d953c7855",
+      "source-cbfe48ced7b0",
+      "source-f34e6544d485"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5f48455ab933",
+        "checkedAt": "2026-12-21T10:03:53.769286+00:00"
+      },
+      {
+        "sourceId": "source-a8d5d20a7abb",
+        "checkedAt": "2026-12-21T10:04:15.190270+00:00"
+      },
+      {
+        "sourceId": "source-f34e6544d485",
+        "checkedAt": "2026-12-21T10:04:22.288615+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "virginia-tech",
+    "checkedAt": "2026-12-21T10:18:24.874171+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-41aa5e1068f7",
+      "source-4578744f4933",
+      "source-f48a04c8ec55"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-f48a04c8ec55",
+        "checkedAt": "2026-12-21T10:04:04.073708+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 recruitment pages).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "vu-amsterdam",
+    "checkedAt": "2026-12-21T10:18:24.874175+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-24760153663a",
+        "checkedAt": "2026-12-21T10:03:21+00:00"
+      },
+      {
+        "sourceId": "source-76f5bfa3a595",
+        "checkedAt": "2026-12-21T10:09:49.090039+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (2 advertisements or supporting documents).",
+    "summary": "Individual notices or department pages reviewed. A full recruitment list was not verified.",
+    "limitations": [
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "william-and-mary",
+    "checkedAt": "2026-12-21T10:18:24.874179+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-7a4c1547290b",
+      "source-7b517efd0c59",
+      "source-7bb80ee0b71f",
+      "source-88275453dab0",
+      "source-d09903e02575",
+      "source-e204f82ac576",
+      "source-f8e1657b9b86"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-7c18bfa63a51",
+        "checkedAt": "2026-12-21T10:04:02.226123+00:00"
+      },
+      {
+        "sourceId": "source-f8e1657b9b86",
+        "checkedAt": "2026-12-21T10:04:11.046634+00:00"
+      },
+      {
+        "sourceId": "source-e204f82ac576",
+        "checkedAt": "2026-12-21T10:04:41.511943+00:00"
+      },
+      {
+        "sourceId": "source-d09903e02575",
+        "checkedAt": "2026-12-21T10:04:45.386886+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "2 sources were inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "yantai-university",
+    "checkedAt": "2026-12-21T10:18:24.874185+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-111b967692ad",
+      "source-2230db148b7e",
+      "source-2c519fd9e6b5",
+      "source-2ed4d1c5d8be",
+      "source-36aba8743bc2",
+      "source-4715586fb91c",
+      "source-7c6caec232f8",
+      "source-8422205415cb",
+      "source-86d7504ea09f",
+      "source-a0164923be2d",
+      "source-f88ceedaa55a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1690330756df",
+        "checkedAt": "2026-12-21T10:03:51.876537+00:00"
+      },
+      {
+        "sourceId": "source-36aba8743bc2",
+        "checkedAt": "2026-12-21T10:04:08.857108+00:00"
+      },
+      {
+        "sourceId": "source-86d7504ea09f",
+        "checkedAt": "2026-12-21T10:04:10.708107+00:00"
+      },
+      {
+        "sourceId": "source-bc163276ff89",
+        "checkedAt": "2026-12-21T10:04:13.313488+00:00"
+      },
+      {
+        "sourceId": "source-2230db148b7e",
+        "checkedAt": "2026-12-21T10:04:20.607573+00:00"
+      },
+      {
+        "sourceId": "source-2c519fd9e6b5",
+        "checkedAt": "2026-12-21T10:04:24.366077+00:00"
+      },
+      {
+        "sourceId": "source-a0164923be2d",
+        "checkedAt": "2026-12-21T10:04:26.383829+00:00"
+      },
+      {
+        "sourceId": "source-f88ceedaa55a",
+        "checkedAt": "2026-12-21T10:04:28.249341+00:00"
+      },
+      {
+        "sourceId": "source-2ed4d1c5d8be",
+        "checkedAt": "2026-12-21T10:04:29.716322+00:00"
+      },
+      {
+        "sourceId": "source-72be71c27399",
+        "checkedAt": "2026-12-21T10:04:30.193633+00:00"
+      },
+      {
+        "sourceId": "source-4715586fb91c",
+        "checkedAt": "2026-12-21T10:04:33.806356+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (4 advertisements or supporting documents, 2 department pages, 5 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "zhejiang-university-c3a",
+    "checkedAt": "2026-12-21T10:18:24.874192+00:00",
+    "outcome": "blocked",
+    "directorySourceIds": [
+      "source-5eb775835fd4",
+      "source-8ab3d6801bcb"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-b137a9f39f0f",
+        "checkedAt": "2026-12-21T10:04:33.188162+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (1 advertisements or supporting documents).",
+    "summary": "The attempted sources did not provide usable vacancy information. Availability remains unresolved.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
+  },
+  {
+    "institutionId": "epfl",
+    "checkedAt": "2026-12-21T10:18:24.874196+00:00",
+    "outcome": "partial",
+    "directorySourceIds": [
+      "source-45d0aa1f7c14",
+      "source-6de62612a816",
+      "source-d6bcda16a105"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-45d0aa1f7c14",
+        "checkedAt": "2026-12-21T10:03:54.904117+00:00"
+      },
+      {
+        "sourceId": "source-d6bcda16a105",
+        "checkedAt": "2026-12-21T10:03:58.089601+00:00"
+      },
+      {
+        "sourceId": "source-6de62612a816",
+        "checkedAt": "2026-12-21T10:04:15.918401+00:00"
+      },
+      {
+        "sourceId": "source-6027019f7ea0",
+        "checkedAt": "2026-12-21T10:04:18.907708+00:00"
+      },
+      {
+        "sourceId": "source-fde39c45365f",
+        "checkedAt": "2026-12-21T10:04:22.963543+00:00"
+      },
+      {
+        "sourceId": "source-b3a656bcb4f1",
+        "checkedAt": "2026-12-21T10:09:49.089375+00:00"
+      }
+    ],
+    "coverage": "Sources checked on December 21 (3 advertisements or supporting documents, 3 recruitment pages).",
+    "summary": "Read selected recruitment information. Linked calls and other pages may contain additional vacancies.",
+    "limitations": [
+      "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
+      "A complete institution-wide scan is still pending."
+    ]
   }
 ]

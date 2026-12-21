@@ -1,0 +1,76 @@
+[
+  {
+    "id": "elte-astro-overlap",
+    "checkedOn": "2026-12-21",
+    "status": "needs-review",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/5e6acde2",
+      "https://physics.elte.hu/en/content/tenure-track-assistant-professorship.t.54161"
+    ],
+    "reason": "The group-specific extragalactic and gravitational-wave notice lists December 31. Possible overlap with ELTE 54161, which explicitly remains open until filled. Do not double count or change its priority date without clarification."
+  },
+  {
+    "id": "uam-a1124cu",
+    "checkedOn": "2026-12-21",
+    "status": "needs-review",
+    "sourceUrls": [
+      "https://euraxess.ec.europa.eu/jobs/475462"
+    ],
+    "reason": "Broad astronomy call with conflicting recruitment metadata and a past November 30 date. The exact scope and cycle remain unresolved."
+  },
+  {
+    "id": "ustc-wilczek-32250",
+    "checkedOn": "2026-12-21",
+    "status": "needs-review",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/32250"
+    ],
+    "reason": "Research description and HEP tags are insufficient to establish a current high-energy search."
+  },
+  {
+    "id": "iop-cas-33547",
+    "checkedOn": "2026-12-21",
+    "status": "needs-review",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33547"
+    ],
+    "reason": "The board entry does not establish sufficient HEP scope."
+  },
+  {
+    "id": "southern-connecticut-physics",
+    "checkedOn": "2026-12-21",
+    "status": "out-of-scope",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/8cd2e216"
+    ],
+    "reason": "Quantum materials, optics and engineering specialization. No broad or high-energy call established."
+  },
+  {
+    "id": "ucn-astronomy",
+    "checkedOn": "2026-12-21",
+    "status": "out-of-scope",
+    "sourceUrls": [
+      "https://www.ucn.cl/content/uploads/2026/12/Llamado_Concurso_IAUCN_2026_EN_Dic_2026_FINAL_Acta-011-2026.pdf#page=1"
+    ],
+    "reason": "Advertised specializations are outside this map’s high-energy and broad-physics scope."
+  },
+  {
+    "id": "cnrs-multiple-hosts-2027",
+    "checkedOn": "2026-12-21",
+    "status": "needs-review",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+    ],
+    "reason": "Thirteen competitions across sections 04, 05 and 19 are retained in the review list. The calls allow multiple host units or combine different placements. Do not assign a single city or count each possible lab as a separate search."
+  },
+  {
+    "id": "aas-continuation-20261221",
+    "checkedOn": "2026-12-21",
+    "status": "needs-review",
+    "sourceUrls": [
+      "https://aas.org/jobregister"
+    ],
+    "reason": "Continue beyond the reviewed faculty tables with earlier and specialist listings. Reconcile possible overlaps with existing searches, including the Cornell chair and ELTE calls."
+  }
+]

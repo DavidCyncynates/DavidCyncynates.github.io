@@ -2563,5 +2563,315 @@
     ],
     "profile": "university",
     "profileSourceUrl": "https://external-careers.jobs.unsw.edu.au/jobs/lecturer-senior-lecturer-physics-sydney-nsw-nsw-australia"
+  },
+  "vu-amsterdam": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 52.37403,
+    "longitude": 4.88969,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2759794,
+    "matchedLocality": "Amsterdam",
+    "institutionSourceUrl": "https://workingat.vu.nl/vacancies/assistant-professor-in-artificial-intelligence-for-high-energy-physics-amsterdam-1369836",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://workingat.vu.nl/vacancies/assistant-professor-in-artificial-intelligence-for-high-energy-physics-amsterdam-1369836"
+  },
+  "uaeu-al-ain": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 24.19167,
+    "longitude": 55.76056,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 292913,
+    "matchedLocality": "Al Ain City",
+    "institutionSourceUrl": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5132",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5132"
+  },
+  "south-dakota-mines": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 44.08054,
+    "longitude": -103.23101,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 5768233,
+    "matchedLocality": "Rapid City",
+    "institutionSourceUrl": "https://yourfuture.sdbor.edu/postings/50874",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ]
+  },
+  "msu-itmp": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 55.75204,
+    "longitude": 37.61781,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 524901,
+    "matchedLocality": "Moscow",
+    "institutionSourceUrl": "https://academicjobsonline.org/ajo/jobs/33672",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://academicjobsonline.org/ajo/jobs/33672"
+  },
+  "wuppertal-gsi": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 51.25627,
+    "longitude": 7.14816,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2805753,
+    "matchedLocality": "Wuppertal",
+    "institutionSourceUrl": "https://stellenausschreibungen.uni-wuppertal.de/qisserver/rds?P_anzahl=100&P_start=&asi=&comingfromselection=y&menuid=&moduleParameter=bwmSearchResult&next=DetailView.vm&nextdir=sva%2Fbwmsas&sas.sas_serial=6356&sqlmode=update&state=change&subdir=sva%2Fbwm&subitem=svabwmstellenuebersicht&termdisplayonly=y&topitem=qissvaCareer&type=2&view=1",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://stellenausschreibungen.uni-wuppertal.de/qisserver/rds?P_anzahl=100&P_start=&asi=&comingfromselection=y&menuid=&moduleParameter=bwmSearchResult&next=DetailView.vm&nextdir=sva%2Fbwmsas&sas.sas_serial=6356&sqlmode=update&state=change&subdir=sva%2Fbwm&subitem=svabwmstellenuebersicht&termdisplayonly=y&topitem=qissvaCareer&type=2&view=1"
+  },
+  "cambridge-ioa": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 52.2,
+    "longitude": 0.11667,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2653941,
+    "matchedLocality": "Cambridge",
+    "institutionSourceUrl": "https://www.cam.ac.uk/jobs/university-assistant-professorassociate-professor-lg51786",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://www.cam.ac.uk/jobs/university-assistant-professorassociate-professor-lg51786"
+  },
+  "university-georgia-athens": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 33.96095,
+    "longitude": -83.37794,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 4180386,
+    "matchedLocality": "Athens",
+    "institutionSourceUrl": "https://www.ugajobsearch.com/postings/510600",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ]
+  },
+  "bimsa-beijing": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 39.9075,
+    "longitude": 116.39723,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1816670,
+    "matchedLocality": "Beijing",
+    "institutionSourceUrl": "https://academicjobsonline.org/ajo/jobs/33191",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "research-institute",
+    "profileSourceUrl": "https://academicjobsonline.org/ajo/jobs/33191"
+  },
+  "central-michigan": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 43.59781,
+    "longitude": -84.76751,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 5002714,
+    "matchedLocality": "Mount Pleasant",
+    "institutionSourceUrl": "https://www.jobs.cmich.edu/postings/45656",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ]
+  },
+  "asu-tempe": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 33.41477,
+    "longitude": -111.90931,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 5317058,
+    "matchedLocality": "Tempe",
+    "institutionSourceUrl": "https://aas.org/jobregister/ad/8aab65e9",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ]
+  },
+  "grinnell-college": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 41.74305,
+    "longitude": -92.72241,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities1000.zip",
+    "sourceDataset": "GeoNames cities1000",
+    "geonameId": 4859343,
+    "matchedLocality": "Grinnell",
+    "institutionSourceUrl": "https://aas.org/jobregister/ad/c8194620",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ]
+  },
+  "rikkyo-tokyo": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 35.6895,
+    "longitude": 139.69171,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1850147,
+    "matchedLocality": "Tokyo",
+    "institutionSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121133",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121133"
+  },
+  "nagoya-physics": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": 35.18147,
+    "longitude": 136.90641,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1856057,
+    "matchedLocality": "Nagoya",
+    "institutionSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121312",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121312"
+  },
+  "unicamp-ifgw": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": -22.90556,
+    "longitude": -47.06083,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 3467865,
+    "matchedLocality": "Campinas",
+    "institutionSourceUrl": "https://portal.ifi.unicamp.br/a-instituicao/noticias/32-noticias-concursos/3664-abertura-de-editais-para-concurso-publico-professor-doutor-inscricoes-das-12h-do-dia-23-12-2026-as12h-do-dia-26-01-2027-1797614359",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://portal.ifi.unicamp.br/a-instituicao/noticias/32-noticias-concursos/3664-abertura-de-editais-para-concurso-publico-professor-doutor-inscricoes-das-12h-do-dia-23-12-2026-as12h-do-dia-26-01-2027-1797614359"
+  },
+  "unc-famaf-cordoba": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": -31.40648,
+    "longitude": -64.18853,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 3860259,
+    "matchedLocality": "Córdoba",
+    "institutionSourceUrl": "https://www.famaf.unc.edu.ar/documents/6319/Resoluci%C3%B3n_Decanal_71826.pdf",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://www.famaf.unc.edu.ar/documents/6319/Resoluci%C3%B3n_Decanal_71826.pdf"
+  },
+  "uchile-ciencias": {
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "latitude": -33.45694,
+    "longitude": -70.64827,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 3871336,
+    "matchedLocality": "Santiago",
+    "institutionSourceUrl": "https://uchile.cl/noticias/247752/concurso-academico-para-los-deptos-de-biologia-fisica-y-quimica",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised location."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://uchile.cl/noticias/247752/concurso-academico-para-los-deptos-de-biologia-fisica-y-quimica"
   }
 }
