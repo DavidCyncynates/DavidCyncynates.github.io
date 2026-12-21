@@ -1,0 +1,89 @@
+{
+  "checkedOn": "2026-12-21",
+  "coverage": "Completed a partial source sweep. The registered-source rotation and keyword screens do not establish exhaustive global coverage.",
+  "requiredSourcesAttempted": 211,
+  "rotatingSourcesAttempted": 200,
+  "additionalRetrySourcesAttempted": 101,
+  "remainingRotationSourcesAtPlanning": 490,
+  "sourcesWithoutFullScanIn28DaysAtPlanning": 895,
+  "sourceAttempts": 698,
+  "uniqueSourcesAttempted": 654,
+  "outcomes": {
+    "partial": 449,
+    "failed": 244,
+    "complete": 5
+  },
+  "latestOutcomes": {
+    "partial": 422,
+    "failed": 227,
+    "complete": 5
+  },
+  "newVerifiedSearches": 24,
+  "newDefaultEligibleSearches": 22,
+  "newArchivedSearches": 2,
+  "newNeedsReview": 13,
+  "newInstitutionLocations": 16,
+  "totalCatalogJobs": 208,
+  "unchangedPriorJobs": 167,
+  "institutionReviews": {
+    "partial": 120,
+    "blocked": 14,
+    "complete": 4
+  },
+  "newJobIds": [
+    "asu-sese-astronomy-2027",
+    "bimsa-theory-33191",
+    "bimsa-theory-33192",
+    "bimsa-theory-33194",
+    "wuppertal-gsi-qcd-p26016",
+    "cnrs-2027-0401",
+    "cnrs-2027-0402",
+    "cnrs-2027-0403",
+    "cnrs-2027-0404",
+    "cnrs-2027-0405",
+    "cnrs-2027-0406",
+    "cnrs-2027-0407",
+    "cnrs-2027-0408",
+    "cnrs-2027-0501",
+    "cnrs-2027-0502",
+    "cnrs-2027-0503",
+    "cnrs-2027-1901",
+    "cnrs-2027-1902",
+    "central-michigan-astronomy-f1070",
+    "grinnell-visiting-physics-2027",
+    "msu-itmp-senior-33672",
+    "nagoya-particle-hadron-d126121312",
+    "rikkyo-experiment-d126070501",
+    "rikkyo-theory-d126121133",
+    "south-dakota-mines-f01995p",
+    "uaeu-experimental-hep-5132",
+    "unc-famaf-gravity-109-02-2026",
+    "unc-famaf-gravity-109-08-2026",
+    "unc-famaf-gravity-111-02-2026",
+    "uchile-fis01-2026",
+    "unicamp-ifgw-41713-2026",
+    "unicamp-ifgw-41579-2026",
+    "cambridge-ioa-lg51786",
+    "uga-computational-astrophysics-f2873p",
+    "oklahoma-physics-instructor-197383",
+    "vu-amsterdam-ai-hep-1369836",
+    "epfl-computing-physics-65863687"
+  ],
+  "changedPriorJobIds": [
+    "academia-sinica-iop-faculty-2026",
+    "barcelona-iccub-senior-experimental-gravitational-waves-2027",
+    "barcelona-iccub-icrea-eoi-2027",
+    "florida-astronomical-instrumentation-2027"
+  ],
+  "materialUpdates": [
+    "The University of Florida moved its review start from December 11 to January 15 and remains open until filled.",
+    "The sole application route for Academia Sinica IoP 32236 explicitly stopped accepting new submissions.",
+    "Two ICCUB notices specified 23:59 for priority consideration without a time zone."
+  ],
+  "limitations": [
+    "INSPIRE HTML remained unavailable. The public record feed was screened for the most recent 100 postings. ALICE’s current jobs listing and AAS faculty tables were recovered separately. The old LISA notice was unavailable.",
+    "Incomplete boards, blocked portals and unconfirmed locations remain gaps. Previous facts and failures are preserved. National CNRS calls with multiple hosts are held for review.",
+    "Bounded complete vacancy lists cover the two Chicago departments, Oklahoma Physics and Astronomy, the UWC vacancies list and the Unicamp IFGW Professor Doutor register.",
+    "The five rumor links were reviewed separately. Three pages cover the current cycle, one remains an archive and one was inaccessible. No individual hiring reports are reproduced."
+  ]
+}

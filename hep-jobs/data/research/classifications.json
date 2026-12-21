@@ -616,5 +616,72 @@
     "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications Public Data File; research2025 field.",
     "sourceLicense": "CC BY-NC-SA 4.0",
     "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
+  },
+  {
+    "institutionName": "South Dakota School of Mines and Technology",
+    "matchedOfficialName": "South Dakota School of Mines and Technology",
+    "unitId": 219347,
+    "designation": "RCU",
+    "year": 2025,
+    "sourceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+    "checkedOn": "2026-12-21",
+    "notes": [],
+    "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications Public Data File; research2025 field.",
+    "sourceLicense": "CC BY-NC-SA 4.0",
+    "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
+  },
+  {
+    "institutionName": "University of Georgia",
+    "matchedOfficialName": "University of Georgia",
+    "unitId": 139959,
+    "designation": "R1",
+    "year": 2025,
+    "sourceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+    "checkedOn": "2026-12-21",
+    "notes": [],
+    "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications Public Data File; research2025 field.",
+    "sourceLicense": "CC BY-NC-SA 4.0",
+    "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
+  },
+  {
+    "institutionName": "Central Michigan University",
+    "matchedOfficialName": "Central Michigan University",
+    "unitId": 169248,
+    "designation": "R2",
+    "year": 2025,
+    "sourceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+    "checkedOn": "2026-12-21",
+    "notes": [],
+    "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications Public Data File; research2025 field.",
+    "sourceLicense": "CC BY-NC-SA 4.0",
+    "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
+  },
+  {
+    "institutionName": "Grinnell College",
+    "matchedOfficialName": "Grinnell College",
+    "unitId": 153384,
+    "designation": "RCU",
+    "year": 2025,
+    "sourceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+    "checkedOn": "2026-12-21",
+    "notes": [],
+    "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications Public Data File; research2025 field.",
+    "sourceLicense": "CC BY-NC-SA 4.0",
+    "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
+  },
+  {
+    "institutionName": "Arizona State University",
+    "matchedOfficialName": "Arizona State University Campus Immersion",
+    "unitId": 104151,
+    "designation": "R1",
+    "year": 2025,
+    "sourceUrl": "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx",
+    "checkedOn": "2026-12-21",
+    "notes": [
+      "Tempe campus matched to Campus Immersion."
+    ],
+    "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications Public Data File; research2025 field.",
+    "sourceLicense": "CC BY-NC-SA 4.0",
+    "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
   }
 ]

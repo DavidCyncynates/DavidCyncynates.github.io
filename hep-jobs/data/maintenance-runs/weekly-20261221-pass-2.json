@@ -1,0 +1,563 @@
+{
+  "runId": "hep-jobs-20261221-pass-2",
+  "startedAt": "2026-12-21T10:03:56+00:00",
+  "finishedAt": "2026-12-21T10:17:03.589179+00:00",
+  "checks": [
+    {
+      "sourceId": "source-8eba23d4e609",
+      "checkedAt": "2026-12-21T10:03:56+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.madena.ae/services/united-arab-emirates-university-al-ain-campus"
+      ],
+      "summary": "Confirmed UAEU Al Ain campus coordinates 24.20059, 55.67603.",
+      "coverage": "Location reference only.",
+      "scopeType": "location",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:03:56+00:00"
+    },
+    {
+      "sourceId": "source-04fc828bc490",
+      "checkedAt": "2026-12-21T10:04:00+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.cam.ac.uk/jobs/university-assistant-professorassociate-professor-lg51786"
+      ],
+      "summary": "Web reader inaccessible on retry. Direct HTTP succeeded subsequently.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "web-reader-start",
+      "sourceReadAt": "2026-12-21T10:04:00+00:00"
+    },
+    {
+      "sourceId": "source-6ac2e030ae38",
+      "checkedAt": "2026-12-21T10:04:25+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://carnegieclassifications.acenet.edu/institution/university-of-georgia/"
+      ],
+      "summary": "Repeat Carnegie institution shell only. Official workbook subsequently verified.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "classification",
+      "method": "web-reader",
+      "timestampBasis": "web-reader-start",
+      "sourceReadAt": "2026-12-21T10:04:25+00:00"
+    },
+    {
+      "sourceId": "source-374ebf5ff961",
+      "checkedAt": "2026-12-21T10:04:37+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.ucn.cl/content/uploads/2026/12/Llamado_Concurso_IAUCN_2026_EN_Dic_2026_FINAL_Acta-011-2026.pdf#page=1"
+      ],
+      "summary": "UCN restricted to interstellar medium, exoplanets and Galactic archaeology. No broad or HEP opening established.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:04:37+00:00"
+    },
+    {
+      "sourceId": "source-21ae2291dab7",
+      "checkedAt": "2026-12-21T10:04:56+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-08-p-41713-2026-de-17-de-dezembro-de-2026-20261217134322762366670"
+      ],
+      "summary": "Gazette footer only. No notice text.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:04:56+00:00"
+    },
+    {
+      "sourceId": "source-16b348f5366a",
+      "checkedAt": "2026-12-21T10:04:56+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://uchile.cl/dam/jcr:d801a671-a0d6-410c-9c9d-36b9fb2e14ef/Res.%20N%C2%B0934%20-%20Bases%20Concurso%20Docente%20FIS01-2026.pdf"
+      ],
+      "summary": "FIS01/2026 section 6.2 excludes late submissions.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:04:56+00:00"
+    },
+    {
+      "sourceId": "source-e50584d99f94",
+      "checkedAt": "2026-12-21T10:05:08.559306+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://carnegieclassifications.acenet.edu/wp-content/uploads/2025/04/2025-Public-Data-File.xlsx"
+      ],
+      "summary": "HTTP 403 for Carnegie workbook. The official Carnegie search card was readable.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "classification",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:05:08.559306+00:00"
+    },
+    {
+      "sourceId": "source-2933de712022",
+      "checkedAt": "2026-12-21T10:05:13.649737+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://inspirehep.net/api/jobs?sort=mostrecent&size=100"
+      ],
+      "summary": "Screened the 100 most recent INSPIRE records, December 2–18. Followed the South Dakota Mines, Amsterdam and ITMP searches. Continue with older records beyond this page.",
+      "coverage": "Screened the 100 most recent INSPIRE records, December 2–18. Followed the South Dakota Mines, Amsterdam and ITMP searches. Continue with older records beyond this page.",
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:05:13.649737+00:00",
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "source-43868121fafd",
+      "checkedAt": "2026-12-21T10:05:24+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://carnegieclassifications.acenet.edu/institution/south-dakota-school-of-mines-and-technology/"
+      ],
+      "summary": "Second view still showed only Data Loading.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "classification",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:05:24+00:00"
+    },
+    {
+      "sourceId": "source-7d820d02b094",
+      "checkedAt": "2026-12-21T10:05:33.725719+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-08-p-41579-2026-de-17-de-dezembro-de-2026-20261217134322762366631"
+      ],
+      "summary": "HTTP 200 shell without gazette body. Recovered employer PDF separately.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:05:33.725719+00:00"
+    },
+    {
+      "sourceId": "source-404d3c38bd10",
+      "checkedAt": "2026-12-21T10:05:40+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://carnegieclassifications.acenet.edu/institutions/page/6/?inst=&research2025%5B0%5D=3"
+      ],
+      "summary": "Confirmed 2025 RCU on the individual result card for South Dakota School of Mines and Technology, Rapid City.",
+      "coverage": "Institutional classification evidence only.",
+      "scopeType": "classification",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:05:40+00:00"
+    },
+    {
+      "sourceId": "aas-job-register",
+      "checkedAt": "2026-12-21T10:05:44+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "summary": "Selected faculty rows and links only. Check remaining ranked and visiting entries on subsequent scans.",
+      "coverage": "Selected entries only. Continue through the remaining listings and pages on the next review.",
+      "scopeType": "vacancy-list",
+      "method": "web-reader",
+      "timestampBasis": "web-reader-start",
+      "sourceReadAt": "2026-12-21T10:05:44+00:00"
+    },
+    {
+      "sourceId": "source-11f2528e107c",
+      "checkedAt": "2026-12-21T10:05:57+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32603"
+      ],
+      "summary": "Chicago assistant professor, existing search.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "web-reader-start",
+      "sourceReadAt": "2026-12-21T10:05:57+00:00"
+    },
+    {
+      "sourceId": "source-a756d912f3f6",
+      "checkedAt": "2026-12-21T10:05:57+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32608"
+      ],
+      "summary": "Chicago associate professor, existing search.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "web-reader-start",
+      "sourceReadAt": "2026-12-21T10:05:57+00:00"
+    },
+    {
+      "sourceId": "source-bfb03fd3ffd5",
+      "checkedAt": "2026-12-21T10:05:57+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/5e6acde2"
+      ],
+      "summary": "ELTE extragalactic/GW group. Posted Nov 26, submission deadline Dec 31 2026, possible overlap with 54161.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "web-reader-start",
+      "sourceReadAt": "2026-12-21T10:05:57+00:00"
+    },
+    {
+      "sourceId": "source-5994c9a72525",
+      "checkedAt": "2026-12-21T10:06:07+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/8cd2e216"
+      ],
+      "summary": "Southern Connecticut requires quantum materials, optics or systems engineering. Outside the HEP search.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:06:07+00:00"
+    },
+    {
+      "sourceId": "source-54d855791242",
+      "checkedAt": "2026-12-21T10:06:07+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/4706b5ad"
+      ],
+      "summary": "CMU identifies January 4 as the full consideration date.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:06:07+00:00"
+    },
+    {
+      "sourceId": "source-dbe71983fb4c",
+      "checkedAt": "2026-12-21T10:06:07+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/c8194620"
+      ],
+      "summary": "Grinnell seeks three visiting faculty in one notice. Materials requested before February 1 for full consideration.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:06:07+00:00"
+    },
+    {
+      "sourceId": "source-772d0a835db6",
+      "checkedAt": "2026-12-21T10:06:12+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://production.academicpositions.com/ad/bergische-universitat-wuppertal/2026/joint-tenure-track-professorship-w-2-tenure-w-3/256303?locale=nl"
+      ],
+      "summary": "Located P26016 application deadline and appointment details in the advertisement.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:06:12+00:00"
+    },
+    {
+      "sourceId": "source-2b87676aec04",
+      "checkedAt": "2026-12-21T10:06:24+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.wikidata.org/wiki/Q1191132"
+      ],
+      "summary": "Nagoya University coordinates 35°9′9″N, 136°58′7″E.",
+      "coverage": "Location reference only.",
+      "scopeType": "location",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:06:24+00:00"
+    },
+    {
+      "sourceId": "source-0632384e366d",
+      "checkedAt": "2026-12-21T10:06:28+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.jobs.cmich.edu/postings/45656"
+      ],
+      "summary": "Read the CMU employer call. Full consideration by January 4, 2027, with an August 23 start.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:06:28+00:00"
+    },
+    {
+      "sourceId": "source-a3f1d7ec848e",
+      "checkedAt": "2026-12-21T10:06:35+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicpositions.com/ad/bergische-universitat-wuppertal/2026/joint-tenure-track-professorship-w-2-tenure-w-3/256303"
+      ],
+      "summary": "Wuppertal P26016 confirmed. Board published December 11, 2026 and lists February 1, 2027 at 23:59 CET. Employer gives date only.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:06:35+00:00"
+    },
+    {
+      "sourceId": "source-054d716c8de0",
+      "checkedAt": "2026-12-21T10:06:40.589547+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.sg.unicamp.br/concursos/?processo=&status=abertos&titulo=concursos-para-professor-doutor&unidade=instituto-de-fisica-gleb-wataghin"
+      ],
+      "summary": "IFGW register recovered. Two matching process identifiers.",
+      "coverage": "Selected entries only. Continue through the remaining listings and pages on the next review.",
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:06:40.589547+00:00"
+    },
+    {
+      "sourceId": "source-befe0214aef8",
+      "checkedAt": "2026-12-21T10:07:20.806145+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://inscricoes.unicamp.br/concurso/129"
+      ],
+      "summary": "Registration page required JavaScript and gave no ad text.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:07:20.806145+00:00"
+    },
+    {
+      "sourceId": "source-50e43def602b",
+      "checkedAt": "2026-12-21T10:07:20.806478+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://inscricoes.unicamp.br/concurso/128"
+      ],
+      "summary": "Registration page required JavaScript and gave no ad text.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:07:20.806478+00:00"
+    },
+    {
+      "sourceId": "source-26f3ef21af7b",
+      "checkedAt": "2026-12-21T10:07:40.352641+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://drive.google.com/uc?export=download&id=1908CWx_OGVojdD2TOIftQw3njG1Fp3T7"
+      ],
+      "summary": "Gazette first page 08-P-41579/2026. One Professor Doutor in theoretical physics. Noon Brasília time Dec 23 to noon Jan 26 2027.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:07:40.352641+00:00"
+    },
+    {
+      "sourceId": "source-b42db89cbca3",
+      "checkedAt": "2026-12-21T10:07:40.354344+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://drive.google.com/uc?export=download&id=1zyeHqJGCmtDhb4mbm81snaUxQ0HDteYz"
+      ],
+      "summary": "Gazette first page 08-P-41713/2026. One Professor Doutor in observational cosmology and astroparticle physics. Noon Brasília time Dec 23 to noon Jan 26 2027.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:07:40.354344+00:00"
+    },
+    {
+      "sourceId": "source-2ab926e4c4f6",
+      "checkedAt": "2026-12-21T10:09:49.088576+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243809"
+      ],
+      "summary": "HTTP 403. No change to previously established facts from this attempt.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:09:49.088576+00:00",
+      "httpStatus": 403
+    },
+    {
+      "sourceId": "source-536501849d4c",
+      "checkedAt": "2026-12-21T10:09:49.088931+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php"
+      ],
+      "summary": "Reviewed the public 2027 CNRS national roster for Sections 04, 05 and 19. Several laboratories are eligible. Individual competition notices checked separately.",
+      "coverage": "Selected entries only. Continue through the remaining listings and pages on the next review.",
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:09:49.088931+00:00",
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "source-a29a6dd90f61",
+      "checkedAt": "2026-12-21T10:09:49.089080+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://section04.in2p3.fr/2026/12/14/descriptions-des-postes-concours-2027/"
+      ],
+      "summary": "Section 04 mirror clarifies project topics. Used the official CNRS competition pages for terms.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:09:49.089080+00:00",
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "source-5b0d203cbfc3",
+      "checkedAt": "2026-12-21T10:09:49.089537+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://yourfuture.sdbor.edu/postings/50874"
+      ],
+      "summary": "Confirmed first consideration January 11 and open until filled in employer notice F01995P.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:09:49.089537+00:00",
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "source-437d3811a20b",
+      "checkedAt": "2026-12-21T10:09:49.089713+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32236"
+      ],
+      "summary": "Confirmed the AJO submission channel explicitly accepts no new applications. No separate channel appears in the call.",
+      "coverage": "Selected entries only. Continue through the remaining listings and pages on the next review.",
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:09:49.089713+00:00",
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "source-f390cfda612a",
+      "checkedAt": "2026-12-21T10:09:49.089821+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.phys.sinica.edu.tw/news_en.php?eng=T&id=job"
+      ],
+      "summary": "Read the institute job opportunities list. No alternative application route for 32236 established.",
+      "coverage": "Selected entries only. Continue through the remaining listings and pages on the next review.",
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:09:49.089821+00:00",
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "source-76f5bfa3a595",
+      "checkedAt": "2026-12-21T10:09:49.090039+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://workingat.vu.nl/vacancies/assistant-professor-in-artificial-intelligence-for-high-energy-physics-amsterdam-1369836"
+      ],
+      "summary": "Official English posting gives February 15, 2027 at 23:59 CET for the Nikhef-based role.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:09:49.090039+00:00",
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "source-655be499317c",
+      "checkedAt": "2026-12-21T10:09:49.637342+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32304"
+      ],
+      "summary": "TDLI lists December 20 as a priority date and explicitly allows subsequent consideration until filled.",
+      "coverage": "Selected entries only. Continue through the remaining listings and pages on the next review.",
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "actual-http-read-start",
+      "sourceReadAt": "2026-12-21T10:09:49.637342+00:00",
+      "httpStatus": 200
+    },
+    {
+      "sourceId": "source-1ce783ec4168",
+      "checkedAt": "2026-12-21T10:16:43+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33672"
+      ],
+      "summary": "The employer confirms a professorial-level senior researcher call and a March 1, 2027 deadline.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:16:43+00:00"
+    },
+    {
+      "sourceId": "source-0e18784c3b71",
+      "checkedAt": "2026-12-21T10:16:43+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.unc.edu.ar/2026-nov-concursos-famaf"
+      ],
+      "summary": "Confirmed three separate relativity and gravitation calls with distinct linked resolutions.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:16:43+00:00"
+    },
+    {
+      "sourceId": "source-ee1678aaa4b9",
+      "checkedAt": "2026-12-21T10:16:43+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121312"
+      ],
+      "summary": "The JREC-IN call specifies required receipt by March 31, 2027 at 17:00.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:16:43+00:00"
+    },
+    {
+      "sourceId": "source-00ad4ca9db06",
+      "checkedAt": "2026-12-21T10:16:43+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/8aab65e9"
+      ],
+      "summary": "Confirmed the rolling reserve pool after the December 15 initial deadline.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:16:43+00:00"
+    }
+  ],
+  "summary": "December 21 partial review of live listings, central boards, institution rotation, retries and new international sources. Attempts are grouped by occurrence per source. Only explicitly bounded vacancy lists count as complete."
+}

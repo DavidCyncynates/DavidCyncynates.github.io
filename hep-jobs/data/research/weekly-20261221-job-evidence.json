@@ -1,0 +1,373 @@
+[
+  {
+    "jobId": "academia-sinica-iop-faculty-2026",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-437d3811a20b"
+    ],
+    "summary": "The sole advertised submission channel, AJO 32236, explicitly states that new applications are no longer accepted."
+  },
+  {
+    "jobId": "asu-sese-astronomy-2027",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-00ad4ca9db06"
+    ],
+    "summary": "Posted October 26, 2026, with an initial December 15, 2026 application date. Initial deadline. Subsequent applications enter the rolling reserve pool and may be reviewed until filled."
+  },
+  {
+    "jobId": "bimsa-theory-33191",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-ebf3564cec1e",
+      "source-59410b9d6c14"
+    ],
+    "summary": "BIMSA posted its 2027 Assistant Professor call on October 21, 2026. No application cutoff stated. The AJO display expiration is not an application deadline."
+  },
+  {
+    "jobId": "bimsa-theory-33192",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-f6671273628b",
+      "source-59410b9d6c14"
+    ],
+    "summary": "BIMSA posted its 2027 Associate Professor call on October 21, 2026. No application cutoff stated. The AJO display expiration is not an application deadline."
+  },
+  {
+    "jobId": "bimsa-theory-33194",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-7460f0c0b8fe",
+      "source-59410b9d6c14"
+    ],
+    "summary": "BIMSA posted its 2027 Professor call on October 21, 2026. Review begins immediately and continues until filled."
+  },
+  {
+    "jobId": "wuppertal-gsi-qcd-p26016",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-2b8f5aee4832",
+      "source-a3f1d7ec848e"
+    ],
+    "summary": "P26016 opened December 2, 2026 and closes February 1, 2027. Employer closing date. Academic Positions specifies 23:59 CET."
+  },
+  {
+    "jobId": "cnrs-2027-0401",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-c1de9758a2a8",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 04/01 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0402",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-a0e54f923382",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 04/02 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0403",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-9b27e5e588cd",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 04/03 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0404",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-db8362900b8d",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 04/04 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0405",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-aeb077c7ea5b",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 04/05 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0406",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-0c691cf654a5",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 04/06 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0407",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-a1d3cdf4cbea",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 04/07 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0408",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-c502ce59a4f5",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 04/08 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0501",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-3fa0959a98c4",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 05/01 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0502",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-e6f981013bda",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 05/02 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-0503",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-13eb2fa65310",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 05/03 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-1901",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-dee950f0e335",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 19/01 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "cnrs-2027-1902",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-75274d9be3a1",
+      "source-d5a626945be6",
+      "source-4aa8131e974a"
+    ],
+    "summary": "CNRS external competition 19/02 accepts applications from December 14, 2026 through January 14, 2027. National competition registration closes at 13:00 Paris time. Multiple eligible host institutions. Retained for review without a guessed location."
+  },
+  {
+    "jobId": "central-michigan-astronomy-f1070",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-0632384e366d",
+      "source-54d855791242"
+    ],
+    "summary": "F-1070 opened October 22, 2026 with full consideration by January 4, 2027. Full consideration date. Applications remain open until filled."
+  },
+  {
+    "jobId": "grinnell-visiting-physics-2027",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-dbe71983fb4c"
+    ],
+    "summary": "Employer advertisement published December 15, 2026 for a February 2027 consideration date. Materials should arrive before February 1 for full consideration. No hard cutoff stated."
+  },
+  {
+    "jobId": "msu-itmp-senior-33672",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-1ce783ec4168"
+    ],
+    "summary": "AJO 33672 was posted December 14, 2026 with a March 1, 2027 deadline. AJO displays a submission deadline without a time zone."
+  },
+  {
+    "jobId": "nagoya-particle-hadron-d126121312",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-ee1678aaa4b9",
+      "source-f7c8e23feeed"
+    ],
+    "summary": "The employer opened applications December 17, 2026 and closes them March 31, 2027. Receipt required by 17:00. The advertisement does not specify the time zone."
+  },
+  {
+    "jobId": "rikkyo-experiment-d126070501",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-baeb8de4d8b2"
+    ],
+    "summary": "Applications ran from July 9 to October 25, 2026 for the April 2027 intake. Application deadline. No exact time or time zone specified."
+  },
+  {
+    "jobId": "rikkyo-theory-d126121133",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-f77ec2296ea4",
+      "source-d022396acee4"
+    ],
+    "summary": "The application period runs from December 15, 2026 to January 6, 2027. Applications must arrive by January 6. No exact time or zone stated."
+  },
+  {
+    "jobId": "south-dakota-mines-f01995p",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-5b0d203cbfc3"
+    ],
+    "summary": "F01995P was posted December 14, 2026 with a January 2027 review. First consideration and review begin on this date. Applications remain open until filled."
+  },
+  {
+    "jobId": "uaeu-experimental-hep-5132",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-32228f8996d9",
+      "source-72728183da30"
+    ],
+    "summary": "Advertised November 17, 2026. The university lists May 31, 2027 as the closing date. The university asks applicants to apply before its listed closing date of May 31. No hour or zone specified."
+  },
+  {
+    "jobId": "unc-famaf-gravity-109-02-2026",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-6d7741c298fb",
+      "source-0e18784c3b71"
+    ],
+    "summary": "FaMAF opened competition 109/02 on November 26, 2026 for submissions through December 21, 2026. Receipt through 23:59 inclusive. No time zone is stated."
+  },
+  {
+    "jobId": "unc-famaf-gravity-109-08-2026",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-64c0fe9caea0",
+      "source-0e18784c3b71"
+    ],
+    "summary": "FaMAF opened competition 109/08 on November 26, 2026 for submissions through December 21, 2026. Receipt through 23:59 inclusive. No time zone is stated."
+  },
+  {
+    "jobId": "unc-famaf-gravity-111-02-2026",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-69be90aba35b",
+      "source-0e18784c3b71"
+    ],
+    "summary": "FaMAF opened competition 111/02 on November 26, 2026 for submissions through December 21, 2026. Receipt through 23:59 inclusive. No time zone is stated."
+  },
+  {
+    "jobId": "uchile-fis01-2026",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-0c7738d8a9b3",
+      "source-16b348f5366a"
+    ],
+    "summary": "The university announced FIS01/2026 on November 25, 2026 with applications due January 11, 2027. Late applications are excluded. No time or zone stated."
+  },
+  {
+    "jobId": "unicamp-ifgw-41713-2026",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-77ef7589eef4",
+      "source-b42db89cbca3"
+    ],
+    "summary": "IFGW published competition 08-P-41713/2026 on December 18, 2026. Applications open December 23 at noon Brasília time. Registration closes at noon Brasília time under the official call."
+  },
+  {
+    "jobId": "unicamp-ifgw-41579-2026",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-77ef7589eef4",
+      "source-26f3ef21af7b"
+    ],
+    "summary": "IFGW published competition 08-P-41579/2026 on December 18, 2026. Applications open December 23 at noon Brasília time. Registration closes at noon Brasília time under the official call."
+  },
+  {
+    "jobId": "barcelona-iccub-icrea-eoi-2027",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-5cbc7c4c19fd"
+    ],
+    "summary": "The ICCUB advertisement gives 23:59 for full consideration without stating a time zone."
+  },
+  {
+    "jobId": "barcelona-iccub-senior-experimental-gravitational-waves-2027",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-8678d2cb76cd"
+    ],
+    "summary": "The ICCUB advertisement gives 23:59 for full consideration without stating a time zone."
+  },
+  {
+    "jobId": "cambridge-ioa-lg51786",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-04fc828bc490"
+    ],
+    "summary": "Cambridge posted LG51786 on December 18, 2026 and closes applications on January 29, 2027. Application deadline in GMT. References requested by the same date."
+  },
+  {
+    "jobId": "florida-astronomical-instrumentation-2027",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-67914975f6c3"
+    ],
+    "summary": "The university’s revised advertisement for 541742 explicitly moves the review start to January 15, 2027 and keeps the search open until filled."
+  },
+  {
+    "jobId": "uga-computational-astrophysics-f2873p",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-a0265ae196cd",
+      "source-f194efc76b45"
+    ],
+    "summary": "F2873P was posted November 2, 2026 with a December 31, 2026 priority date. Full consideration by December 31. The search remains open until filled."
+  },
+  {
+    "jobId": "oklahoma-physics-instructor-197383",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-7d5f722047fe",
+      "source-63c1ad45e132"
+    ],
+    "summary": "The department opened this renewable teaching search on December 16, 2026. Both notices cite Interfolio 197383. Department screening date. The AAS posting gives a later review date. Neither is a hard close."
+  },
+  {
+    "jobId": "vu-amsterdam-ai-hep-1369836",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-76f5bfa3a595",
+      "source-24760153663a"
+    ],
+    "summary": "VU posted vacancy 1369836 on December 15, 2026 for applications by February 15, 2027. Closing time stated by VU in CET."
+  },
+  {
+    "jobId": "epfl-computing-physics-65863687",
+    "checkedOn": "2026-12-21",
+    "sourceIds": [
+      "source-b3a656bcb4f1"
+    ],
+    "summary": "EPFL lists December 15, 2026 as the application deadline for 65863687. Application deadline. No exact time or time zone specified."
+  }
+]

@@ -91,7 +91,7 @@
     "cycle": "2026-2027",
     "kind": "formal-vacancy",
     "verification": "verified",
-    "checkedOn": "2026-10-28",
+    "checkedOn": "2026-12-21",
     "discovery": "institution-directory-scan",
     "title": "Assistant Professor for Astronomical Instrumentation",
     "rank": [
@@ -103,7 +103,7 @@
       "astrophysics"
     ],
     "scope": "adjacent",
-    "cycleEvidence": "Employer advertisement posted October 19, 2026 specifies an August 16, 2027 start.",
+    "cycleEvidence": "Employer advertisement posted October 19, 2026 specifies an August 16, 2027 start. The revised review date is January 15, 2027.",
     "startDate": "2027-08-16",
     "deadlines": [
       {
@@ -112,7 +112,16 @@
         "timezone": null,
         "kind": "review-start",
         "sourceUrl": "https://explore.jobs.ufl.edu/en-us/job/541742/assistant-professor-for-astronomical-instrumentation",
-        "description": "Application review begins December 11, 2026 and continues until the position is filled."
+        "description": "Superseded review date. The updated University of Florida advertisement now specifies January 15, 2027.",
+        "active": false
+      },
+      {
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "kind": "review-start",
+        "sourceUrl": "https://explore.jobs.ufl.edu/en-us/job/541742/assistant-professor-for-astronomical-instrumentation",
+        "description": "Review of complete applications begins. The search continues until filled."
       }
     ],
     "openUntilFilled": true,
@@ -124,7 +133,7 @@
     "notes": [
       "Nine-month faculty appointment; no hard application closing date stated."
     ],
-    "verificationBasis": "Read current employer advertisement, including appointment, cycle, and deadline wording; source checks accompany this record."
+    "verificationBasis": "The university’s revised advertisement for 541742 explicitly moves the review start to January 15, 2027 and keeps the search open until filled."
   },
   {
     "id": "florida-instrument-science-541567",

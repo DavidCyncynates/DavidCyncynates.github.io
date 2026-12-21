@@ -9417,5 +9417,2095 @@
     "cadenceDays": 7,
     "checkState": "source-discovered",
     "notes": "Registered from an attempted employer advertisement; access failure retained in the weekly report."
+  },
+  {
+    "id": "source-627a6a4b0b80",
+    "url": "https://academicjobsonline.org/ajo?joblst-------40-d",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-836938a90ec9",
+    "url": "https://alice-collaboration.web.cern.ch/research-professor-positions-cnrs-france/",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a29a6dd90f61",
+    "url": "https://section04.in2p3.fr/2026/12/14/descriptions-des-postes-concours-2027/",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-2ab926e4c4f6",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243809",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-536501849d4c",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+    "kind": "recruitment",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-b3a656bcb4f1",
+    "url": "https://www.epfl.ch/about/working/joint-faculty-position-in-computer-sciences-and-physics/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "epfl"
+    ],
+    "countryCodes": [
+      "CH"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-c1de9758a2a8",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=9",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a0e54f923382",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=10",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-9b27e5e588cd",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=11",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-db8362900b8d",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=12",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-aeb077c7ea5b",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=13",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-0c691cf654a5",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=14",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a1d3cdf4cbea",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=15",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-c502ce59a4f5",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=16",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-3fa0959a98c4",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=17",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-e6f981013bda",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=18",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-13eb2fa65310",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=19",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-dee950f0e335",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=51",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-75274d9be3a1",
+    "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=52",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-b5f5f1725ceb",
+    "url": "https://apply.interfolio.com/197383",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-5b0d203cbfc3",
+    "url": "https://yourfuture.sdbor.edu/postings/50874",
+    "kind": "advertisement",
+    "institutionIds": [
+      "south-dakota-mines"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-76f5bfa3a595",
+    "url": "https://workingat.vu.nl/vacancies/assistant-professor-in-artificial-intelligence-for-high-energy-physics-amsterdam-1369836",
+    "kind": "advertisement",
+    "institutionIds": [
+      "vu-amsterdam"
+    ],
+    "countryCodes": [
+      "NL"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-24760153663a",
+    "url": "https://werkenbij.vu.nl/vacatures/assistant-professor-in-artificial-intelligence-for-high-energy-physics-amsterdam-1369836",
+    "kind": "advertisement",
+    "institutionIds": [
+      "vu-amsterdam"
+    ],
+    "countryCodes": [
+      "NL"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-01f58548bf76",
+    "url": "https://inspirehep.net/jobs/3242593",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-10ce870692ab",
+    "url": "https://jobs.uaeu.ac.ae/",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-32228f8996d9",
+    "url": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5132",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uaeu-al-ain"
+    ],
+    "countryCodes": [
+      "AE"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-72728183da30",
+    "url": "https://sciences.academickeys.com/seeker_job_display.php?dothis=pdf&job%5BIDX%5D=282999",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uaeu-al-ain"
+    ],
+    "countryCodes": [
+      "AE"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-ca9c501f7f5d",
+    "url": "https://mapcarta.com/N2853595058",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-5d14c2b3e983",
+    "url": "https://www.atlas.cern/index.php/Job-Posting/assistant-professor-experimental-high-energy-physics-atlas-focus-tile-calorimeter",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-49a3ce007ae7",
+    "url": "https://en.wikipedia.org/wiki/Nikhef",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-e43ad6483abe",
+    "url": "https://www.peeringdb.com/org/31",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-953cd675f58e",
+    "url": "https://www.nature.com/articles/s41598-025-10324-3",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-9b66b5e92ad3",
+    "url": "https://uaeu.ac.ae/en/cos/departments/physics.shtml",
+    "kind": "department",
+    "institutionIds": [
+      "uaeu-al-ain"
+    ],
+    "countryCodes": [
+      "AE"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-7c12e9e5ed29",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12254252/",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-8eba23d4e609",
+    "url": "https://www.madena.ae/services/united-arab-emirates-university-al-ain-campus",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-9b582606b353",
+    "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates_University",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-1c1aeb167fa6",
+    "url": "https://yourfuture.sdbor.edu/postings/50662",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-1ce783ec4168",
+    "url": "https://academicjobsonline.org/ajo/jobs/33672",
+    "kind": "advertisement",
+    "institutionIds": [
+      "msu-itmp"
+    ],
+    "countryCodes": [
+      "RU"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-970b9787ef60",
+    "url": "https://itmp.msu.ru/en/calls/",
+    "kind": "recruitment",
+    "institutionIds": [
+      "msu-itmp"
+    ],
+    "countryCodes": [
+      "RU"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-79b38b618980",
+    "url": "https://carnegieclassifications.acenet.edu/institutions/?inst=&stabbr%5B%5D=SD",
+    "kind": "classification",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-abc50eb08461",
+    "url": "https://en.wikipedia.org/wiki/South_Dakota_School_of_Mines_and_Technology",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-73c08a31b3db",
+    "url": "https://en.wikipedia.org/wiki/Moscow_State_University",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-43868121fafd",
+    "url": "https://carnegieclassifications.acenet.edu/institution/south-dakota-school-of-mines-and-technology/",
+    "kind": "classification",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-2e43f4ec9c57",
+    "url": "https://itmp.msu.ru/en/contacts",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-404d3c38bd10",
+    "url": "https://carnegieclassifications.acenet.edu/institutions/page/6/?inst=&research2025%5B0%5D=3",
+    "kind": "classification",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-d75c10b4de90",
+    "url": "https://nces.ed.gov/ipeds/institution-profile/219347",
+    "kind": "classification",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-2b8f5aee4832",
+    "url": "https://stellenausschreibungen.uni-wuppertal.de/qisserver/rds?P_anzahl=100&P_start=&asi=&comingfromselection=y&menuid=&moduleParameter=bwmSearchResult&next=DetailView.vm&nextdir=sva%2Fbwmsas&sas.sas_serial=6356&sqlmode=update&state=change&subdir=sva%2Fbwm&subitem=svabwmstellenuebersicht&termdisplayonly=y&topitem=qissvaCareer&type=2&view=1",
+    "kind": "advertisement",
+    "institutionIds": [
+      "wuppertal-gsi"
+    ],
+    "countryCodes": [
+      "DE"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-772d0a835db6",
+    "url": "https://production.academicpositions.com/ad/bergische-universitat-wuppertal/2026/joint-tenure-track-professorship-w-2-tenure-w-3/256303?locale=nl",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-73228090d18e",
+    "url": "https://en.wikipedia.org/wiki/University_of_Wuppertal",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-6a97f9238039",
+    "url": "https://stellenausschreibungen.uni-wuppertal.de/",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a3f1d7ec848e",
+    "url": "https://academicpositions.com/ad/bergische-universitat-wuppertal/2026/joint-tenure-track-professorship-w-2-tenure-w-3/256303",
+    "kind": "advertisement",
+    "institutionIds": [
+      "wuppertal-gsi"
+    ],
+    "countryCodes": [
+      "DE"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-057c1463d684",
+    "url": "https://www.atlas.cern/sites/default/files/2026-09/2026%20Nuclear_Experiment_Advertisement%20FINAL.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-d409325ca5fb",
+    "url": "https://www.atlas.cern/index.php/Job-Posting/assistant-professor-8",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-1d5b2faa8745",
+    "url": "https://euraxess.ec.europa.eu/jobs/487494",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-f77ec2296ea4",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121133",
+    "kind": "advertisement",
+    "institutionIds": [
+      "rikkyo-tokyo"
+    ],
+    "countryCodes": [
+      "JP"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-6d31be9cef30",
+    "url": "https://www2.rikkyo.ac.jp/grp/itp/jp/jp_intro_particle2.html",
+    "kind": "group",
+    "institutionIds": [
+      "rikkyo-tokyo"
+    ],
+    "countryCodes": [
+      "JP"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-d022396acee4",
+    "url": "https://www.rikkyo.ac.jp/recruitment/faculty.html",
+    "kind": "recruitment",
+    "institutionIds": [
+      "rikkyo-tokyo"
+    ],
+    "countryCodes": [
+      "JP"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-77ef7589eef4",
+    "url": "https://portal.ifi.unicamp.br/a-instituicao/noticias/32-noticias-concursos/3664-abertura-de-editais-para-concurso-publico-professor-doutor-inscricoes-das-12h-do-dia-23-12-2026-as12h-do-dia-26-01-2027-1797614359",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unicamp-ifgw"
+    ],
+    "countryCodes": [
+      "BR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-1a241799ce78",
+    "url": "https://fisica.izt.uam.mx/proceso-de-busqueda/",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-0e18784c3b71",
+    "url": "https://www.unc.edu.ar/2026-nov-concursos-famaf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unc-famaf-cordoba"
+    ],
+    "countryCodes": [
+      "AR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-374ebf5ff961",
+    "url": "https://www.ucn.cl/content/uploads/2026/12/Llamado_Concurso_IAUCN_2026_EN_Dic_2026_FINAL_Acta-011-2026.pdf#page=1",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-0c7738d8a9b3",
+    "url": "https://uchile.cl/noticias/247752/concurso-academico-para-los-deptos-de-biologia-fisica-y-quimica",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uchile-ciencias"
+    ],
+    "countryCodes": [
+      "CL"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-41dedd162f14",
+    "url": "https://mapcarta.com/34077736",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-0df487d6b41f",
+    "url": "https://www.navitime.co.jp/poi?spot=02022-1152524",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-21ae2291dab7",
+    "url": "https://www.doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-08-p-41713-2026-de-17-de-dezembro-de-2026-20261217134322762366670",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a972dd7c58d2",
+    "url": "https://portal.ifi.unicamp.br/a-instituicao/como-chegar",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-16b348f5366a",
+    "url": "https://uchile.cl/dam/jcr:d801a671-a0d6-410c-9c9d-36b9fb2e14ef/Res.%20N%C2%B0934%20-%20Bases%20Concurso%20Docente%20FIS01-2026.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uchile-ciencias"
+    ],
+    "countryCodes": [
+      "CL"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-fb96bea75ff1",
+    "url": "https://commons.wikimedia.org/wiki/Category:Instituto_de_F%C3%ADsica_Gleb_Wataghin",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-60d81ff5bbc5",
+    "url": "https://www.wikidata.org/wiki/Q10302851",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-69be90aba35b",
+    "url": "https://www.famaf.unc.edu.ar/documents/6319/Resoluci%C3%B3n_Decanal_71826.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unc-famaf-cordoba"
+    ],
+    "countryCodes": [
+      "AR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-6d7741c298fb",
+    "url": "https://www.famaf.unc.edu.ar/documents/6315/Resoluci%C3%B3n_Decanal_71926.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unc-famaf-cordoba"
+    ],
+    "countryCodes": [
+      "AR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-64c0fe9caea0",
+    "url": "https://www.famaf.unc.edu.ar/documents/6316/Resoluci%C3%B3n_Decanal_72026.pdf",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unc-famaf-cordoba"
+    ],
+    "countryCodes": [
+      "AR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-6b24ea4c7381",
+    "url": "https://mapcarta.com/es/W34177614",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-befe0214aef8",
+    "url": "https://inscricoes.unicamp.br/concurso/129",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-50e43def602b",
+    "url": "https://inscricoes.unicamp.br/concurso/128",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-ad996bd623d9",
+    "url": "https://drive.google.com/file/d/1908CWx_OGVojdD2TOIftQw3njG1Fp3T7/view?usp=sharing",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-f12873fbccd2",
+    "url": "https://drive.google.com/file/d/1zyeHqJGCmtDhb4mbm81snaUxQ0HDteYz/view?usp=sharing",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-054d716c8de0",
+    "url": "https://www.sg.unicamp.br/concursos/?processo=&status=abertos&titulo=concursos-para-professor-doutor&unidade=instituto-de-fisica-gleb-wataghin",
+    "kind": "recruitment",
+    "institutionIds": [
+      "unicamp-ifgw"
+    ],
+    "countryCodes": [
+      "BR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-7d820d02b094",
+    "url": "https://www.doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-08-p-41579-2026-de-17-de-dezembro-de-2026-20261217134322762366631",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-70b0a2245693",
+    "url": "https://dfc.uchile.cl/inicio/somos/",
+    "kind": "department",
+    "institutionIds": [
+      "uchile-ciencias"
+    ],
+    "countryCodes": [
+      "CL"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-48f952da8083",
+    "url": "https://ciencias.uchile.cl/facultad/la-facultad/infraestructura",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-2635bbe6da61",
+    "url": "https://mapcarta.com/W23591942",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-460ce82e6403",
+    "url": "https://www.sg.unicamp.br/concursos/?processo=&status=abertos&titulo=concursos-para-professor-doutor&unidade=instituto-de-filosofia-e-ciencias-humanas",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-ee1678aaa4b9",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121312",
+    "kind": "advertisement",
+    "institutionIds": [
+      "nagoya-physics"
+    ],
+    "countryCodes": [
+      "JP"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-baeb8de4d8b2",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070501",
+    "kind": "advertisement",
+    "institutionIds": [
+      "rikkyo-tokyo"
+    ],
+    "countryCodes": [
+      "JP"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-f1d9c2318ee3",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126110906",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-f7c8e23feeed",
+    "url": "https://www.phys.nagoya-u.ac.jp/scholar/",
+    "kind": "recruitment",
+    "institutionIds": [
+      "nagoya-physics"
+    ],
+    "countryCodes": [
+      "JP"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-2b87676aec04",
+    "url": "https://www.wikidata.org/wiki/Q1191132",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-3781c6c5bcb7",
+    "url": "https://en.nagoya-u.ac.jp/campus/maps/",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-10e04ba8cfca",
+    "url": "https://www.kek.jp/ja/career/classification/researcher",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-951b3b082335",
+    "url": "https://www.nao.ac.jp/en/careers/jobs.html",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-13b0750d48dd",
+    "url": "https://www.phys.nagoya-u.ac.jp/en/about/access.html",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-41e0c37e09ec",
+    "url": "https://www.hepl.phys.nagoya-u.ac.jp/en/access/",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-da172ae10057",
+    "url": "https://www.u.phys.nagoya-u.ac.jp/uxge/access/access.html",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a0b2b7ae7e0a",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126110068",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-64619982681e",
+    "url": "https://www.sg.unicamp.br/concursos/",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-26f3ef21af7b",
+    "url": "https://drive.google.com/uc?export=download&id=1908CWx_OGVojdD2TOIftQw3njG1Fp3T7",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unicamp-ifgw"
+    ],
+    "countryCodes": [
+      "BR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-b42db89cbca3",
+    "url": "https://drive.google.com/uc?export=download&id=1zyeHqJGCmtDhb4mbm81snaUxQ0HDteYz",
+    "kind": "advertisement",
+    "institutionIds": [
+      "unicamp-ifgw"
+    ],
+    "countryCodes": [
+      "BR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-04fc828bc490",
+    "url": "https://www.cam.ac.uk/jobs/university-assistant-professorassociate-professor-lg51786",
+    "kind": "advertisement",
+    "institutionIds": [
+      "cambridge-ioa"
+    ],
+    "countryCodes": [
+      "GB"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-5efa31bccc9f",
+    "url": "https://aas.org/jobregister/ad/227505ea",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-ebf3564cec1e",
+    "url": "https://academicjobsonline.org/ajo/jobs/33191",
+    "kind": "advertisement",
+    "institutionIds": [
+      "bimsa-beijing"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-d11030bf28cd",
+    "url": "https://www.gssi.it/communication/announcements/item/download/4700_f29aa01106d461fa49508fbea4448b33#page=1",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-f194efc76b45",
+    "url": "https://aas.org/jobregister/ad/31ecfbb2",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-georgia-athens"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a0aeb999f180",
+    "url": "https://www.bimsa.cn/about",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a0265ae196cd",
+    "url": "https://www.ugajobsearch.com/postings/510600",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-georgia-athens"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-9ef9a62ce5a4",
+    "url": "https://www.geonames.org/4180386",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-29c4e81d103f",
+    "url": "https://carnegieclassifications.acenet.edu/institutions/page/5/?inst&stabbr%5B0%5D=GA",
+    "kind": "classification",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-6ac2e030ae38",
+    "url": "https://carnegieclassifications.acenet.edu/institution/university-of-georgia/",
+    "kind": "classification",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-7709e4caf97a",
+    "url": "https://www.geonames.org/2653941/cambridge.html",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-d2a4cd2874cd",
+    "url": "https://www.ast.cam.ac.uk/about/contact-us",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-0971cd46cd82",
+    "url": "https://www.geonames.org/1807301/huairou.html",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-d1771b98054d",
+    "url": "https://academicjobsonline.org/ajo/jobs/33508",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-e63b44a2f7b3",
+    "url": "https://euraxess.ec.europa.eu/jobs/475462",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-fc0a3b1913c6",
+    "url": "https://academicjobsonline.org/ajo/jobs/33535",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-7a00c1c95bf0",
+    "url": "https://academicjobsonline.org/ajo/jobs/33657",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a87a711bc5c2",
+    "url": "https://academicjobsonline.org/ajo/Theor_Phys_",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-54d855791242",
+    "url": "https://aas.org/jobregister/ad/4706b5ad",
+    "kind": "advertisement",
+    "institutionIds": [
+      "central-michigan"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-00ad4ca9db06",
+    "url": "https://aas.org/jobregister/ad/8aab65e9",
+    "kind": "advertisement",
+    "institutionIds": [
+      "asu-tempe"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-dbe71983fb4c",
+    "url": "https://aas.org/jobregister/ad/c8194620",
+    "kind": "advertisement",
+    "institutionIds": [
+      "grinnell-college"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-7460f0c0b8fe",
+    "url": "https://academicjobsonline.org/ajo/jobs/33194",
+    "kind": "advertisement",
+    "institutionIds": [
+      "bimsa-beijing"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-b657ccd21c29",
+    "url": "https://academicjobsonline.org/ajo/jobs/32612",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-b2a6125e667e",
+    "url": "https://academicjobsonline.org/ajo/jobs/33547",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-0632384e366d",
+    "url": "https://www.jobs.cmich.edu/postings/45656",
+    "kind": "advertisement",
+    "institutionIds": [
+      "central-michigan"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-e2a7059479d2",
+    "url": "https://download.geonames.org/export/dump/cities1000.zip",
+    "kind": "location",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-dcd9c6e34696",
+    "url": "https://academicjobsonline.org/ajo/Beijing%20Institute%20of%20Mathematical%20Sciences%20and%20Applications",
+    "kind": "recruitment",
+    "institutionIds": [
+      "bimsa-beijing"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-59410b9d6c14",
+    "url": "https://www.bimsa.cn/join/join_faculty.html",
+    "kind": "recruitment",
+    "institutionIds": [
+      "bimsa-beijing"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-f6671273628b",
+    "url": "https://academicjobsonline.org/ajo/jobs/33192",
+    "kind": "advertisement",
+    "institutionIds": [
+      "bimsa-beijing"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-63c1ad45e132",
+    "url": "https://aas.org/jobregister/ad/99413277",
+    "kind": "advertisement",
+    "institutionIds": [
+      "oklahoma"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-a20d9fed4014",
+    "url": "https://www.cnrs.fr/fr/actualite/le-cnrs-recrute-ses-chercheurs-et-chercheuses",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-5fd10ce73d10",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243809?trk=public_post_comment-text",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-d5a626945be6",
+    "url": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+    "kind": "recruitment",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-dcc22f74552f",
+    "url": "https://carrieres.cnrs.fr/wp-content/uploads/2026/12/Guide-du-candidat-concours-chercheurs-2027-MAJ-13122026-AD.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
+  },
+  {
+    "id": "source-4aa8131e974a",
+    "url": "https://www.sfl.cnrs.fr/fr/recrutement-cr",
+    "kind": "recruitment",
+    "institutionIds": [
+      "cnrs-multihost"
+    ],
+    "countryCodes": [
+      "FR"
+    ],
+    "discoveredOn": "2026-12-21",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
+    ]
   }
 ]

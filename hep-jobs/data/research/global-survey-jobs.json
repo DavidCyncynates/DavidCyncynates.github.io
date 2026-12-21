@@ -1041,7 +1041,7 @@
     "cycle": "2026-2027",
     "kind": "expression-of-interest",
     "verification": "verified",
-    "checkedOn": "2026-10-28",
+    "checkedOn": "2026-12-21",
     "discovery": "targeted-primary-source-expansion",
     "id": "barcelona-iccub-icrea-eoi-2027",
     "institutionId": "university-barcelona",
@@ -1064,10 +1064,10 @@
     "deadlines": [
       {
         "date": "2026-11-01",
-        "time": null,
+        "time": "23:59",
         "timezone": null,
         "kind": "priority",
-        "sourceUrl": "https://inspirehep.net/api/jobs/3210713",
+        "sourceUrl": "https://icc.ub.edu/node/1715527",
         "description": "Expressions of interest received by November 1 receive full consideration for ICCUB endorsement.",
         "stage": "host-eoi"
       }
@@ -1082,9 +1082,9 @@
     "notes": [
       "Host endorsement requires support from a permanent ICCUB researcher.",
       "No national ICREA application deadline is asserted here.",
-      "ICCUB direct page timed out; the same employer call was also readable on the European Astronomical Society jobs board."
+      "ICCUB advises applicants who had no invitation by December 1, 2026 to consider their endorsement request unsuccessful."
     ],
-    "verificationBasis": "Fresh public INSPIRE record containing employer-submitted advertisement; official source corroboration and retrieval gaps are recorded separately.",
+    "verificationBasis": "The ICCUB advertisement gives 23:59 for full consideration without stating a time zone.",
     "institutionSources": []
   },
   {
@@ -2124,18 +2124,20 @@
     ],
     "openUntilFilled": true,
     "verification": "verified",
-    "checkedOn": "2026-10-28",
+    "checkedOn": "2026-12-21",
     "sourceUrls": [
       "https://academicjobsonline.org/ajo/jobs/32236"
     ],
     "summary": "All-ranks tenure-track search includes collider, astroparticle, cosmology and gravitational physics alongside other physics fields.",
     "notes": [
       "Consolidates the broad and HEP-theory INSPIRE advertisements that link to this same AJO call.",
-      "Do not interpret the passed priority date or INSPIRE closed flag as proof that this employer call has closed."
+      "The original priority date allowed later consideration. The application portal now explicitly declines new submissions. This does not establish whether appointments have been made."
     ],
     "discovery": "institution-board",
-    "verificationBasis": "Current employer advertisement read directly or via employer-submitted INSPIRE record; deadline semantics checked against advertisement text.",
-    "institutionSources": []
+    "verificationBasis": "The sole advertised submission channel, AJO 32236, explicitly states that new applications are no longer accepted.",
+    "institutionSources": [],
+    "explicitClosed": true,
+    "closureSourceUrl": "https://academicjobsonline.org/ajo/jobs/32236"
   },
   {
     "id": "shinshu-cosmic-ray-hep-2027",

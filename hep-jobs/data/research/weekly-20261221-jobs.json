@@ -1,0 +1,1801 @@
+[
+  {
+    "id": "vu-amsterdam-ai-hep-1369836",
+    "institutionId": "vu-amsterdam",
+    "institutionName": "Vrije Universiteit Amsterdam",
+    "countryCode": "NL",
+    "city": "Amsterdam",
+    "title": "Assistant Professor in Artificial Intelligence for High-Energy Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "artificial intelligence",
+      "experimental particle physics",
+      "theoretical particle physics",
+      "detector simulation",
+      "flavour physics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "VU posted vacancy 1369836 on December 15, 2026 for applications by February 15, 2027.",
+    "startDate": "Autumn 2027 by agreement",
+    "deadlines": [
+      {
+        "date": "2027-02-15",
+        "kind": "hard",
+        "description": "Closing time stated by VU in CET.",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "sourceUrl": "https://workingat.vu.nl/vacancies/assistant-professor-in-artificial-intelligence-for-high-energy-physics-amsterdam-1369836"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://workingat.vu.nl/vacancies/assistant-professor-in-artificial-intelligence-for-high-energy-physics-amsterdam-1369836",
+      "https://werkenbij.vu.nl/vacatures/assistant-professor-in-artificial-intelligence-for-high-energy-physics-amsterdam-1369836"
+    ],
+    "summary": "Based at Nikhef, the role connects machine learning with particle theory and experimental flavour physics, including tracking and triggers.",
+    "notes": [
+      "Initial 18-month appointment with a permanent contract following a positive evaluation."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "uaeu-experimental-hep-5132",
+    "institutionId": "uaeu-al-ain",
+    "institutionName": "United Arab Emirates University",
+    "countryCode": "AE",
+    "city": "Al Ain",
+    "title": "Assistant Professor in Experimental High Energy Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "experimental high-energy physics",
+      "ATLAS",
+      "calorimeter instrumentation",
+      "machine learning"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Advertised November 17, 2026. The university lists May 31, 2027 as the closing date.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-05-31",
+        "kind": "hard",
+        "description": "The university asks applicants to apply before its listed closing date of May 31. No hour or zone specified.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5132"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://jobs.uaeu.ac.ae/Postings/PostingDetails/5132",
+      "https://sciences.academickeys.com/seeker_job_display.php?dothis=pdf&job%5BIDX%5D=282999"
+    ],
+    "summary": "ATLAS Tile Calorimeter research includes Phase II upgrades and computing or machine learning.",
+    "notes": [
+      "The external listing says open until filled. The university’s closing date controls."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://uaeu.ac.ae/en/cos/departments/physics.shtml",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "south-dakota-mines-f01995p",
+    "institutionId": "south-dakota-mines",
+    "institutionName": "South Dakota School of Mines and Technology",
+    "countryCode": "US",
+    "city": "Rapid City",
+    "title": "Assistant Professor of Physics — Experimental Nuclear or Particle Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "experimental nuclear physics",
+      "neutrinos",
+      "dark matter"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "F01995P was posted December 14, 2026 with a January 2027 review.",
+    "startDate": "August 2027",
+    "deadlines": [
+      {
+        "date": "2027-01-11",
+        "kind": "review-start",
+        "description": "First consideration and review begin on this date. Applications remain open until filled.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://yourfuture.sdbor.edu/postings/50874"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://yourfuture.sdbor.edu/postings/50874"
+    ],
+    "summary": "Tenure-track search in experimental nuclear or particle physics, including opportunities at the Sanford Underground Research Facility.",
+    "notes": [
+      "The university gives January 11 for review. INSPIRE metadata lists January 18."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "msu-itmp-senior-33672",
+    "institutionId": "msu-itmp",
+    "institutionName": "Moscow State University — Institute for Theoretical and Mathematical Physics",
+    "countryCode": "RU",
+    "city": "Moscow",
+    "title": "Senior Researcher in Theoretical and Mathematical Physics",
+    "rank": [
+      "Senior Researcher"
+    ],
+    "fields": [
+      "quantum field theory",
+      "string theory",
+      "gravity",
+      "particle theory",
+      "cosmology"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "AJO 33672 was posted December 14, 2026 with a March 1, 2027 deadline.",
+    "startDate": "Autumn 2027",
+    "deadlines": [
+      {
+        "date": "2027-03-01",
+        "kind": "hard",
+        "description": "AJO displays a submission deadline without a time zone.",
+        "time": "23:59:59",
+        "timezone": null,
+        "sourceUrl": "https://academicjobsonline.org/ajo/jobs/33672"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33672"
+    ],
+    "summary": "Professorial-level research position with graduate teaching and supervision. The initial five-year term may be extended.",
+    "notes": [
+      "The employer describes a professorial-level appointment and INSPIRE lists it as senior, despite the AJO postdoctoral category."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://itmp.msu.ru/en/calls/",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "wuppertal-gsi-qcd-p26016",
+    "institutionId": "wuppertal-gsi",
+    "institutionName": "Bergische Universität Wuppertal and GSI Darmstadt",
+    "countryCode": "DE",
+    "city": "Wuppertal",
+    "title": "Joint W2 Professorship in QCD Matter with Heavy-Ion Reactions",
+    "rank": [
+      "W2 Professor (tenure track to W3)"
+    ],
+    "fields": [
+      "experimental heavy-ion physics",
+      "QCD",
+      "detector instrumentation",
+      "FAIR"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "P26016 opened December 2, 2026 and closes February 1, 2027.",
+    "startDate": "2027-10-01",
+    "deadlines": [
+      {
+        "date": "2027-02-01",
+        "kind": "hard",
+        "description": "Employer closing date. Academic Positions specifies 23:59 CET.",
+        "time": "23:59",
+        "timezone": "Europe/Berlin",
+        "sourceUrl": "https://academicpositions.com/ad/bergische-universitat-wuppertal/2026/joint-tenure-track-professorship-w-2-tenure-w-3/256303"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://stellenausschreibungen.uni-wuppertal.de/qisserver/rds?P_anzahl=100&P_start=&asi=&comingfromselection=y&menuid=&moduleParameter=bwmSearchResult&next=DetailView.vm&nextdir=sva%2Fbwmsas&sas.sas_serial=6356&sqlmode=update&state=change&subdir=sva%2Fbwm&subitem=svabwmstellenuebersicht&termdisplayonly=y&topitem=qissvaCareer&type=2&view=1",
+      "https://academicpositions.com/ad/bergische-universitat-wuppertal/2026/joint-tenure-track-professorship-w-2-tenure-w-3/256303"
+    ],
+    "summary": "Joint professorship with responsibility for the CBM RICH detector and heavy-ion data analysis at FAIR.",
+    "notes": [
+      "One search across two sites, with 40% at Wuppertal and 60% at GSI in Darmstadt. The marker represents the university."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "cambridge-ioa-lg51786",
+    "institutionId": "cambridge-ioa",
+    "institutionName": "University of Cambridge — Institute of Astronomy",
+    "countryCode": "GB",
+    "city": "Cambridge",
+    "title": "University Assistant or Associate Professor in Astronomy",
+    "rank": [
+      "Assistant Professor",
+      "Associate Professor",
+      "Professor"
+    ],
+    "fields": [
+      "cosmology",
+      "high-energy astrophysics",
+      "black holes",
+      "multimessenger astronomy"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Cambridge posted LG51786 on December 18, 2026 and closes applications on January 29, 2027.",
+    "startDate": "October 1, 2027 or later",
+    "deadlines": [
+      {
+        "date": "2027-01-29",
+        "kind": "hard",
+        "description": "Application deadline in GMT. References requested by the same date.",
+        "time": "23:59",
+        "timezone": "Europe/London",
+        "sourceUrl": "https://www.cam.ac.uk/jobs/university-assistant-professorassociate-professor-lg51786"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://www.cam.ac.uk/jobs/university-assistant-professorassociate-professor-lg51786"
+    ],
+    "summary": "Open-field astronomy search including cosmology, black holes and multimessenger astrophysics. Appointment at professor level is also possible.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "uga-computational-astrophysics-f2873p",
+    "institutionId": "university-georgia-athens",
+    "institutionName": "University of Georgia",
+    "countryCode": "US",
+    "city": "Athens",
+    "title": "Assistant or Associate Professor of Computational Astrophysics",
+    "rank": [
+      "Assistant Professor",
+      "Associate Professor"
+    ],
+    "fields": [
+      "computational astrophysics",
+      "cosmology",
+      "compact objects",
+      "gravitational waves"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "F2873P was posted November 2, 2026 with a December 31, 2026 priority date.",
+    "startDate": "2027-08-01",
+    "deadlines": [
+      {
+        "date": "2026-12-31",
+        "kind": "priority",
+        "description": "Full consideration by December 31. The search remains open until filled.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://www.ugajobsearch.com/postings/510600"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://www.ugajobsearch.com/postings/510600",
+      "https://aas.org/jobregister/ad/31ecfbb2"
+    ],
+    "summary": "Tenure-track computational astrophysics appointment including cosmology, compact objects and gravitational waves.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "bimsa-theory-33191",
+    "institutionId": "bimsa-beijing",
+    "institutionName": "Beijing Institute of Mathematical Sciences and Applications",
+    "countryCode": "CN",
+    "city": "Beijing",
+    "title": "Assistant Professor in Theoretical Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "particle theory",
+      "scattering amplitudes",
+      "string theory",
+      "quantum gravity"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "BIMSA posted its 2027 Assistant Professor call on October 21, 2026.",
+    "startDate": null,
+    "deadlines": [],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33191",
+      "https://www.bimsa.cn/join/join_faculty.html"
+    ],
+    "summary": "Tenure-track search in Huairou, Beijing, covering theoretical particle physics, scattering amplitudes, strings and quantum gravity.",
+    "notes": [
+      "No application cutoff stated. The AJO display expiration is not an application deadline."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://academicjobsonline.org/ajo/Beijing%20Institute%20of%20Mathematical%20Sciences%20and%20Applications",
+        "kind": "recruitment",
+        "verified": true
+      },
+      {
+        "url": "https://www.bimsa.cn/join/join_faculty.html",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "bimsa-theory-33192",
+    "institutionId": "bimsa-beijing",
+    "institutionName": "Beijing Institute of Mathematical Sciences and Applications",
+    "countryCode": "CN",
+    "city": "Beijing",
+    "title": "Associate Professor in Theoretical Physics",
+    "rank": [
+      "Associate Professor"
+    ],
+    "fields": [
+      "particle theory",
+      "scattering amplitudes",
+      "string theory",
+      "quantum gravity"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "BIMSA posted its 2027 Associate Professor call on October 21, 2026.",
+    "startDate": null,
+    "deadlines": [],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33192",
+      "https://www.bimsa.cn/join/join_faculty.html"
+    ],
+    "summary": "Tenured or tenure-track search in Huairou, Beijing, covering theoretical particle physics, scattering amplitudes, strings and quantum gravity.",
+    "notes": [
+      "No application cutoff stated. The AJO display expiration is not an application deadline."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://academicjobsonline.org/ajo/Beijing%20Institute%20of%20Mathematical%20Sciences%20and%20Applications",
+        "kind": "recruitment",
+        "verified": true
+      },
+      {
+        "url": "https://www.bimsa.cn/join/join_faculty.html",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "bimsa-theory-33194",
+    "institutionId": "bimsa-beijing",
+    "institutionName": "Beijing Institute of Mathematical Sciences and Applications",
+    "countryCode": "CN",
+    "city": "Beijing",
+    "title": "Professor in Theoretical Physics",
+    "rank": [
+      "Professor"
+    ],
+    "fields": [
+      "particle theory",
+      "scattering amplitudes",
+      "string theory",
+      "quantum gravity"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "BIMSA posted its 2027 Professor call on October 21, 2026.",
+    "startDate": null,
+    "deadlines": [],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33194",
+      "https://www.bimsa.cn/join/join_faculty.html"
+    ],
+    "summary": "Senior search in Huairou, Beijing, covering theoretical particle physics, scattering amplitudes, strings and quantum gravity.",
+    "notes": [
+      "Review begins immediately and continues until filled."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://academicjobsonline.org/ajo/Beijing%20Institute%20of%20Mathematical%20Sciences%20and%20Applications",
+        "kind": "recruitment",
+        "verified": true
+      },
+      {
+        "url": "https://www.bimsa.cn/join/join_faculty.html",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "central-michigan-astronomy-f1070",
+    "institutionId": "central-michigan",
+    "institutionName": "Central Michigan University",
+    "countryCode": "US",
+    "city": "Mount Pleasant",
+    "title": "Assistant Professor of Astronomy and Astrophysics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "astronomy",
+      "theoretical astrophysics",
+      "computational astrophysics"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "F-1070 opened October 22, 2026 with full consideration by January 4, 2027.",
+    "startDate": "2027-08-23",
+    "deadlines": [
+      {
+        "date": "2027-01-04",
+        "kind": "priority",
+        "description": "Full consideration date. Applications remain open until filled.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://www.jobs.cmich.edu/postings/45656"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://www.jobs.cmich.edu/postings/45656",
+      "https://aas.org/jobregister/ad/4706b5ad"
+    ],
+    "summary": "Tenure-track position in theoretical, computational or observational astronomy with physics and astronomy teaching.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "asu-sese-astronomy-2027",
+    "institutionId": "asu-tempe",
+    "institutionName": "Arizona State University",
+    "countryCode": "US",
+    "city": "Tempe",
+    "title": "Assistant or Associate Professor of Astronomy",
+    "rank": [
+      "Assistant Professor",
+      "Associate Professor"
+    ],
+    "fields": [
+      "astronomy",
+      "theoretical astrophysics",
+      "instrumentation"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Posted October 26, 2026, with an initial December 15, 2026 application date.",
+    "startDate": "August 2027",
+    "deadlines": [
+      {
+        "date": "2026-12-15",
+        "kind": "priority",
+        "description": "Initial deadline. Subsequent applications enter the rolling reserve pool and may be reviewed until filled.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://aas.org/jobregister/ad/8aab65e9"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/8aab65e9"
+    ],
+    "summary": "Tenure-track search open to all areas of astronomy, with particular interest in instrumentation.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "grinnell-visiting-physics-2027",
+    "institutionId": "grinnell-college",
+    "institutionName": "Grinnell College",
+    "countryCode": "US",
+    "city": "Grinnell",
+    "title": "Visiting Faculty in Physics",
+    "rank": [
+      "Assistant Professor",
+      "Instructor",
+      "Associate Professor"
+    ],
+    "fields": [
+      "broad physics",
+      "astronomy",
+      "physics education"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer advertisement published December 15, 2026 for a February 2027 consideration date.",
+    "startDate": "Fall 2027",
+    "deadlines": [
+      {
+        "date": "2027-02-01",
+        "kind": "priority",
+        "description": "Materials should arrive before February 1 for full consideration. No hard cutoff stated.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://aas.org/jobregister/ad/c8194620"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/c8194620"
+    ],
+    "summary": "One search for three one- or two-year appointments teaching undergraduate physics courses and labs.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "oklahoma-physics-instructor-197383",
+    "institutionId": "oklahoma",
+    "institutionName": "University of Oklahoma",
+    "countryCode": "US",
+    "city": "Norman",
+    "title": "Instructor or Lecturer of Physics and Astronomy",
+    "rank": [
+      "Instructor",
+      "Lecturer"
+    ],
+    "fields": [
+      "broad physics",
+      "astronomy",
+      "physics education"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The department opened this renewable teaching search on December 16, 2026. Both notices cite Interfolio 197383.",
+    "startDate": "August 2027",
+    "deadlines": [
+      {
+        "date": "2027-01-02",
+        "kind": "review-start",
+        "description": "Department screening date. The AAS posting gives a later review date. Neither is a hard close.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://www.ou.edu/cas/physics-astronomy/job-opportunities"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://www.ou.edu/cas/physics-astronomy/job-opportunities",
+      "https://aas.org/jobregister/ad/99413277"
+    ],
+    "summary": "Renewable teaching appointment covering introductory physics and astronomy at the Norman campus.",
+    "notes": [
+      "The department says screening begins January 2, 2027 and the AAS notice says January 16, 2027. The earlier date is shown to avoid missing consideration."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "rikkyo-theory-d126121133",
+    "institutionId": "rikkyo-tokyo",
+    "institutionName": "Rikkyo University",
+    "countryCode": "JP",
+    "city": "Tokyo",
+    "title": "Assistant Professor B in Theoretical Particle Physics",
+    "rank": [
+      "Assistant Professor B"
+    ],
+    "fields": [
+      "particle theory",
+      "quantum field theory",
+      "string theory"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The application period runs from December 15, 2026 to January 6, 2027.",
+    "startDate": "2027-04-01",
+    "deadlines": [
+      {
+        "date": "2027-01-06",
+        "kind": "hard",
+        "description": "Applications must arrive by January 6. No exact time or zone stated.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121133"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121133",
+      "https://www.rikkyo.ac.jp/recruitment/faculty.html"
+    ],
+    "summary": "Fixed-term teaching and research appointment at Ikebukuro in the theoretical particle physics group.",
+    "notes": [
+      "Non-tenure-track appointment for one year with up to four annual renewals following evaluation."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://www.rikkyo.ac.jp/recruitment/faculty.html",
+        "kind": "recruitment",
+        "verified": true
+      },
+      {
+        "url": "https://www2.rikkyo.ac.jp/grp/itp/jp/jp_intro_particle2.html",
+        "kind": "group",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "rikkyo-experiment-d126070501",
+    "institutionId": "rikkyo-tokyo",
+    "institutionName": "Rikkyo University",
+    "countryCode": "JP",
+    "city": "Tokyo",
+    "title": "Assistant Professor B in Experimental Physics",
+    "rank": [
+      "Assistant Professor B"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "nuclear physics",
+      "gravity"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Applications ran from July 9 to October 25, 2026 for the April 2027 intake.",
+    "startDate": "2027-04-01",
+    "deadlines": [
+      {
+        "date": "2026-10-25",
+        "kind": "hard",
+        "description": "Application deadline. No exact time or time zone specified.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070501"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126070501"
+    ],
+    "summary": "Separate experimental appointment in nuclear, particle and gravitational physics at Ikebukuro.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://www.rikkyo.ac.jp/recruitment/faculty.html",
+        "kind": "recruitment",
+        "verified": true
+      },
+      {
+        "url": "https://www2.rikkyo.ac.jp/grp/itp/jp/jp_intro_particle2.html",
+        "kind": "group",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "nagoya-particle-hadron-d126121312",
+    "institutionId": "nagoya-physics",
+    "institutionName": "Nagoya University",
+    "countryCode": "JP",
+    "city": "Nagoya",
+    "title": "Professor of Experimental Particle and Hadron Physics",
+    "rank": [
+      "Professor"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "hadron physics",
+      "detector development"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The employer opened applications December 17, 2026 and closes them March 31, 2027.",
+    "startDate": "On or after April 1, 2028",
+    "deadlines": [
+      {
+        "date": "2027-03-31",
+        "kind": "hard",
+        "description": "Receipt required by 17:00. The advertisement does not specify the time zone.",
+        "time": "17:00",
+        "timezone": null,
+        "sourceUrl": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121312"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121312",
+      "https://www.phys.nagoya-u.ac.jp/scholar/"
+    ],
+    "summary": "Permanent professorship leading international experiments and a new laboratory at Higashiyama.",
+    "notes": [
+      "Japanese is required for teaching and administration."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://www.phys.nagoya-u.ac.jp/scholar/",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "unicamp-ifgw-41713-2026",
+    "institutionId": "unicamp-ifgw",
+    "institutionName": "Universidade Estadual de Campinas — Instituto de Física Gleb Wataghin",
+    "countryCode": "BR",
+    "city": "Campinas",
+    "title": "Professor Doutor in Observational Cosmology and Astroparticle Physics",
+    "rank": [
+      "Professor Doutor"
+    ],
+    "fields": [
+      "observational cosmology",
+      "astroparticle physics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "IFGW published competition 08-P-41713/2026 on December 18, 2026. Applications open December 23 at noon Brasília time.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-26",
+        "kind": "hard",
+        "description": "Registration closes at noon Brasília time under the official call.",
+        "time": "12:00",
+        "timezone": "America/Sao_Paulo",
+        "sourceUrl": "https://drive.google.com/uc?export=download&id=1zyeHqJGCmtDhb4mbm81snaUxQ0HDteYz"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://portal.ifi.unicamp.br/a-instituicao/noticias/32-noticias-concursos/3664-abertura-de-editais-para-concurso-publico-professor-doutor-inscricoes-das-12h-do-dia-23-12-2026-as12h-do-dia-26-01-2027-1797614359",
+      "https://drive.google.com/uc?export=download&id=1zyeHqJGCmtDhb4mbm81snaUxQ0HDteYz"
+    ],
+    "summary": "One faculty position in observational cosmology and astroparticle physics at the Gleb Wataghin Institute of Physics in Campinas.",
+    "notes": [
+      "Applications open December 23, 2026 at 12:00 Brasília time."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://www.sg.unicamp.br/concursos/?processo=&status=abertos&titulo=concursos-para-professor-doutor&unidade=instituto-de-fisica-gleb-wataghin",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "unicamp-ifgw-41579-2026",
+    "institutionId": "unicamp-ifgw",
+    "institutionName": "Universidade Estadual de Campinas — Instituto de Física Gleb Wataghin",
+    "countryCode": "BR",
+    "city": "Campinas",
+    "title": "Professor Doutor in Theoretical Physics",
+    "rank": [
+      "Professor Doutor"
+    ],
+    "fields": [
+      "broad physics",
+      "theoretical physics"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "IFGW published competition 08-P-41579/2026 on December 18, 2026. Applications open December 23 at noon Brasília time.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-26",
+        "kind": "hard",
+        "description": "Registration closes at noon Brasília time under the official call.",
+        "time": "12:00",
+        "timezone": "America/Sao_Paulo",
+        "sourceUrl": "https://drive.google.com/uc?export=download&id=1908CWx_OGVojdD2TOIftQw3njG1Fp3T7"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://portal.ifi.unicamp.br/a-instituicao/noticias/32-noticias-concursos/3664-abertura-de-editais-para-concurso-publico-professor-doutor-inscricoes-das-12h-do-dia-23-12-2026-as12h-do-dia-26-01-2027-1797614359",
+      "https://drive.google.com/uc?export=download&id=1908CWx_OGVojdD2TOIftQw3njG1Fp3T7"
+    ],
+    "summary": "One faculty position in theoretical physics at the Gleb Wataghin Institute of Physics in Campinas.",
+    "notes": [
+      "Applications open December 23, 2026 at 12:00 Brasília time."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://www.sg.unicamp.br/concursos/?processo=&status=abertos&titulo=concursos-para-professor-doutor&unidade=instituto-de-fisica-gleb-wataghin",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "unc-famaf-gravity-111-02-2026",
+    "institutionId": "unc-famaf-cordoba",
+    "institutionName": "Universidad Nacional de Córdoba — FaMAF",
+    "countryCode": "AR",
+    "city": "Córdoba",
+    "title": "Profesor Adjunto in Relativity and Gravitation (111/02)",
+    "rank": [
+      "Profesor Adjunto"
+    ],
+    "fields": [
+      "general relativity",
+      "gravitation"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "FaMAF opened competition 111/02 on November 26, 2026 for submissions through December 21, 2026.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2026-12-21",
+        "kind": "hard",
+        "description": "Receipt through 23:59 inclusive. No time zone is stated.",
+        "time": "23:59",
+        "timezone": null,
+        "sourceUrl": "https://www.famaf.unc.edu.ar/documents/6319/Resoluci%C3%B3n_Decanal_71826.pdf"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://www.famaf.unc.edu.ar/documents/6319/Resoluci%C3%B3n_Decanal_71826.pdf",
+      "https://www.unc.edu.ar/2026-nov-concursos-famaf"
+    ],
+    "summary": "Separate part-time faculty competition in relativity and gravitation. Apply through SIGEVA.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "unc-famaf-gravity-109-02-2026",
+    "institutionId": "unc-famaf-cordoba",
+    "institutionName": "Universidad Nacional de Córdoba — FaMAF",
+    "countryCode": "AR",
+    "city": "Córdoba",
+    "title": "Profesor Adjunto in Relativity and Gravitation (109/02)",
+    "rank": [
+      "Profesor Adjunto"
+    ],
+    "fields": [
+      "general relativity",
+      "gravitation"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "FaMAF opened competition 109/02 on November 26, 2026 for submissions through December 21, 2026.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2026-12-21",
+        "kind": "hard",
+        "description": "Receipt through 23:59 inclusive. No time zone is stated.",
+        "time": "23:59",
+        "timezone": null,
+        "sourceUrl": "https://www.famaf.unc.edu.ar/documents/6315/Resoluci%C3%B3n_Decanal_71926.pdf"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://www.famaf.unc.edu.ar/documents/6315/Resoluci%C3%B3n_Decanal_71926.pdf",
+      "https://www.unc.edu.ar/2026-nov-concursos-famaf"
+    ],
+    "summary": "Separate full-time exclusive faculty competition in relativity and gravitation. Apply through SIGEVA.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "unc-famaf-gravity-109-08-2026",
+    "institutionId": "unc-famaf-cordoba",
+    "institutionName": "Universidad Nacional de Córdoba — FaMAF",
+    "countryCode": "AR",
+    "city": "Córdoba",
+    "title": "Profesor Adjunto in Relativity and Gravitation (109/08)",
+    "rank": [
+      "Profesor Adjunto"
+    ],
+    "fields": [
+      "general relativity",
+      "gravitation"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "FaMAF opened competition 109/08 on November 26, 2026 for submissions through December 21, 2026.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2026-12-21",
+        "kind": "hard",
+        "description": "Receipt through 23:59 inclusive. No time zone is stated.",
+        "time": "23:59",
+        "timezone": null,
+        "sourceUrl": "https://www.famaf.unc.edu.ar/documents/6316/Resoluci%C3%B3n_Decanal_72026.pdf"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://www.famaf.unc.edu.ar/documents/6316/Resoluci%C3%B3n_Decanal_72026.pdf",
+      "https://www.unc.edu.ar/2026-nov-concursos-famaf"
+    ],
+    "summary": "Separate full-time exclusive faculty competition in relativity and gravitation. Apply through SIGEVA.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "uchile-fis01-2026",
+    "institutionId": "uchile-ciencias",
+    "institutionName": "Universidad de Chile — Facultad de Ciencias",
+    "countryCode": "CL",
+    "city": "Santiago",
+    "title": "Full-time Teaching Faculty in Physics (FIS01/2026)",
+    "rank": [
+      "Teaching faculty"
+    ],
+    "fields": [
+      "broad physics",
+      "physics education"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The university announced FIS01/2026 on November 25, 2026 with applications due January 11, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-11",
+        "kind": "hard",
+        "description": "Late applications are excluded. No time or zone stated.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://uchile.cl/noticias/247752/concurso-academico-para-los-deptos-de-biologia-fisica-y-quimica"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://uchile.cl/noticias/247752/concurso-academico-para-los-deptos-de-biologia-fisica-y-quimica",
+      "https://uchile.cl/dam/jcr:d801a671-a0d6-410c-9c9d-36b9fb2e14ef/Res.%20N%C2%B0934%20-%20Bases%20Concurso%20Docente%20FIS01-2026.pdf"
+    ],
+    "summary": "Full-time teaching-track position at Juan Gómez Millas open to any branch of physics, including physics education.",
+    "notes": [
+      "At least 70% teaching. Spanish proficiency is required."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://dfc.uchile.cl/inicio/somos/",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "epfl-computing-physics-65863687",
+    "institutionId": "epfl",
+    "institutionName": "École polytechnique fédérale de Lausanne",
+    "countryCode": "CH",
+    "city": "Lausanne",
+    "title": "Joint Assistant Professor in Computer Sciences and Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "broad physics",
+      "scientific computing",
+      "machine learning",
+      "quantum information"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "EPFL lists December 15, 2026 as the application deadline for 65863687.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2026-12-15",
+        "kind": "hard",
+        "description": "Application deadline. No exact time or time zone specified.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://www.epfl.ch/about/working/joint-faculty-position-in-computer-sciences-and-physics/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://www.epfl.ch/about/working/joint-faculty-position-in-computer-sciences-and-physics/"
+    ],
+    "summary": "Joint tenure-track position spanning computing and physics, including AI for physics and scientific computing.",
+    "notes": [],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "cnrs-2027-0401",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "04/01 — Particles, nuclei and the cosmos",
+    "rank": [
+      "Directeur de recherche (DR2)"
+    ],
+    "fields": [
+      "particle physics",
+      "nuclear physics",
+      "cosmology"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 04/01 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=9",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "Section 04 competition for 12 senior appointments across its scientific themes.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0402",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "04/02 — Nuclear and particle physics",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "particle physics",
+      "nuclear physics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 04/02 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=10",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "One open-topic research appointment in a CNRS Nuclear & Particles unit.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0403",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "04/03 — Experimental nuclear physics or nuclear astrophysics",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "experimental nuclear physics",
+      "nuclear astrophysics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 04/03 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=11",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "One experimental position in a CNRS Nuclear & Particles unit.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0404",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "04/04 — Heavy-ion collisions at the LHC",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "experimental heavy-ion physics",
+      "LHCb"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 04/04 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=12",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "One hadronic physics search with alternative hosts at Subatech in Nantes or LPCA in Clermont-Ferrand.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0405",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "04/05 — LHC particle physics and detector or software development",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "detector instrumentation",
+      "ATLAS",
+      "CMS",
+      "LHCb"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 04/05 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=13",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "One competition for two posts. One is at LAPP in Annecy for ATLAS or LHCb. The other allows multiple host labs for ATLAS, CMS or LHCb.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0406",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "04/06 — DUNE neutrino physics",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "experimental neutrino physics",
+      "instrumentation",
+      "DUNE"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 04/06 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=14",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "DUNE neutrino research with detector instrumentation or software development in a CNRS Nuclear & Particles laboratory.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0407",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "04/07 — Direct dark matter detection",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "experimental particle physics",
+      "dark matter",
+      "astroparticle physics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 04/07 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=15",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "Experimental direct detection in a CNRS Nuclear & Particles unit.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0408",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "04/08 — Gamma-ray astronomy with CTA",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "gamma-ray astronomy",
+      "astroparticle physics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 04/08 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=16",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "One CTA observatory search with alternative hosts in Orsay, Marseille or Palaiseau.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0501",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "05/01 — Theoretical physics",
+    "rank": [
+      "Directeur de recherche (DR2)"
+    ],
+    "fields": [
+      "theoretical physics",
+      "broad physics"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 05/01 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=17",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "Five research director positions across the scientific themes of Section 05.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0502",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "05/02 — Theoretical physics",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "theoretical physics",
+      "broad physics"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 05/02 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=18",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "Three positions across Section 05. Applicants must identify at least two potential host laboratories.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-0503",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "05/03 — Primordial cosmology",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "cosmology",
+      "particle theory",
+      "general relativity"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 05/03 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=19",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "Theoretical and phenomenological work connecting early-universe models to observations in a CNRS Nuclear & Particles unit.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-1901",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "19/01 — Astrophysics",
+    "rank": [
+      "Directeur de recherche (DR2)"
+    ],
+    "fields": [
+      "astrophysics"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 19/01 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=51",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "Six research director positions across the scientific themes of Section 19.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "cnrs-2027-1902",
+    "institutionId": "cnrs-multihost",
+    "institutionName": "CNRS — alternative host laboratories",
+    "countryCode": "FR",
+    "city": null,
+    "title": "19/02 — Astrophysics",
+    "rank": [
+      "Chargé de recherche (CRCN)"
+    ],
+    "fields": [
+      "astrophysics"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "CNRS external competition 19/02 accepts applications from December 14, 2026 through January 14, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "kind": "hard",
+        "description": "National competition registration closes at 13:00 Paris time.",
+        "time": "13:00",
+        "timezone": "Europe/Paris",
+        "sourceUrl": "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "needs-review",
+    "checkedOn": "2026-12-21",
+    "sourceUrls": [
+      "https://gestionoffres.dsi.cnrs.fr/fo/offres/detail-fr.php?offre_id=52",
+      "https://carrieres.cnrs.fr/concours-externes-des-chercheurs-h-f/",
+      "https://www.sfl.cnrs.fr/fr/recrutement-cr"
+    ],
+    "summary": "Five research positions across the scientific themes of Section 19.",
+    "notes": [
+      "National competition with multiple possible host laboratories. No single map location has been assigned."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Official competition read. A single host location cannot be established.",
+    "institutionSources": [
+      {
+        "url": "https://gestionoffres.dsi.cnrs.fr/fo/offres/default-fr.php",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "runId": "hep-jobs-20261221-pass-3",
+  "startedAt": "2026-12-21T10:04:21.022036+00:00",
+  "finishedAt": "2026-12-21T10:17:03.589536+00:00",
+  "checks": [
+    {
+      "sourceId": "source-04fc828bc490",
+      "checkedAt": "2026-12-21T10:04:21.022036+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.cam.ac.uk/jobs/university-assistant-professorassociate-professor-lg51786"
+      ],
+      "summary": "HTTP 200 LG51786, University of Cambridge Institute of Astronomy, open rank and field, cosmology and high-energy astrophysics listed. Posted Dec 18 2026, hard cutoff Jan 29 2027 23:59 GMT. Available Oct 1 2027 or later.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "direct-http-completion",
+      "sourceReadAt": "2026-12-21T10:04:21.022036+00:00"
+    },
+    {
+      "sourceId": "source-21ae2291dab7",
+      "checkedAt": "2026-12-21T10:05:33.726023+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.doe.sp.gov.br/executivo/universidade-estadual-de-campinas/edital-n-08-p-41713-2026-de-17-de-dezembro-de-2026-20261217134322762366670"
+      ],
+      "summary": "HTTP 200 shell without gazette body. Recovered employer PDF separately.",
+      "coverage": "No usable evidence from this attempt. Retry independently of earlier successful checks.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:05:33.726023+00:00"
+    },
+    {
+      "sourceId": "aas-job-register",
+      "checkedAt": "2026-12-21T10:05:44+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "summary": "Reviewed the displayed tenure and non-tenure faculty listings. Continued with Central Michigan, Grinnell, Oklahoma and Southern Connecticut. Continue with the remaining older advertisements.",
+      "coverage": "Bounded board screen. Continue with older entries and linked advertisements.",
+      "scopeType": "board",
+      "method": "web-reader",
+      "timestampBasis": "actual-web-read-start",
+      "sourceReadAt": "2026-12-21T10:05:44+00:00"
+    },
+    {
+      "sourceId": "source-772d0a835db6",
+      "checkedAt": "2026-12-21T10:06:17+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://production.academicpositions.com/ad/bergische-universitat-wuppertal/2026/joint-tenure-track-professorship-w-2-tenure-w-3/256303?locale=nl"
+      ],
+      "summary": "P26016 start October 1, 2027 and February 1, 2027 deadline. Board adds 23:59 CET.",
+      "coverage": "One notice or linked document. No institution-wide coverage implied.",
+      "scopeType": "advertisement",
+      "method": "web-reader",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:06:17+00:00"
+    },
+    {
+      "sourceId": "source-054d716c8de0",
+      "checkedAt": "2026-12-21T10:07:04.666365+00:00",
+      "outcome": "complete",
+      "evidenceUrls": [
+        "https://www.sg.unicamp.br/concursos/?processo=&status=abertos&titulo=concursos-para-professor-doutor&unidade=instituto-de-fisica-gleb-wataghin"
+      ],
+      "summary": "Both open IFGW Professor Doutor calls reviewed, published Dec 18, registration Dec 23 2026 to Jan 26 2027.",
+      "coverage": "Open Professor Doutor calls filtered to IFGW. Both entries on page 1 of 1.",
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "actual-source-check-start",
+      "sourceReadAt": "2026-12-21T10:07:04.666365+00:00",
+      "paginationComplete": true
+    }
+  ],
+  "summary": "December 21 partial review of live listings, central boards, institution rotation, retries and new international sources. Attempts are grouped by occurrence per source. Only explicitly bounded vacancy lists count as complete."
+}
