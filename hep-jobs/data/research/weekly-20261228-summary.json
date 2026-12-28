@@ -1,0 +1,78 @@
+{
+  "checkedOn": "2026-12-28",
+  "coverage": "Partial weekly sweep for the 2026–27 cycle. Attempted all planned weekly sources and retries, a rotation of institutional sources and additional checks. Complete outcomes apply only to the listings and pagination specified in each report.",
+  "requiredSourcesAttempted": 252,
+  "rotatingSourcesAttempted": 220,
+  "retrySourcesAttempted": 227,
+  "additionalRetrySourcesAttempted": 117,
+  "remainingRotationSourcesAtPlanning": 562,
+  "sourcesWithoutFullScanIn28DaysAtPlanning": 1025,
+  "sourceAttempts": 836,
+  "uniqueSourcesAttempted": 690,
+  "outcomes": {
+    "failed": 314,
+    "partial": 512,
+    "complete": 10
+  },
+  "latestOutcomes": {
+    "partial": 466,
+    "failed": 214,
+    "complete": 10
+  },
+  "newVerifiedSearches": 11,
+  "newDefaultEligibleSearches": 11,
+  "newArchivedSearches": 0,
+  "newNeedsReview": 0,
+  "newInstitutionLocations": 10,
+  "totalCatalogJobs": 219,
+  "defaultEligibleAtBuild": 119,
+  "unchangedPriorJobs": 208,
+  "institutionReviews": {
+    "partial": 140,
+    "complete": 8,
+    "blocked": 8
+  },
+  "newJobIds": [
+    "bnu-capital-astronomy-2027",
+    "eso-elt-deputy-2026-0077",
+    "nju-sti-particle-faculty-2027",
+    "niu-quantum-physics-99403",
+    "snu-nuclear-experiment-15538",
+    "smithsonian-permanent-astronomer-2026",
+    "uc-blue-ash-visiting-104880",
+    "oviedo-atomic-nuclear-dfa0790",
+    "oviedo-theoretical-dfa0792",
+    "waterloo-applied-mathematics-33497",
+    "zaragoza-atomic-nuclear-2026346"
+  ],
+  "changedPriorJobIds": [],
+  "newlyPastHardDeadlines": [
+    "unc-famaf-gravity-109-02-2026",
+    "unc-famaf-gravity-109-08-2026",
+    "unc-famaf-gravity-111-02-2026",
+    "tokyo-yamazaki-particle-theory-assistant-2027",
+    "western-cape-astronomy-lecturer-2027"
+  ],
+  "materialUpdates": [
+    "Added 11 formal searches at ten institutions across six countries, including Nanjing particle theory and experiment, Northern Illinois quantum sensing and Seoul National nuclear experiment.",
+    "Nanjing and Waterloo begin rolling reviews on January 15 and January 31 respectively. Northern Illinois gives January 30 for full consideration. The Smithsonian priority date has passed and continued availability is uncertain.",
+    "The three Spanish competitions have eligibility restrictions. Zaragoza accepts applications January 8–27. The two Oviedo applications close February 3.",
+    "Five prior searches passed their hard deadlines. The map hides them by default and retains their records."
+  ],
+  "limitations": [
+    "The INSPIRE public API search covered the newest 100 results and up to 300 rank-filtered results. The public job detail interface sometimes returned a script shell. AAS and Academic Jobs Online checks covered selected lists and advertisements.",
+    "Resume EURAXESS after page one and ALICE after the first distinct page. Access failures or repeated results prevented full pagination. Continue specialist boards and institutional directories in the rotation.",
+    "LSU recruitment access remained rate limited. The ELTE overlap and other uncertain leads are recorded separately in weekly-20261228-followup-leads.json. No closures inferred from access failures or elapsed priority dates."
+  ],
+  "rumorDirectory": {
+    "checkedOn": "2026-12-28",
+    "statusCounts": {
+      "current": 3,
+      "unverified": 1,
+      "archive": 1
+    },
+    "materialChanges": [],
+    "summary": "North America theory, UK and Ireland theory, and international experiment pages show current cycles. Asia remains explicitly archived. Germanic and Nordic theory remains unverified after a certificate failure and unsuccessful alternate checks. No URL, cycle or status changes.",
+    "report": "weekly-20261228-rumor-review.json"
+  }
+}

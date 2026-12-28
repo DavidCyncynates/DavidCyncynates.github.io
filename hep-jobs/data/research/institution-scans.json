@@ -34529,5 +34529,5034 @@
       "1 source was inaccessible or lacked usable listing text. Prior evidence is retained.",
       "A complete institution-wide scan is still pending."
     ]
+  },
+  {
+    "institutionId": "academia-sinica-asiaa",
+    "checkedAt": "2026-12-28T16:19:40.700190+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-2c0ee028445c",
+        "checkedAt": "2026-12-28T16:05:56.539744+00:00"
+      },
+      {
+        "sourceId": "source-66c65c9ca632",
+        "checkedAt": "2026-12-28T16:07:42+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "academia-sinica-iop",
+    "checkedAt": "2026-12-28T16:19:40.700340+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-149cf53edc12",
+      "source-437d3811a20b",
+      "source-8ca843b22c19",
+      "source-f390cfda612a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-149cf53edc12",
+        "checkedAt": "2026-12-28T16:12:29+00:00"
+      },
+      {
+        "sourceId": "source-8ca843b22c19",
+        "checkedAt": "2026-12-28T16:06:00.829355+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "aip-potsdam",
+    "checkedAt": "2026-12-28T16:19:40.700399+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-a9271858649f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-7b7be7e8adb7",
+        "checkedAt": "2026-12-28T16:08:36+00:00"
+      },
+      {
+        "sourceId": "source-7dd39c4da749",
+        "checkedAt": "2026-12-28T16:06:00.155367+00:00"
+      },
+      {
+        "sourceId": "source-a9271858649f",
+        "checkedAt": "2026-12-28T16:06:04.110763+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "asu-tempe",
+    "checkedAt": "2026-12-28T16:19:40.700454+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-00ad4ca9db06",
+        "checkedAt": "2026-12-28T16:07:18+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "beijing-normal",
+    "checkedAt": "2026-12-28T16:19:40.700514+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "Verified 1 faculty search. Faculty Positions in Astronomy and Astrophysics",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-0b8c3b472106",
+        "checkedAt": "2026-12-28T16:08:07+00:00"
+      },
+      {
+        "sourceId": "source-9200ac449cd1",
+        "checkedAt": "2026-12-28T16:11:53+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "bimsa-beijing",
+    "checkedAt": "2026-12-28T16:19:40.700572+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-59410b9d6c14",
+      "source-dcd9c6e34696"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-59410b9d6c14",
+        "checkedAt": "2026-12-28T16:06:00.567187+00:00"
+      },
+      {
+        "sourceId": "source-7460f0c0b8fe",
+        "checkedAt": "2026-12-28T16:07:44+00:00"
+      },
+      {
+        "sourceId": "source-ebf3564cec1e",
+        "checkedAt": "2026-12-28T16:12:07+00:00"
+      },
+      {
+        "sourceId": "source-f6671273628b",
+        "checkedAt": "2026-12-28T16:12:15+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "binghamton",
+    "checkedAt": "2026-12-28T16:19:40.700629+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-b27bf6c77cc4",
+      "source-ca1372f393d9"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-b27bf6c77cc4",
+        "checkedAt": "2026-12-28T16:05:58.153407+00:00"
+      },
+      {
+        "sourceId": "source-ca1372f393d9",
+        "checkedAt": "2026-12-28T16:10:35+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "california-state-northridge",
+    "checkedAt": "2026-12-28T16:19:40.700685+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-5d2da03c9448",
+        "checkedAt": "2026-12-28T16:05:56.729817+00:00"
+      },
+      {
+        "sourceId": "source-7b75e6cb28cb",
+        "checkedAt": "2026-12-28T16:07:51+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "caltech",
+    "checkedAt": "2026-12-28T16:19:40.700739+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-3e4dc1230661",
+      "source-fd1cfe6a551b"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-fd1cfe6a551b",
+        "checkedAt": "2026-12-28T16:05:59.269604+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "cambridge-ioa",
+    "checkedAt": "2026-12-28T16:19:40.700798+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-04fc828bc490",
+        "checkedAt": "2026-12-28T16:05:55.654897+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "carnegie-mellon",
+    "checkedAt": "2026-12-28T16:19:40.700864+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-488991baa7d1",
+      "source-702548789c63",
+      "source-7817c7cc3bf7",
+      "source-b006131a9ea0",
+      "source-f8bdcdc4d0d3"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1f81a82e3778",
+        "checkedAt": "2026-12-28T16:07:25+00:00"
+      },
+      {
+        "sourceId": "source-488991baa7d1",
+        "checkedAt": "2026-12-28T16:05:11.651638+00:00"
+      },
+      {
+        "sourceId": "source-702548789c63",
+        "checkedAt": "2026-12-28T16:07:44+00:00"
+      },
+      {
+        "sourceId": "source-b006131a9ea0",
+        "checkedAt": "2026-12-28T16:05:58.162085+00:00"
+      },
+      {
+        "sourceId": "source-f8bdcdc4d0d3",
+        "checkedAt": "2026-12-28T16:05:23.946897+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "central-michigan",
+    "checkedAt": "2026-12-28T16:19:40.700926+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-0632384e366d",
+        "checkedAt": "2026-12-28T16:05:54.494640+00:00"
+      },
+      {
+        "sourceId": "source-54d855791242",
+        "checkedAt": "2026-12-28T16:07:36+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "cern",
+    "checkedAt": "2026-12-28T16:19:40.700988+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0179aea01f0c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0179aea01f0c",
+        "checkedAt": "2026-12-28T16:05:50.207413+00:00"
+      },
+      {
+        "sourceId": "source-da1b6e0e084c",
+        "checkedAt": "2026-12-28T16:05:51.521470+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "chicago",
+    "checkedAt": "2026-12-28T16:19:40.701068+00:00",
+    "outcome": "complete",
+    "coverage": "University of Chicago Physics, all four linked faculty entries on one list. University of Chicago Astronomy and Astrophysics, four faculty links on one page.",
+    "summary": "Assistant and associate routes for theory and experiment match the existing searches. Both Extreme Universe ranks are present. The Origins of Life search is outside the targeted fields.",
+    "limitations": [
+      "8 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "Coverage is limited to the specified vacancy lists on the dates checked."
+    ],
+    "directorySourceIds": [
+      "source-11f2528e107c",
+      "source-1e6b6eb05139",
+      "source-2685a30776be",
+      "source-2efacfd444d6",
+      "source-3b9aabf394b9",
+      "source-5216e6f956c6",
+      "source-77ee45d40683",
+      "source-89dd08352d1f",
+      "source-a756d912f3f6",
+      "source-d523655dabc8",
+      "source-d71bb088d2ac",
+      "source-d9818668a6ec",
+      "source-e8812febb2d0",
+      "source-eaba48dae837",
+      "source-eb424c0dd23f",
+      "source-f3f2af2d0966",
+      "source-f8c2803b1978"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-11f2528e107c",
+        "checkedAt": "2026-12-28T16:07:23+00:00"
+      },
+      {
+        "sourceId": "source-1e6b6eb05139",
+        "checkedAt": "2026-12-28T16:05:12.710818+00:00"
+      },
+      {
+        "sourceId": "source-2685a30776be",
+        "checkedAt": "2026-12-28T16:05:10.743458+00:00"
+      },
+      {
+        "sourceId": "source-2efacfd444d6",
+        "checkedAt": "2026-12-28T16:07:28+00:00"
+      },
+      {
+        "sourceId": "source-3b9aabf394b9",
+        "checkedAt": "2026-12-28T16:05:28.572518+00:00"
+      },
+      {
+        "sourceId": "source-5216e6f956c6",
+        "checkedAt": "2026-12-28T16:05:12.584457+00:00"
+      },
+      {
+        "sourceId": "source-6cef3912a8a5",
+        "checkedAt": "2026-12-28T16:05:13.517086+00:00"
+      },
+      {
+        "sourceId": "source-77ee45d40683",
+        "checkedAt": "2026-12-28T16:05:14.430704+00:00"
+      },
+      {
+        "sourceId": "source-a756d912f3f6",
+        "checkedAt": "2026-12-28T16:12:23+00:00"
+      },
+      {
+        "sourceId": "source-bbe8d8c3a373",
+        "checkedAt": "2026-12-28T16:05:20.034123+00:00"
+      },
+      {
+        "sourceId": "source-d523655dabc8",
+        "checkedAt": "2026-12-28T16:08:38+00:00"
+      },
+      {
+        "sourceId": "source-d71bb088d2ac",
+        "checkedAt": "2026-12-28T16:05:22.058855+00:00"
+      },
+      {
+        "sourceId": "source-d9818668a6ec",
+        "checkedAt": "2026-12-28T16:12:36+00:00"
+      },
+      {
+        "sourceId": "source-e8812febb2d0",
+        "checkedAt": "2026-12-28T16:05:25.786209+00:00"
+      },
+      {
+        "sourceId": "source-eaba48dae837",
+        "checkedAt": "2026-12-28T16:05:58.749916+00:00"
+      },
+      {
+        "sourceId": "source-eb424c0dd23f",
+        "checkedAt": "2026-12-28T16:05:26.907619+00:00"
+      },
+      {
+        "sourceId": "source-f3f2af2d0966",
+        "checkedAt": "2026-12-28T16:08:21+00:00"
+      },
+      {
+        "sourceId": "source-f8c2803b1978",
+        "checkedAt": "2026-12-28T16:08:44.848501+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-eaba48dae837",
+      "source-f8c2803b1978"
+    ]
+  },
+  {
+    "institutionId": "cnrs-l2it",
+    "checkedAt": "2026-12-28T16:19:40.701137+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0efa84149b59",
+      "source-5ae0521ebfb6",
+      "source-d732b60e293e",
+      "source-f0cfe82487f5"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0efa84149b59",
+        "checkedAt": "2026-12-28T16:06:42.042365+00:00"
+      },
+      {
+        "sourceId": "source-5ae0521ebfb6",
+        "checkedAt": "2026-12-28T16:05:25.308458+00:00"
+      },
+      {
+        "sourceId": "source-d732b60e293e",
+        "checkedAt": "2026-12-28T16:06:02.135374+00:00"
+      },
+      {
+        "sourceId": "source-f0cfe82487f5",
+        "checkedAt": "2026-12-28T16:06:43.548370+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "cnrs-multihost",
+    "checkedAt": "2026-12-28T16:19:40.701221+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 20 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "4 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-2817a357826a",
+      "source-38768b3a5b5c",
+      "source-536501849d4c",
+      "source-aa52c0e01c58"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-03c0a39fd0ac",
+        "checkedAt": "2026-12-28T16:06:38.979099+00:00"
+      },
+      {
+        "sourceId": "source-0c691cf654a5",
+        "checkedAt": "2026-12-28T16:05:08.374683+00:00"
+      },
+      {
+        "sourceId": "source-13eb2fa65310",
+        "checkedAt": "2026-12-28T16:05:09.570104+00:00"
+      },
+      {
+        "sourceId": "source-14eb251a168e",
+        "checkedAt": "2026-12-28T16:05:23.760372+00:00"
+      },
+      {
+        "sourceId": "source-2817a357826a",
+        "checkedAt": "2026-12-28T16:06:54.501884+00:00"
+      },
+      {
+        "sourceId": "source-38768b3a5b5c",
+        "checkedAt": "2026-12-28T16:06:56.020389+00:00"
+      },
+      {
+        "sourceId": "source-3fa0959a98c4",
+        "checkedAt": "2026-12-28T16:05:10.783611+00:00"
+      },
+      {
+        "sourceId": "source-4aa8131e974a",
+        "checkedAt": "2026-12-28T16:05:56.481815+00:00"
+      },
+      {
+        "sourceId": "source-528b76bb3d6d",
+        "checkedAt": "2026-12-28T16:05:26.853298+00:00"
+      },
+      {
+        "sourceId": "source-75274d9be3a1",
+        "checkedAt": "2026-12-28T16:05:11.965635+00:00"
+      },
+      {
+        "sourceId": "source-923128b21310",
+        "checkedAt": "2026-12-28T16:05:28.319603+00:00"
+      },
+      {
+        "sourceId": "source-9b27e5e588cd",
+        "checkedAt": "2026-12-28T16:05:13.143720+00:00"
+      },
+      {
+        "sourceId": "source-a0e54f923382",
+        "checkedAt": "2026-12-28T16:05:14.329484+00:00"
+      },
+      {
+        "sourceId": "source-a1d3cdf4cbea",
+        "checkedAt": "2026-12-28T16:05:15.502211+00:00"
+      },
+      {
+        "sourceId": "source-aa52c0e01c58",
+        "checkedAt": "2026-12-28T16:05:39.143921+00:00"
+      },
+      {
+        "sourceId": "source-aeb077c7ea5b",
+        "checkedAt": "2026-12-28T16:05:16.709599+00:00"
+      },
+      {
+        "sourceId": "source-c1de9758a2a8",
+        "checkedAt": "2026-12-28T16:05:17.902594+00:00"
+      },
+      {
+        "sourceId": "source-c502ce59a4f5",
+        "checkedAt": "2026-12-28T16:05:19.103717+00:00"
+      },
+      {
+        "sourceId": "source-d5a626945be6",
+        "checkedAt": "2026-12-28T16:05:36.991125+00:00"
+      },
+      {
+        "sourceId": "source-d68f8da4bae7",
+        "checkedAt": "2026-12-28T16:05:29.749182+00:00"
+      },
+      {
+        "sourceId": "source-db47a61c8aa4",
+        "checkedAt": "2026-12-28T16:06:45.067047+00:00"
+      },
+      {
+        "sourceId": "source-db8362900b8d",
+        "checkedAt": "2026-12-28T16:05:20.357927+00:00"
+      },
+      {
+        "sourceId": "source-dee950f0e335",
+        "checkedAt": "2026-12-28T16:05:21.655171+00:00"
+      },
+      {
+        "sourceId": "source-e6f981013bda",
+        "checkedAt": "2026-12-28T16:05:22.962072+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "colorado-school-mines",
+    "checkedAt": "2026-12-28T16:19:40.701279+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-a9e974a0b4d7",
+      "source-d41236da1b73"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-a9e974a0b4d7",
+        "checkedAt": "2026-12-28T16:05:57.802957+00:00"
+      },
+      {
+        "sourceId": "source-d41236da1b73",
+        "checkedAt": "2026-12-28T16:05:59.468525+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "cornell-university",
+    "checkedAt": "2026-12-28T16:19:40.701341+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "5 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-1c71a7326096",
+      "source-4aaaf536ea0c",
+      "source-521ef59034d1",
+      "source-627a39eb7455",
+      "source-9fa09d5669a0",
+      "source-a59d4a5d82d2",
+      "source-aaf583b2c135",
+      "source-e1e02a466f35",
+      "source-f59221c06ef0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1c71a7326096",
+        "checkedAt": "2026-12-28T16:06:05.497171+00:00"
+      },
+      {
+        "sourceId": "source-521ef59034d1",
+        "checkedAt": "2026-12-28T16:06:05.686763+00:00"
+      },
+      {
+        "sourceId": "source-627a39eb7455",
+        "checkedAt": "2026-12-28T16:12:45+00:00"
+      },
+      {
+        "sourceId": "source-9fa09d5669a0",
+        "checkedAt": "2026-12-28T16:12:17+00:00"
+      },
+      {
+        "sourceId": "source-a59d4a5d82d2",
+        "checkedAt": "2026-12-28T16:12:43+00:00"
+      },
+      {
+        "sourceId": "source-cb80c27bcc17",
+        "checkedAt": "2026-12-28T16:12:52+00:00"
+      },
+      {
+        "sourceId": "source-f59221c06ef0",
+        "checkedAt": "2026-12-28T16:11:37.062376+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "cuny-city-college",
+    "checkedAt": "2026-12-28T16:19:40.701404+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-7b58d9811257",
+      "source-e732424bdfa0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-7b58d9811257",
+        "checkedAt": "2026-12-28T16:05:57.112196+00:00"
+      },
+      {
+        "sourceId": "source-e732424bdfa0",
+        "checkedAt": "2026-12-28T16:06:04.052911+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "desy",
+    "checkedAt": "2026-12-28T16:19:40.701478+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-4bd35945176e",
+      "source-775e5bf850f7",
+      "source-a9982f7e56c2"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-4bd35945176e",
+        "checkedAt": "2026-12-28T16:05:49.678912+00:00"
+      },
+      {
+        "sourceId": "source-775e5bf850f7",
+        "checkedAt": "2026-12-28T16:05:51.581352+00:00"
+      },
+      {
+        "sourceId": "source-a9982f7e56c2",
+        "checkedAt": "2026-12-28T16:05:49.859606+00:00"
+      },
+      {
+        "sourceId": "source-e5ba42c53948",
+        "checkedAt": "2026-12-28T16:05:51.860128+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "durham-university",
+    "checkedAt": "2026-12-28T16:19:40.701543+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "3 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-19cbdb644a34",
+      "source-554c38c80000",
+      "source-b6cb1230f9ac"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-19cbdb644a34",
+        "checkedAt": "2026-12-28T16:06:52.988180+00:00"
+      },
+      {
+        "sourceId": "source-3a4d8e011c9a",
+        "checkedAt": "2026-12-28T16:05:52.663674+00:00"
+      },
+      {
+        "sourceId": "source-604fd949d311",
+        "checkedAt": "2026-12-28T16:06:02.921497+00:00"
+      },
+      {
+        "sourceId": "source-707fc778105d",
+        "checkedAt": "2026-12-28T16:06:04.102437+00:00"
+      },
+      {
+        "sourceId": "source-b6cb1230f9ac",
+        "checkedAt": "2026-12-28T16:16:25+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "elte",
+    "checkedAt": "2026-12-28T16:19:40.701607+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-5272d43aac0e"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-24d7b92a63b0",
+        "checkedAt": "2026-12-28T16:05:33.253133+00:00"
+      },
+      {
+        "sourceId": "source-5272d43aac0e",
+        "checkedAt": "2026-12-28T16:05:34.546893+00:00"
+      },
+      {
+        "sourceId": "source-5c214c3196fc",
+        "checkedAt": "2026-12-28T16:06:18.485432+00:00"
+      },
+      {
+        "sourceId": "source-96b2a1fc3254",
+        "checkedAt": "2026-12-28T16:05:35.784408+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "epfl",
+    "checkedAt": "2026-12-28T16:19:40.701674+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-45d0aa1f7c14",
+      "source-6de62612a816",
+      "source-d6bcda16a105"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-45d0aa1f7c14",
+        "checkedAt": "2026-12-28T16:05:39.859269+00:00"
+      },
+      {
+        "sourceId": "source-6027019f7ea0",
+        "checkedAt": "2026-12-28T16:05:52.260919+00:00"
+      },
+      {
+        "sourceId": "source-6de62612a816",
+        "checkedAt": "2026-12-28T16:05:42.690620+00:00"
+      },
+      {
+        "sourceId": "source-d6bcda16a105",
+        "checkedAt": "2026-12-28T16:05:50.873417+00:00"
+      },
+      {
+        "sourceId": "source-fde39c45365f",
+        "checkedAt": "2026-12-28T16:05:44.271077+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "eso-garching",
+    "checkedAt": "2026-12-28T16:19:40.701740+00:00",
+    "outcome": "complete",
+    "coverage": "ESO recruitment portal, 22 of 22 vacancy rows on its single list, screening for research faculty.",
+    "summary": "The ELT Deputy Programme Scientist in Garching closes January 19. Other rows did not establish an additional faculty search.",
+    "limitations": [
+      "Coverage is limited to the specified vacancy lists on the dates checked."
+    ],
+    "directorySourceIds": [
+      "source-7330aef93733"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-3d44322e0173",
+        "checkedAt": "2026-12-28T16:08:21.015493+00:00"
+      },
+      {
+        "sourceId": "source-3f94c4949b3a",
+        "checkedAt": "2026-12-28T16:07:29+00:00"
+      },
+      {
+        "sourceId": "source-7330aef93733",
+        "checkedAt": "2026-12-28T16:11:58+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-7330aef93733"
+    ]
+  },
+  {
+    "institutionId": "federal-university-abc",
+    "checkedAt": "2026-12-28T16:19:40.701819+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0212fe9e0d08",
+      "source-23a3d6e6bca8",
+      "source-4f512ee00020",
+      "source-bf83c7d3e2b6",
+      "source-c6f3a29c0e2c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0212fe9e0d08",
+        "checkedAt": "2026-12-28T16:05:19.721487+00:00"
+      },
+      {
+        "sourceId": "source-23a3d6e6bca8",
+        "checkedAt": "2026-12-28T16:05:22.202867+00:00"
+      },
+      {
+        "sourceId": "source-4f512ee00020",
+        "checkedAt": "2026-12-28T16:05:23.999217+00:00"
+      },
+      {
+        "sourceId": "source-bf83c7d3e2b6",
+        "checkedAt": "2026-12-28T16:05:26.116088+00:00"
+      },
+      {
+        "sourceId": "source-c6f3a29c0e2c",
+        "checkedAt": "2026-12-28T16:05:28.595026+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "florida-state-university",
+    "checkedAt": "2026-12-28T16:19:40.701874+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-bd4c80cd09c9"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1fdd1f4f3e5d",
+        "checkedAt": "2026-12-28T16:05:14.272509+00:00"
+      },
+      {
+        "sourceId": "source-f0cc813619dd",
+        "checkedAt": "2026-12-28T16:06:10.201944+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "george-washington-university",
+    "checkedAt": "2026-12-28T16:19:40.701930+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-49759308f2bc",
+        "checkedAt": "2026-12-28T16:05:34.719187+00:00"
+      },
+      {
+        "sourceId": "source-49ab12f4730a",
+        "checkedAt": "2026-12-28T16:05:56.219783+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "georgia-tech",
+    "checkedAt": "2026-12-28T16:19:40.701991+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-27f3be074a12",
+      "source-2a9f96ccebf3",
+      "source-2da2fc47b426",
+      "source-f70fc5b4d2fe"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2a9f96ccebf3",
+        "checkedAt": "2026-12-28T16:05:21.082623+00:00"
+      },
+      {
+        "sourceId": "source-2da2fc47b426",
+        "checkedAt": "2026-12-28T16:05:55.522486+00:00"
+      },
+      {
+        "sourceId": "source-bd42d5bb275e",
+        "checkedAt": "2026-12-28T16:05:54.706562+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "grinnell-college",
+    "checkedAt": "2026-12-28T16:19:40.702052+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-dbe71983fb4c",
+        "checkedAt": "2026-12-28T16:08:09+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "helsinki-institute-physics",
+    "checkedAt": "2026-12-28T16:19:40.702117+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-027c0a8cb93e",
+      "source-102778ff1f84",
+      "source-6a29a67ead4d",
+      "source-f303bd2d57f0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-027c0a8cb93e",
+        "checkedAt": "2026-12-28T16:06:23.541758+00:00"
+      },
+      {
+        "sourceId": "source-102778ff1f84",
+        "checkedAt": "2026-12-28T16:06:01.138634+00:00"
+      },
+      {
+        "sourceId": "source-6a29a67ead4d",
+        "checkedAt": "2026-12-28T16:06:26.588243+00:00"
+      },
+      {
+        "sourceId": "source-f303bd2d57f0",
+        "checkedAt": "2026-12-28T16:06:01.773411+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "hiroshima-university",
+    "checkedAt": "2026-12-28T16:19:40.702177+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-b9a4bcc60bf3",
+        "checkedAt": "2026-12-28T16:05:35.096880+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "hkust",
+    "checkedAt": "2026-12-28T16:19:40.702238+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-02b3e5972587",
+      "source-0a4852140122",
+      "source-565607abe2f3",
+      "source-b49e390adb23"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-02b3e5972587",
+        "checkedAt": "2026-12-28T16:07:19+00:00"
+      },
+      {
+        "sourceId": "source-0a4852140122",
+        "checkedAt": "2026-12-28T16:07:21+00:00"
+      },
+      {
+        "sourceId": "source-565607abe2f3",
+        "checkedAt": "2026-12-28T16:06:01.627842+00:00"
+      },
+      {
+        "sourceId": "source-b49e390adb23",
+        "checkedAt": "2026-12-28T16:12:04+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "icrr-kashiwa",
+    "checkedAt": "2026-12-28T16:19:40.702293+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-434e629eb76f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-434e629eb76f",
+        "checkedAt": "2026-12-28T16:06:09.896848+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "ictp-saifr",
+    "checkedAt": "2026-12-28T16:19:40.702352+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-2a0497a7a4c4",
+      "source-a3071aae25d7",
+      "source-aeaee72997fa"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2a0497a7a4c4",
+        "checkedAt": "2026-12-28T16:05:34.475999+00:00"
+      },
+      {
+        "sourceId": "source-61747b79380e",
+        "checkedAt": "2026-12-28T16:07:40+00:00"
+      },
+      {
+        "sourceId": "source-a3071aae25d7",
+        "checkedAt": "2026-12-28T16:05:36.213652+00:00"
+      },
+      {
+        "sourceId": "source-aeaee72997fa",
+        "checkedAt": "2026-12-28T16:05:38.289137+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "ictp-trieste",
+    "checkedAt": "2026-12-28T16:19:40.702412+00:00",
+    "outcome": "complete",
+    "coverage": "ICTP Work at ICTP, all international and local recruitment listings on the single page, screened for open HECAP research posts.",
+    "summary": "Open entries concerned rosters and technical assistance. No open HECAP research appointment appeared on this list.",
+    "limitations": [
+      "Coverage is limited to the specified vacancy lists on the dates checked."
+    ],
+    "directorySourceIds": [
+      "source-29d281c2334d"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-29d281c2334d",
+        "checkedAt": "2026-12-28T16:18:09.284329+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-29d281c2334d"
+    ]
+  },
+  {
+    "institutionId": "ifae",
+    "checkedAt": "2026-12-28T16:19:40.702473+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-3d0ed61561ac",
+      "source-4b910fd737a5",
+      "source-55231d7006aa",
+      "source-cfaef6d207a0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "aei-ryc",
+        "checkedAt": "2026-12-28T16:05:53.460522+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "igfae",
+    "checkedAt": "2026-12-28T16:19:40.702536+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-2adf0c3441b2",
+      "source-6b5fcece38d9",
+      "source-9b95b752b436",
+      "source-9dece7c05f96",
+      "source-a91778bf9009"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2c965c7b83a9",
+        "checkedAt": "2026-12-28T16:05:42.887298+00:00"
+      },
+      {
+        "sourceId": "source-45441f44409d",
+        "checkedAt": "2026-12-28T16:05:44.630784+00:00"
+      },
+      {
+        "sourceId": "source-6b5fcece38d9",
+        "checkedAt": "2026-12-28T16:07:00.750331+00:00"
+      },
+      {
+        "sourceId": "source-dd747f06dda6",
+        "checkedAt": "2026-12-28T16:05:46.340091+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "ihep-cas",
+    "checkedAt": "2026-12-28T16:19:40.702607+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 9 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "5 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-08922ee3c1ba",
+      "source-22faf5aa715c",
+      "source-36b19483d408",
+      "source-3d9c9a305a95",
+      "source-40ed279b1902",
+      "source-546ee32f4af1",
+      "source-5503ea4a813c",
+      "source-7aa55634f621",
+      "source-91cad0559e95",
+      "source-a4e176f8af0e",
+      "source-b36141b5cd17",
+      "source-bfc57f35426c",
+      "source-d0064285e7b3",
+      "source-d2dfc4cfe02f",
+      "source-e001da596b39",
+      "source-e00b41715349",
+      "source-f31fb8133e84"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-08922ee3c1ba",
+        "checkedAt": "2026-12-28T16:05:09.788556+00:00"
+      },
+      {
+        "sourceId": "source-36b19483d408",
+        "checkedAt": "2026-12-28T16:05:14.425621+00:00"
+      },
+      {
+        "sourceId": "source-4d42cdc1ff11",
+        "checkedAt": "2026-12-28T16:05:37.780904+00:00"
+      },
+      {
+        "sourceId": "source-546ee32f4af1",
+        "checkedAt": "2026-12-28T16:05:16.817522+00:00"
+      },
+      {
+        "sourceId": "source-7aa55634f621",
+        "checkedAt": "2026-12-28T16:05:12.212004+00:00"
+      },
+      {
+        "sourceId": "source-a4e176f8af0e",
+        "checkedAt": "2026-12-28T16:05:53.124696+00:00"
+      },
+      {
+        "sourceId": "source-b36141b5cd17",
+        "checkedAt": "2026-12-28T16:05:18.978824+00:00"
+      },
+      {
+        "sourceId": "source-cf8acf1c8536",
+        "checkedAt": "2026-12-28T16:05:56.235399+00:00"
+      },
+      {
+        "sourceId": "source-d2dfc4cfe02f",
+        "checkedAt": "2026-12-28T16:05:21.399832+00:00"
+      },
+      {
+        "sourceId": "source-e001da596b39",
+        "checkedAt": "2026-12-28T16:05:25.822508+00:00"
+      },
+      {
+        "sourceId": "source-e00b41715349",
+        "checkedAt": "2026-12-28T16:05:55.027784+00:00"
+      },
+      {
+        "sourceId": "source-ea9df1e1ab1e",
+        "checkedAt": "2026-12-28T16:06:05.609625+00:00"
+      },
+      {
+        "sourceId": "source-ec0bcbaad2fe",
+        "checkedAt": "2026-12-28T16:06:07.131540+00:00"
+      },
+      {
+        "sourceId": "source-f31fb8133e84",
+        "checkedAt": "2026-12-28T16:05:23.648457+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "iit-madras",
+    "checkedAt": "2026-12-28T16:19:40.702675+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-198898899ed7",
+      "source-2049783e7a38",
+      "source-6b95102e3231",
+      "source-6fc7710e5cad",
+      "source-9ba1ec81e1c4",
+      "source-b844a9ba1236",
+      "source-c1a5488a47c1"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-198898899ed7",
+        "checkedAt": "2026-12-28T16:06:03.045565+00:00"
+      },
+      {
+        "sourceId": "source-2049783e7a38",
+        "checkedAt": "2026-12-28T16:06:05.424754+00:00"
+      },
+      {
+        "sourceId": "source-6b95102e3231",
+        "checkedAt": "2026-12-28T16:06:03.158002+00:00"
+      },
+      {
+        "sourceId": "source-9ba1ec81e1c4",
+        "checkedAt": "2026-12-28T16:06:09.213857+00:00"
+      },
+      {
+        "sourceId": "source-b844a9ba1236",
+        "checkedAt": "2026-12-28T16:06:04.433614+00:00"
+      },
+      {
+        "sourceId": "source-e59e794b61a5",
+        "checkedAt": "2026-12-28T16:07:09.843685+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "imperial-college-london",
+    "checkedAt": "2026-12-28T16:19:40.702741+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "3 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-019793a6a784",
+      "source-1ea8777c3ef3",
+      "source-2e73a33989ed",
+      "source-4abfc7034cdc",
+      "source-71fe417d1501",
+      "source-7368325cdc63",
+      "source-871cca6e5500",
+      "source-922cdac5a1e4",
+      "source-e73c40f72b53",
+      "source-e94d0521847e",
+      "source-fad02182d75d"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-019793a6a784",
+        "checkedAt": "2026-12-28T16:05:43.013535+00:00"
+      },
+      {
+        "sourceId": "source-4abfc7034cdc",
+        "checkedAt": "2026-12-28T16:06:59.210006+00:00"
+      },
+      {
+        "sourceId": "source-71fe417d1501",
+        "checkedAt": "2026-12-28T16:06:16.927688+00:00"
+      },
+      {
+        "sourceId": "source-7368325cdc63",
+        "checkedAt": "2026-12-28T16:07:02.277767+00:00"
+      },
+      {
+        "sourceId": "source-871cca6e5500",
+        "checkedAt": "2026-12-28T16:06:20.037266+00:00"
+      },
+      {
+        "sourceId": "source-922cdac5a1e4",
+        "checkedAt": "2026-12-28T16:05:41.798480+00:00"
+      },
+      {
+        "sourceId": "source-e94d0521847e",
+        "checkedAt": "2026-12-28T16:07:11.356180+00:00"
+      },
+      {
+        "sourceId": "source-fad02182d75d",
+        "checkedAt": "2026-12-28T16:05:44.191653+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "iop-bhubaneswar",
+    "checkedAt": "2026-12-28T16:19:40.702798+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-35f6965f0963",
+      "source-871d432d25ec"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-35f6965f0963",
+        "checkedAt": "2026-12-28T16:05:42.364455+00:00"
+      },
+      {
+        "sourceId": "source-871d432d25ec",
+        "checkedAt": "2026-12-28T16:05:48.627216+00:00"
+      },
+      {
+        "sourceId": "source-a406a694e409",
+        "checkedAt": "2026-12-28T16:05:46.204569+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "itp-chinese-academy-sciences",
+    "checkedAt": "2026-12-28T16:19:40.702854+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-d47bc6536ea8",
+        "checkedAt": "2026-12-28T16:06:00.992023+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "james-madison",
+    "checkedAt": "2026-12-28T16:19:40.702918+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-20b204f422a2",
+      "source-59abf896e8f8",
+      "source-70769475c860",
+      "source-7351354ac384",
+      "source-77c98a46829b",
+      "source-c20571552e35",
+      "source-de60cbacd041"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1dc2afc552d4",
+        "checkedAt": "2026-12-28T16:05:55.060159+00:00"
+      },
+      {
+        "sourceId": "source-20b204f422a2",
+        "checkedAt": "2026-12-28T16:12:31+00:00"
+      },
+      {
+        "sourceId": "source-c20571552e35",
+        "checkedAt": "2026-12-28T16:06:05.669447+00:00"
+      },
+      {
+        "sourceId": "source-de60cbacd041",
+        "checkedAt": "2026-12-28T16:12:09+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "jaxa-isas-sagamihara",
+    "checkedAt": "2026-12-28T16:19:40.702980+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-25dbc62f56a9",
+      "source-c2d9f6379a42",
+      "source-eb0bd371f4cc"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-eb0bd371f4cc",
+        "checkedAt": "2026-12-28T16:06:01.398492+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "jilin-university",
+    "checkedAt": "2026-12-28T16:19:40.703043+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "4 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-1504cbd84660",
+      "source-24e5e4faae16",
+      "source-3bee74ff9505",
+      "source-40c4dc00ea0d",
+      "source-d4c16030a61a",
+      "source-ebfd5336f40f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1504cbd84660",
+        "checkedAt": "2026-12-28T16:05:09.645697+00:00"
+      },
+      {
+        "sourceId": "source-24e5e4faae16",
+        "checkedAt": "2026-12-28T16:05:17.919996+00:00"
+      },
+      {
+        "sourceId": "source-40c4dc00ea0d",
+        "checkedAt": "2026-12-28T16:06:07.469944+00:00"
+      },
+      {
+        "sourceId": "source-d4c16030a61a",
+        "checkedAt": "2026-12-28T16:06:07.264446+00:00"
+      },
+      {
+        "sourceId": "source-ebfd5336f40f",
+        "checkedAt": "2026-12-28T16:06:07.493269+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "johns-hopkins",
+    "checkedAt": "2026-12-28T16:19:40.703107+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-8c68d269d3ba",
+      "source-bfda4ef37627",
+      "source-e42854fb1d44"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-8c68d269d3ba",
+        "checkedAt": "2026-12-28T16:05:17.188215+00:00"
+      },
+      {
+        "sourceId": "source-8d233c86f021",
+        "checkedAt": "2026-12-28T16:06:06.409133+00:00"
+      },
+      {
+        "sourceId": "source-bfda4ef37627",
+        "checkedAt": "2026-12-28T16:08:01+00:00"
+      },
+      {
+        "sourceId": "source-e42854fb1d44",
+        "checkedAt": "2026-12-28T16:05:59.419096+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "kanazawa-university",
+    "checkedAt": "2026-12-28T16:19:40.703168+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-a58d6f61a0df",
+        "checkedAt": "2026-12-28T16:05:33.294470+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "kavli-ipmu",
+    "checkedAt": "2026-12-28T16:19:40.703227+00:00",
+    "outcome": "complete",
+    "coverage": "Kavli IPMU Job Opportunities, entire Scientific Staff section on the unpaginated page.",
+    "summary": "The institute explicitly reports no current scientific staff openings. JSPS visiting and postdoctoral fellowships are separate.",
+    "limitations": [
+      "Coverage is limited to the specified vacancy lists on the dates checked."
+    ],
+    "directorySourceIds": [
+      "source-4f3e96e77a34"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-4f3e96e77a34",
+        "checkedAt": "2026-12-28T16:18:09.484955+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-4f3e96e77a34"
+    ]
+  },
+  {
+    "institutionId": "kek-multicampus",
+    "checkedAt": "2026-12-28T16:19:40.703282+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-162be672afd7",
+      "source-c94dbc10d72c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-162be672afd7",
+        "checkedAt": "2026-12-28T16:05:17.359497+00:00"
+      },
+      {
+        "sourceId": "source-c94dbc10d72c",
+        "checkedAt": "2026-12-28T16:05:12.403308+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "kek-tokai",
+    "checkedAt": "2026-12-28T16:19:40.703336+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-162be672afd7",
+      "source-553802c0f38d",
+      "source-c4ac888fa0a5"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-162be672afd7",
+        "checkedAt": "2026-12-28T16:05:17.359497+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "kek-tsukuba",
+    "checkedAt": "2026-12-28T16:19:40.703401+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-083231bec761",
+      "source-0e5037a7d40b",
+      "source-162be672afd7",
+      "source-1cf295615ed6",
+      "source-eca436765c3c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-162be672afd7",
+        "checkedAt": "2026-12-28T16:05:17.359497+00:00"
+      },
+      {
+        "sourceId": "source-37baa4327a75",
+        "checkedAt": "2026-12-28T16:05:09.551069+00:00"
+      },
+      {
+        "sourceId": "source-481ea35755b9",
+        "checkedAt": "2026-12-28T16:05:10.531816+00:00"
+      },
+      {
+        "sourceId": "source-636e70feba32",
+        "checkedAt": "2026-12-28T16:05:19.594818+00:00"
+      },
+      {
+        "sourceId": "source-eca436765c3c",
+        "checkedAt": "2026-12-28T16:05:14.308050+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "kings-college-london",
+    "checkedAt": "2026-12-28T16:19:40.703463+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-40b659999a0d",
+      "source-72cebdccf7a6"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-40b659999a0d",
+        "checkedAt": "2026-12-28T16:05:30.110409+00:00"
+      },
+      {
+        "sourceId": "source-72cebdccf7a6",
+        "checkedAt": "2026-12-28T16:05:57.288557+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "kth-royal-institute-technology",
+    "checkedAt": "2026-12-28T16:19:40.703526+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-9a211adacd3c",
+      "source-fd7b9813c12a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-9a211adacd3c",
+        "checkedAt": "2026-12-28T16:05:50.082899+00:00"
+      },
+      {
+        "sourceId": "source-fd7b9813c12a",
+        "checkedAt": "2026-12-28T16:06:00.577014+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "kyoto-university",
+    "checkedAt": "2026-12-28T16:19:40.703596+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-dd7f587bf08b"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1e7a12c7e00d",
+        "checkedAt": "2026-12-28T16:05:56.392692+00:00"
+      },
+      {
+        "sourceId": "source-dd7f587bf08b",
+        "checkedAt": "2026-12-28T16:08:47.429574+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "lehigh",
+    "checkedAt": "2026-12-28T16:19:40.703661+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0bbb01cd7e99",
+      "source-8afad470e8a7",
+      "source-ac76661b07d9"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-7b46f2fbc0b7",
+        "checkedAt": "2026-12-28T16:05:43.908351+00:00"
+      },
+      {
+        "sourceId": "source-8afad470e8a7",
+        "checkedAt": "2026-12-28T16:05:47.032209+00:00"
+      },
+      {
+        "sourceId": "source-fbcc287218eb",
+        "checkedAt": "2026-12-28T16:05:24.858040+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "leiden-university",
+    "checkedAt": "2026-12-28T16:19:40.703814+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-87fdb8752e5f",
+        "checkedAt": "2026-12-28T16:06:00.262518+00:00"
+      },
+      {
+        "sourceId": "source-c79ef0e4444c",
+        "checkedAt": "2026-12-28T16:08:25+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "louisiana-state-university",
+    "checkedAt": "2026-12-28T16:19:40.703891+00:00",
+    "outcome": "blocked",
+    "coverage": "Attempted the listed sources. No usable recruitment content was obtained from those checks.",
+    "summary": "No new determination of availability. Existing evidence and deadlines are retained.",
+    "limitations": [
+      "The attempted sources need another check. No closure inferred."
+    ],
+    "directorySourceIds": [
+      "source-2e8b4d085694",
+      "source-3a195e767849",
+      "source-8c5c64b731c6",
+      "source-be8a49d2a900"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-36614bbe6f2a",
+        "checkedAt": "2026-12-28T16:16:53+00:00"
+      },
+      {
+        "sourceId": "source-3a195e767849",
+        "checkedAt": "2026-12-28T16:16:22+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "marietta-blau-institute",
+    "checkedAt": "2026-12-28T16:19:40.703953+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-4ad439b3e503",
+        "checkedAt": "2026-12-28T16:05:36.248099+00:00"
+      },
+      {
+        "sourceId": "source-7fe164f17165",
+        "checkedAt": "2026-12-28T16:05:47.692075+00:00"
+      },
+      {
+        "sourceId": "source-9ea21eb5c79f",
+        "checkedAt": "2026-12-28T16:05:51.564140+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "masaryk-university",
+    "checkedAt": "2026-12-28T16:19:40.704018+00:00",
+    "outcome": "blocked",
+    "coverage": "Attempted the listed sources. No usable recruitment content was obtained from those checks.",
+    "summary": "No new determination of availability. Existing evidence and deadlines are retained.",
+    "limitations": [
+      "The attempted sources need another check. No closure inferred."
+    ],
+    "directorySourceIds": [
+      "source-67a4a5792f2c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-67a4a5792f2c",
+        "checkedAt": "2026-12-28T16:06:00.276167+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "maynooth-university",
+    "checkedAt": "2026-12-28T16:19:40.704091+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-e60fd45f139a",
+      "source-f2a8aa823333"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-155f7170ecf5",
+        "checkedAt": "2026-12-28T16:05:27.938350+00:00"
+      },
+      {
+        "sourceId": "source-e60fd45f139a",
+        "checkedAt": "2026-12-28T16:05:49.448107+00:00"
+      },
+      {
+        "sourceId": "source-f2a8aa823333",
+        "checkedAt": "2026-12-28T16:05:48.484880+00:00"
+      },
+      {
+        "sourceId": "source-facbcaed5541",
+        "checkedAt": "2026-12-28T16:08:23+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "mcgill",
+    "checkedAt": "2026-12-28T16:19:40.704157+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-76b9168ae78b",
+      "source-98d3ce503398"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-76b9168ae78b",
+        "checkedAt": "2026-12-28T16:05:49.096698+00:00"
+      },
+      {
+        "sourceId": "source-8f4fafacd05d",
+        "checkedAt": "2026-12-28T16:05:57.652676+00:00"
+      },
+      {
+        "sourceId": "source-98d3ce503398",
+        "checkedAt": "2026-12-28T16:05:47.983466+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "michigan-ann-arbor",
+    "checkedAt": "2026-12-28T16:19:40.704230+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "3 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0de3fae08739",
+      "source-1abc8ad038f1",
+      "source-6c006fa5dd23"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1abc8ad038f1",
+        "checkedAt": "2026-12-28T16:05:51.670755+00:00"
+      },
+      {
+        "sourceId": "source-6c006fa5dd23",
+        "checkedAt": "2026-12-28T16:05:52.583103+00:00"
+      },
+      {
+        "sourceId": "source-c09d962a1c87",
+        "checkedAt": "2026-12-28T16:05:20.976583+00:00"
+      },
+      {
+        "sourceId": "source-dd2ee6a5575f",
+        "checkedAt": "2026-12-28T16:05:58.653000+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "mit",
+    "checkedAt": "2026-12-28T16:19:40.704306+00:00",
+    "outcome": "blocked",
+    "coverage": "Attempted the listed sources. No usable recruitment content was obtained from those checks.",
+    "summary": "No new determination of availability. Existing evidence and deadlines are retained.",
+    "limitations": [
+      "The attempted sources need another check. No closure inferred."
+    ],
+    "directorySourceIds": [
+      "source-bd4e952202e6",
+      "source-d06c4534a738",
+      "source-fbd0cce5ef6d"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-d06c4534a738",
+        "checkedAt": "2026-12-28T16:06:04.522027+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "msu-itmp",
+    "checkedAt": "2026-12-28T16:19:40.704381+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-970b9787ef60"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1ce783ec4168",
+        "checkedAt": "2026-12-28T16:07:23+00:00"
+      },
+      {
+        "sourceId": "source-970b9787ef60",
+        "checkedAt": "2026-12-28T16:06:00.978283+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "nagoya-physics",
+    "checkedAt": "2026-12-28T16:19:40.704439+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-f7c8e23feeed"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-ee1678aaa4b9",
+        "checkedAt": "2026-12-28T16:05:29.793854+00:00"
+      },
+      {
+        "sourceId": "source-f7c8e23feeed",
+        "checkedAt": "2026-12-28T16:06:00.124475+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "nanjing-university",
+    "checkedAt": "2026-12-28T16:19:40.704511+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "Verified 1 faculty search. Faculty Positions in Particle Physics and Technology",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-19451360391a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-19451360391a",
+        "checkedAt": "2026-12-28T16:11:56+00:00"
+      },
+      {
+        "sourceId": "source-4c658b6a7ddb",
+        "checkedAt": "2026-12-28T16:10:30.570192+00:00"
+      },
+      {
+        "sourceId": "source-63b64a4d3d15",
+        "checkedAt": "2026-12-28T16:04:51.810757+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "naoj-mitaka",
+    "checkedAt": "2026-12-28T16:19:40.704586+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-42e7a599a4fd"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-42e7a599a4fd",
+        "checkedAt": "2026-12-28T16:05:57.241839+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "national-cheng-kung",
+    "checkedAt": "2026-12-28T16:19:40.704657+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-746beb9c0b1b",
+      "source-87b1907006c6"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-746beb9c0b1b",
+        "checkedAt": "2026-12-28T16:07:46+00:00"
+      },
+      {
+        "sourceId": "source-87b1907006c6",
+        "checkedAt": "2026-12-28T16:06:01.564339+00:00"
+      },
+      {
+        "sourceId": "source-c2e4e87d437d",
+        "checkedAt": "2026-12-28T16:05:29.024508+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "national-taiwan-university",
+    "checkedAt": "2026-12-28T16:19:40.704718+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-23b8ab2e6730",
+      "source-a8224d875a1d",
+      "source-f149cb86e5f4"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-059ce1be5409",
+        "checkedAt": "2026-12-28T16:05:44.616089+00:00"
+      },
+      {
+        "sourceId": "source-23b8ab2e6730",
+        "checkedAt": "2026-12-28T16:05:56.651615+00:00"
+      },
+      {
+        "sourceId": "source-50d7f6e05785",
+        "checkedAt": "2026-12-28T16:07:36+00:00"
+      },
+      {
+        "sourceId": "source-a8224d875a1d",
+        "checkedAt": "2026-12-28T16:05:42.861421+00:00"
+      },
+      {
+        "sourceId": "source-f149cb86e5f4",
+        "checkedAt": "2026-12-28T16:05:46.128017+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "national-tsing-hua-university",
+    "checkedAt": "2026-12-28T16:19:40.704775+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-1b0c5db932c5",
+      "source-291b9b42ca9d",
+      "source-30e387666a6b",
+      "source-60a0ea6e1b87",
+      "source-6d883cea149d",
+      "source-904b9ca6a039",
+      "source-9c5f6a06f1ca",
+      "source-cc2d95d60065",
+      "source-cce3876f7389",
+      "source-d35eaad3806e",
+      "source-e8135e220bb7"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-30e387666a6b",
+        "checkedAt": "2026-12-28T16:05:41.277811+00:00"
+      },
+      {
+        "sourceId": "source-60a0ea6e1b87",
+        "checkedAt": "2026-12-28T16:05:44.126928+00:00"
+      },
+      {
+        "sourceId": "source-6d883cea149d",
+        "checkedAt": "2026-12-28T16:05:45.962110+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "national-yang-ming-chiao-tung",
+    "checkedAt": "2026-12-28T16:19:40.704836+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-236c3105e6fe",
+      "source-3b98e68ca141",
+      "source-406226a10ed4",
+      "source-7c1ef0720090",
+      "source-7dc541b104d7"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-236c3105e6fe",
+        "checkedAt": "2026-12-28T16:05:41.213520+00:00"
+      },
+      {
+        "sourceId": "source-3b98e68ca141",
+        "checkedAt": "2026-12-28T16:11:51+00:00"
+      },
+      {
+        "sourceId": "source-7c1ef0720090",
+        "checkedAt": "2026-12-28T16:05:34.881326+00:00"
+      },
+      {
+        "sourceId": "source-7dc541b104d7",
+        "checkedAt": "2026-12-28T16:05:38.047360+00:00"
+      },
+      {
+        "sourceId": "source-daade525bb22",
+        "checkedAt": "2026-12-28T16:12:51+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "northern-illinois",
+    "checkedAt": "2026-12-28T16:19:40.704898+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "Verified 1 faculty search. Assistant Professor of Physics in Experimental Quantum Physics",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-9b0917a7d3c8"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1a7648c44be9",
+        "checkedAt": "2026-12-28T16:04:52.222855+00:00"
+      },
+      {
+        "sourceId": "source-8286de8f7da6",
+        "checkedAt": "2026-12-28T16:04:52.969590+00:00"
+      },
+      {
+        "sourceId": "source-9b0917a7d3c8",
+        "checkedAt": "2026-12-28T16:12:02+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "nuclear-physics-institute-cas",
+    "checkedAt": "2026-12-28T16:19:40.704965+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-5b24ba53b5ef",
+      "source-8daf45e62f08",
+      "source-a2e86e11ec37"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5b24ba53b5ef",
+        "checkedAt": "2026-12-28T16:06:21.976984+00:00"
+      },
+      {
+        "sourceId": "source-8daf45e62f08",
+        "checkedAt": "2026-12-28T16:06:02.403728+00:00"
+      },
+      {
+        "sourceId": "source-a2e86e11ec37",
+        "checkedAt": "2026-12-28T16:06:25.075955+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "ohio-state",
+    "checkedAt": "2026-12-28T16:19:40.705040+00:00",
+    "outcome": "blocked",
+    "coverage": "Attempted the listed sources. No usable recruitment content was obtained from those checks.",
+    "summary": "No new determination of availability. Existing evidence and deadlines are retained.",
+    "limitations": [
+      "The attempted sources need another check. No closure inferred."
+    ],
+    "directorySourceIds": [
+      "source-030e4d153662",
+      "source-36b7365a3a1d",
+      "source-54bb3190809b",
+      "source-54c01505a8b5",
+      "source-7428befd0371",
+      "source-c4848dddba3c",
+      "source-da3f7d1a5ab3",
+      "source-e47c08c8b197",
+      "source-e988b7682394",
+      "source-f8065ee40210"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0f7f30566d2f",
+        "checkedAt": "2026-12-28T16:05:31.733180+00:00"
+      },
+      {
+        "sourceId": "source-36b7365a3a1d",
+        "checkedAt": "2026-12-28T16:05:29.820590+00:00"
+      },
+      {
+        "sourceId": "source-54bb3190809b",
+        "checkedAt": "2026-12-28T16:05:32.640453+00:00"
+      },
+      {
+        "sourceId": "source-f06894f7be37",
+        "checkedAt": "2026-12-28T16:05:30.747232+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "oklahoma",
+    "checkedAt": "2026-12-28T16:19:40.705112+00:00",
+    "outcome": "complete",
+    "coverage": "Oklahoma Physics and Astronomy, entire Faculty Positions section on the single vacancy page.",
+    "summary": "Two faculty listings cover the teaching and experimental HEP positions already mapped. The January 2 and November 14 dates are consideration dates.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "Coverage is limited to the specified vacancy lists on the dates checked."
+    ],
+    "directorySourceIds": [
+      "source-7d5f722047fe"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-63c1ad45e132",
+        "checkedAt": "2026-12-28T16:07:40+00:00"
+      },
+      {
+        "sourceId": "source-7d5f722047fe",
+        "checkedAt": "2026-12-28T16:05:57.415150+00:00"
+      },
+      {
+        "sourceId": "source-c98e47e8a2f0",
+        "checkedAt": "2026-12-28T16:12:24+00:00"
+      },
+      {
+        "sourceId": "source-e16f435343ed",
+        "checkedAt": "2026-12-28T16:05:23.022491+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-7d5f722047fe"
+    ]
+  },
+  {
+    "institutionId": "penn-state-university-park",
+    "checkedAt": "2026-12-28T16:19:40.705181+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "3 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-92298534f83f",
+      "source-cf0a13e01f21",
+      "source-de00024c8380"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2c8a7152bad0",
+        "checkedAt": "2026-12-28T16:05:34.232126+00:00"
+      },
+      {
+        "sourceId": "source-7dc77c4ca691",
+        "checkedAt": "2026-12-28T16:05:35.160976+00:00"
+      },
+      {
+        "sourceId": "source-a3cb874e429b",
+        "checkedAt": "2026-12-28T16:07:55+00:00"
+      },
+      {
+        "sourceId": "source-cf0a13e01f21",
+        "checkedAt": "2026-12-28T16:12:34+00:00"
+      },
+      {
+        "sourceId": "source-de00024c8380",
+        "checkedAt": "2026-12-28T16:12:47+00:00"
+      },
+      {
+        "sourceId": "source-e5679ac7bc07",
+        "checkedAt": "2026-12-28T16:05:36.071312+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "purdue",
+    "checkedAt": "2026-12-28T16:19:40.705245+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-72ddb0dd1611",
+      "source-748b937d1a45",
+      "source-e53fdad2cca6"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-635ef7b4362f",
+        "checkedAt": "2026-12-28T16:05:57.225609+00:00"
+      },
+      {
+        "sourceId": "source-748b937d1a45",
+        "checkedAt": "2026-12-28T16:07:46+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "rice-university",
+    "checkedAt": "2026-12-28T16:19:40.705321+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-03cb0a76e99e",
+      "source-4888263dabf6",
+      "source-6acec7cd59f6",
+      "source-8f18190062fd"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-8f18190062fd",
+        "checkedAt": "2026-12-28T16:12:28+00:00"
+      },
+      {
+        "sourceId": "source-a88a59ead1f3",
+        "checkedAt": "2026-12-28T16:05:19.021768+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "rikkyo-tokyo",
+    "checkedAt": "2026-12-28T16:19:40.705379+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-6d31be9cef30",
+      "source-d022396acee4"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-d022396acee4",
+        "checkedAt": "2026-12-28T16:05:59.125978+00:00"
+      },
+      {
+        "sourceId": "source-f77ec2296ea4",
+        "checkedAt": "2026-12-28T16:05:31.546046+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "rome-tor-vergata",
+    "checkedAt": "2026-12-28T16:19:40.705454+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0c5654de0fa7",
+      "source-21bb31731825",
+      "source-470ca28cc990"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0c5654de0fa7",
+        "checkedAt": "2026-12-28T16:18:09.738665+00:00"
+      },
+      {
+        "sourceId": "source-21bb31731825",
+        "checkedAt": "2026-12-28T16:18:08.822781+00:00"
+      },
+      {
+        "sourceId": "source-470ca28cc990",
+        "checkedAt": "2026-12-28T16:18:11.419172+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "rwth-aachen",
+    "checkedAt": "2026-12-28T16:19:40.705521+00:00",
+    "outcome": "blocked",
+    "coverage": "Attempted the listed sources. No usable recruitment content was obtained from those checks.",
+    "summary": "No new determination of availability. Existing evidence and deadlines are retained.",
+    "limitations": [
+      "The attempted sources need another check. No closure inferred."
+    ],
+    "directorySourceIds": [
+      "source-2426aa49dd3f",
+      "source-7a82a261843f",
+      "source-7b59da0047d3",
+      "source-a42ddf0e6cd1"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2426aa49dd3f",
+        "checkedAt": "2026-12-28T16:06:05.036931+00:00"
+      },
+      {
+        "sourceId": "source-7a82a261843f",
+        "checkedAt": "2026-12-28T16:07:05.307751+00:00"
+      },
+      {
+        "sourceId": "source-a42ddf0e6cd1",
+        "checkedAt": "2026-12-28T16:06:03.579765+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "sapienza-university-rome",
+    "checkedAt": "2026-12-28T16:19:40.705588+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-8e92f6ea73e6",
+      "source-ae29f2cd630f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-8e92f6ea73e6",
+        "checkedAt": "2026-12-28T16:18:09.692592+00:00"
+      },
+      {
+        "sourceId": "source-ae29f2cd630f",
+        "checkedAt": "2026-12-28T16:18:09.144036+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "scripps-pitzer-natural-sciences",
+    "checkedAt": "2026-12-28T16:19:40.705651+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-e048112ebd89",
+      "source-f55836612e80"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-14809006faca",
+        "checkedAt": "2026-12-28T16:05:08.895795+00:00"
+      },
+      {
+        "sourceId": "source-b8fde9437aaf",
+        "checkedAt": "2026-12-28T16:07:59+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "seoul-national-university",
+    "checkedAt": "2026-12-28T16:19:40.705723+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "Verified 1 faculty search. Full-time Faculty in Experimental Nuclear Physics",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-96a5a53018c6"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-6459831cd829",
+        "checkedAt": "2026-12-28T16:06:00+00:00"
+      },
+      {
+        "sourceId": "source-777651c84503",
+        "checkedAt": "2026-12-28T16:06:16+00:00"
+      },
+      {
+        "sourceId": "source-948ae6a989f0",
+        "checkedAt": "2026-12-28T16:07:02+00:00"
+      },
+      {
+        "sourceId": "source-96a5a53018c6",
+        "checkedAt": "2026-12-28T16:07:21+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "sgt-university",
+    "checkedAt": "2026-12-28T16:19:40.705782+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-28440de2153b",
+      "source-73757e2bbd64",
+      "source-fd9c424c9779"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-28440de2153b",
+        "checkedAt": "2026-12-28T16:05:19.441602+00:00"
+      },
+      {
+        "sourceId": "source-73757e2bbd64",
+        "checkedAt": "2026-12-28T16:05:42.381095+00:00"
+      },
+      {
+        "sourceId": "source-fd9c424c9779",
+        "checkedAt": "2026-12-28T16:06:04.651444+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "shinshu-university",
+    "checkedAt": "2026-12-28T16:19:40.705847+00:00",
+    "outcome": "complete",
+    "coverage": "Shinshu University Faculty of Science, Japanese recruitment page, all entries on the single page.",
+    "summary": "The particle theory tenure-track post lists February 4, 2027. The earlier cosmic-ray and high-energy physics call is already archived.",
+    "limitations": [
+      "Coverage is limited to the specified vacancy lists on the dates checked."
+    ],
+    "directorySourceIds": [
+      "source-09f03ecc5112",
+      "source-0b2176be27a0",
+      "source-1d920f643fd8",
+      "source-425f34ac7a47",
+      "source-a758a17514fb",
+      "source-f34080163a2c"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-09f03ecc5112",
+        "checkedAt": "2026-12-28T16:05:18.038598+00:00"
+      },
+      {
+        "sourceId": "source-0b2176be27a0",
+        "checkedAt": "2026-12-28T16:05:16.467142+00:00"
+      },
+      {
+        "sourceId": "source-285d11a1654b",
+        "checkedAt": "2026-12-28T16:05:09.312142+00:00"
+      },
+      {
+        "sourceId": "source-5823640765db",
+        "checkedAt": "2026-12-28T16:05:11.483117+00:00"
+      },
+      {
+        "sourceId": "source-a758a17514fb",
+        "checkedAt": "2026-12-28T16:05:13.275884+00:00"
+      },
+      {
+        "sourceId": "source-f34080163a2c",
+        "checkedAt": "2026-12-28T16:05:14.909850+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-09f03ecc5112"
+    ]
+  },
+  {
+    "institutionId": "simon-fraser",
+    "checkedAt": "2026-12-28T16:19:40.705911+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-91eca797df6e"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-91eca797df6e",
+        "checkedAt": "2026-12-28T16:05:57.989558+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "smithsonian-astrophysical-observatory",
+    "checkedAt": "2026-12-28T16:19:40.705976+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "Verified 1 faculty search. Permanent Track Research Astronomer",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-943d0b1d5b54"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-943d0b1d5b54",
+        "checkedAt": "2026-12-28T16:11:55+00:00"
+      },
+      {
+        "sourceId": "source-f9cefe30778f",
+        "checkedAt": "2026-12-28T16:08:07+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "south-dakota-mines",
+    "checkedAt": "2026-12-28T16:19:40.706038+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-5b0d203cbfc3",
+        "checkedAt": "2026-12-28T16:05:46.452088+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "southern-methodist",
+    "checkedAt": "2026-12-28T16:19:40.706100+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-24d351b75b24",
+      "source-70288d2f51b1",
+      "source-dcd62b1d3882"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-24d351b75b24",
+        "checkedAt": "2026-12-28T16:06:06.124022+00:00"
+      },
+      {
+        "sourceId": "source-819a33aaec41",
+        "checkedAt": "2026-12-28T16:05:15.347830+00:00"
+      },
+      {
+        "sourceId": "source-dcd62b1d3882",
+        "checkedAt": "2026-12-28T16:12:41+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "srm-university-ap",
+    "checkedAt": "2026-12-28T16:19:40.706165+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-f66d39ba00db"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-3aebf646f920",
+        "checkedAt": "2026-12-28T16:06:57.682136+00:00"
+      },
+      {
+        "sourceId": "source-72415b80ecb6",
+        "checkedAt": "2026-12-28T16:05:56.582478+00:00"
+      },
+      {
+        "sourceId": "source-de42aabae805",
+        "checkedAt": "2026-12-28T16:06:13.598232+00:00"
+      },
+      {
+        "sourceId": "source-f66d39ba00db",
+        "checkedAt": "2026-12-28T16:05:53.704620+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "stony-brook-university",
+    "checkedAt": "2026-12-28T16:19:40.706225+00:00",
+    "outcome": "blocked",
+    "coverage": "Attempted the listed sources. No usable recruitment content was obtained from those checks.",
+    "summary": "No new determination of availability. Existing evidence and deadlines are retained.",
+    "limitations": [
+      "The attempted sources need another check. No closure inferred."
+    ],
+    "directorySourceIds": [
+      "source-10cb24e9665f",
+      "source-140c081397cc",
+      "source-5a5fa3a1e80f",
+      "source-5c9cd621f858"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5a5fa3a1e80f",
+        "checkedAt": "2026-12-28T16:05:52.020906+00:00"
+      },
+      {
+        "sourceId": "source-5c9cd621f858",
+        "checkedAt": "2026-12-28T16:05:27.908210+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "swarthmore-college",
+    "checkedAt": "2026-12-28T16:19:40.706280+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-236244664e4d",
+        "checkedAt": "2026-12-28T16:05:09.826307+00:00"
+      },
+      {
+        "sourceId": "source-4d60f836977c",
+        "checkedAt": "2026-12-28T16:07:35+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "tdli-sjtu",
+    "checkedAt": "2026-12-28T16:19:40.706337+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-109ec5023450",
+      "source-655be499317c",
+      "source-780cd7eefb80",
+      "source-8c272d2abb01",
+      "source-ade102d95da8"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-655be499317c",
+        "checkedAt": "2026-12-28T16:07:42+00:00"
+      },
+      {
+        "sourceId": "source-780cd7eefb80",
+        "checkedAt": "2026-12-28T16:07:49+00:00"
+      },
+      {
+        "sourceId": "source-8c272d2abb01",
+        "checkedAt": "2026-12-28T16:05:59.172413+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "tel-aviv-university",
+    "checkedAt": "2026-12-28T16:19:40.706395+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-cd17862a9593",
+      "source-f16c899bc6e3"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-cd17862a9593",
+        "checkedAt": "2026-12-28T16:12:19+00:00"
+      },
+      {
+        "sourceId": "source-f16c899bc6e3",
+        "checkedAt": "2026-12-28T16:12:26+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "tennessee-tech",
+    "checkedAt": "2026-12-28T16:19:40.706462+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "4 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-69745461e3ff",
+      "source-ac612f46fb18"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5ea6fa509f1c",
+        "checkedAt": "2026-12-28T16:05:38.497803+00:00"
+      },
+      {
+        "sourceId": "source-69745461e3ff",
+        "checkedAt": "2026-12-28T16:05:37.021498+00:00"
+      },
+      {
+        "sourceId": "source-a0684fd9e695",
+        "checkedAt": "2026-12-28T16:05:35.565577+00:00"
+      },
+      {
+        "sourceId": "source-ac612f46fb18",
+        "checkedAt": "2026-12-28T16:05:59.310106+00:00"
+      },
+      {
+        "sourceId": "source-c344b1bc01f9",
+        "checkedAt": "2026-12-28T16:08:01+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "texas-tech-university",
+    "checkedAt": "2026-12-28T16:19:40.706527+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-4f3a94845958"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-38df584fe5ea",
+        "checkedAt": "2026-12-28T16:05:25.777525+00:00"
+      },
+      {
+        "sourceId": "source-4f3a94845958",
+        "checkedAt": "2026-12-28T16:05:56.628959+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "tifr-mumbai",
+    "checkedAt": "2026-12-28T16:19:40.706593+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-3ba051a37ffe",
+      "source-70fdadc86184",
+      "source-87c516b49d2a",
+      "source-909384e028d2",
+      "source-e54e87259020",
+      "source-f6f752d12e95"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-3ba051a37ffe",
+        "checkedAt": "2026-12-28T16:06:06.391149+00:00"
+      },
+      {
+        "sourceId": "source-6247f6822e3e",
+        "checkedAt": "2026-12-28T16:11:47+00:00"
+      },
+      {
+        "sourceId": "source-70fdadc86184",
+        "checkedAt": "2026-12-28T16:05:39.400000+00:00"
+      },
+      {
+        "sourceId": "source-87c516b49d2a",
+        "checkedAt": "2026-12-28T16:05:47.929651+00:00"
+      },
+      {
+        "sourceId": "source-909384e028d2",
+        "checkedAt": "2026-12-28T16:05:58.844885+00:00"
+      },
+      {
+        "sourceId": "source-f6f752d12e95",
+        "checkedAt": "2026-12-28T16:05:41.198566+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "tohoku-university",
+    "checkedAt": "2026-12-28T16:19:40.706656+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-be48dda41f2a",
+        "checkedAt": "2026-12-28T16:06:05.710216+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "tsinghua-university",
+    "checkedAt": "2026-12-28T16:19:40.706718+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-c51e23c76cb0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-c51e23c76cb0",
+        "checkedAt": "2026-12-28T16:12:38+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "uaeu-al-ain",
+    "checkedAt": "2026-12-28T16:19:40.706775+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-9b66b5e92ad3"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-32228f8996d9",
+        "checkedAt": "2026-12-28T16:05:47.739833+00:00"
+      },
+      {
+        "sourceId": "source-72728183da30",
+        "checkedAt": "2026-12-28T16:05:56.900008+00:00"
+      },
+      {
+        "sourceId": "source-9b66b5e92ad3",
+        "checkedAt": "2026-12-28T16:06:00.902508+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "uc-berkeley",
+    "checkedAt": "2026-12-28T16:19:40.706834+00:00",
+    "outcome": "partial",
+    "coverage": "Berkeley Physics Employment, all three entries under Faculty Searches on one page. Additional campus advertisements and recruitment index partly checked.",
+    "summary": "Open Physics Field and AMO theory are already recorded. The other faculty listing covers condensed matter experiment.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-304cdbc6fe71",
+      "source-5ebc68afc5f1",
+      "source-8a0873b46cb1",
+      "source-8bd901e802da",
+      "source-b28ccc1834da"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-304cdbc6fe71",
+        "checkedAt": "2026-12-28T16:18:09.004707+00:00"
+      },
+      {
+        "sourceId": "source-5ebc68afc5f1",
+        "checkedAt": "2026-12-28T16:18:10.250570+00:00"
+      },
+      {
+        "sourceId": "source-8a0873b46cb1",
+        "checkedAt": "2026-12-28T16:18:11.720390+00:00"
+      },
+      {
+        "sourceId": "source-8bd901e802da",
+        "checkedAt": "2026-12-28T16:18:12.975263+00:00"
+      },
+      {
+        "sourceId": "source-b28ccc1834da",
+        "checkedAt": "2026-12-28T16:18:08.615397+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "uc-blue-ash",
+    "checkedAt": "2026-12-28T16:19:40.706903+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "Verified 1 faculty search. Visiting Assistant Professor, Physics",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-8a76578ce6a4",
+        "checkedAt": "2026-12-28T16:04:52.640936+00:00"
+      },
+      {
+        "sourceId": "source-d1e3ba459f77",
+        "checkedAt": "2026-12-28T16:06:08.842748+00:00"
+      },
+      {
+        "sourceId": "source-e13e30c301fa",
+        "checkedAt": "2026-12-28T16:11:48+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "uc-santa-cruz",
+    "checkedAt": "2026-12-28T16:19:40.706978+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-1c169ee10bd0",
+        "checkedAt": "2026-12-28T16:05:55.416873+00:00"
+      },
+      {
+        "sourceId": "source-23a161132ed8",
+        "checkedAt": "2026-12-28T16:07:27+00:00"
+      },
+      {
+        "sourceId": "source-82c125b9708a",
+        "checkedAt": "2026-12-28T16:05:45.425810+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "uchile-ciencias",
+    "checkedAt": "2026-12-28T16:19:40.707041+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-70b0a2245693"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0c7738d8a9b3",
+        "checkedAt": "2026-12-28T16:05:45.571507+00:00"
+      },
+      {
+        "sourceId": "source-16b348f5366a",
+        "checkedAt": "2026-12-28T16:05:48.924575+00:00"
+      },
+      {
+        "sourceId": "source-70b0a2245693",
+        "checkedAt": "2026-12-28T16:06:05.920233+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "uib",
+    "checkedAt": "2026-12-28T16:19:40.707120+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 13 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "3 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-079301940f76",
+      "source-0ce0dfc75113",
+      "source-10800726e37d",
+      "source-1c0c64698454",
+      "source-23f5d90044ea",
+      "source-46b1e783a2d4",
+      "source-7fd1071baf33",
+      "source-a9c90677a3a6",
+      "source-aa384d63a25d",
+      "source-ab72c72fbc91",
+      "source-fe1ebdbcaf1d"
+    ],
+    "evidence": [
+      {
+        "sourceId": "aei-ryc",
+        "checkedAt": "2026-12-28T16:05:53.460522+00:00"
+      },
+      {
+        "sourceId": "lisa-jobs",
+        "checkedAt": "2026-12-28T16:10:37+00:00"
+      },
+      {
+        "sourceId": "source-0a5076a1ec79",
+        "checkedAt": "2026-12-28T16:05:19.777993+00:00"
+      },
+      {
+        "sourceId": "source-0ce0dfc75113",
+        "checkedAt": "2026-12-28T16:05:13.496124+00:00"
+      },
+      {
+        "sourceId": "source-10800726e37d",
+        "checkedAt": "2026-12-28T16:05:15.301866+00:00"
+      },
+      {
+        "sourceId": "source-170d0f36b09c",
+        "checkedAt": "2026-12-28T16:05:16.795689+00:00"
+      },
+      {
+        "sourceId": "source-1c0c64698454",
+        "checkedAt": "2026-12-28T16:05:10.315229+00:00"
+      },
+      {
+        "sourceId": "source-64d8d67a8170",
+        "checkedAt": "2026-12-28T16:05:18.258388+00:00"
+      },
+      {
+        "sourceId": "source-7ba8f9149191",
+        "checkedAt": "2026-12-28T16:05:25.809332+00:00"
+      },
+      {
+        "sourceId": "source-a53f73a5b15e",
+        "checkedAt": "2026-12-28T16:05:22.809158+00:00"
+      },
+      {
+        "sourceId": "source-a9c90677a3a6",
+        "checkedAt": "2026-12-28T16:05:11.909394+00:00"
+      },
+      {
+        "sourceId": "source-c5497d10c96a",
+        "checkedAt": "2026-12-28T16:05:24.439810+00:00"
+      },
+      {
+        "sourceId": "source-c9635a2c89af",
+        "checkedAt": "2026-12-28T16:06:03.933026+00:00"
+      },
+      {
+        "sourceId": "source-d5a8f84615fe",
+        "checkedAt": "2026-12-28T16:05:21.265043+00:00"
+      },
+      {
+        "sourceId": "source-dc6ee708e06d",
+        "checkedAt": "2026-12-28T16:05:27.301427+00:00"
+      },
+      {
+        "sourceId": "source-fe1ebdbcaf1d",
+        "checkedAt": "2026-12-28T16:05:08.813259+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "unc-famaf-cordoba",
+    "checkedAt": "2026-12-28T16:19:40.707208+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-0e18784c3b71",
+        "checkedAt": "2026-12-28T16:06:03.065647+00:00"
+      },
+      {
+        "sourceId": "source-64c0fe9caea0",
+        "checkedAt": "2026-12-28T16:05:40.427441+00:00"
+      },
+      {
+        "sourceId": "source-69be90aba35b",
+        "checkedAt": "2026-12-28T16:05:42.788012+00:00"
+      },
+      {
+        "sourceId": "source-6d7741c298fb",
+        "checkedAt": "2026-12-28T16:05:45.148461+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "unicamp-ifgw",
+    "checkedAt": "2026-12-28T16:19:40.707269+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-054d716c8de0"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-054d716c8de0",
+        "checkedAt": "2026-12-28T16:10:34+00:00"
+      },
+      {
+        "sourceId": "source-26f3ef21af7b",
+        "checkedAt": "2026-12-28T16:05:21.075041+00:00"
+      },
+      {
+        "sourceId": "source-77ef7589eef4",
+        "checkedAt": "2026-12-28T16:05:58.935289+00:00"
+      },
+      {
+        "sourceId": "source-b42db89cbca3",
+        "checkedAt": "2026-12-28T16:05:25.972025+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "universidad-andres-bello",
+    "checkedAt": "2026-12-28T16:19:40.707327+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-32abccb7d126",
+      "source-f3c91565265f"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2e487b1290bc",
+        "checkedAt": "2026-12-28T16:06:35.865096+00:00"
+      },
+      {
+        "sourceId": "source-32abccb7d126",
+        "checkedAt": "2026-12-28T16:06:01.668704+00:00"
+      },
+      {
+        "sourceId": "source-f3c91565265f",
+        "checkedAt": "2026-12-28T16:06:28.125150+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "universidad-san-sebastian",
+    "checkedAt": "2026-12-28T16:19:40.707389+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-ed6bcd93d45f",
+        "checkedAt": "2026-12-28T16:06:08.666298+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "universite-laval",
+    "checkedAt": "2026-12-28T16:19:40.707452+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-78ebcc015d13",
+      "source-c751a5b2c81e"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-78ebcc015d13",
+        "checkedAt": "2026-12-28T16:05:46.857849+00:00"
+      },
+      {
+        "sourceId": "source-a46de1f149ca",
+        "checkedAt": "2026-12-28T16:07:55+00:00"
+      },
+      {
+        "sourceId": "source-c751a5b2c81e",
+        "checkedAt": "2026-12-28T16:05:48.135743+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-barcelona",
+    "checkedAt": "2026-12-28T16:19:40.707526+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-23f38efb4235",
+      "source-5cbc7c4c19fd",
+      "source-99b0fe30d16f",
+      "source-c132bbe00c29"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-23f38efb4235",
+        "checkedAt": "2026-12-28T16:05:16.014212+00:00"
+      },
+      {
+        "sourceId": "source-5cbc7c4c19fd",
+        "checkedAt": "2026-12-28T16:05:46.771098+00:00"
+      },
+      {
+        "sourceId": "source-5fef8af5fff3",
+        "checkedAt": "2026-12-28T16:05:40.836233+00:00"
+      },
+      {
+        "sourceId": "source-8678d2cb76cd",
+        "checkedAt": "2026-12-28T16:05:48.038527+00:00"
+      },
+      {
+        "sourceId": "source-99b0fe30d16f",
+        "checkedAt": "2026-12-28T16:05:48.550058+00:00"
+      },
+      {
+        "sourceId": "source-c694d24a3e4b",
+        "checkedAt": "2026-12-28T16:05:58.913967+00:00"
+      },
+      {
+        "sourceId": "source-e3c5f31d0616",
+        "checkedAt": "2026-12-28T16:06:02.513397+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-biobio",
+    "checkedAt": "2026-12-28T16:19:40.707594+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "4 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-8ec348b8de09",
+      "source-9bd8d381afe7",
+      "source-e05aa6cc6af2"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-879715393ec6",
+        "checkedAt": "2026-12-28T16:06:40.495570+00:00"
+      },
+      {
+        "sourceId": "source-8ec348b8de09",
+        "checkedAt": "2026-12-28T16:05:40.050863+00:00"
+      },
+      {
+        "sourceId": "source-9bd8d381afe7",
+        "checkedAt": "2026-12-28T16:06:32.784133+00:00"
+      },
+      {
+        "sourceId": "source-e05aa6cc6af2",
+        "checkedAt": "2026-12-28T16:05:41.191369+00:00"
+      },
+      {
+        "sourceId": "source-ea16f0bcea00",
+        "checkedAt": "2026-12-28T16:05:38.394424+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-bonn",
+    "checkedAt": "2026-12-28T16:19:40.707658+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-1728ff33ac4d",
+      "source-26e7824ddbf3",
+      "source-63e4890a96b0",
+      "source-fc553af85e36"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-1728ff33ac4d",
+        "checkedAt": "2026-12-28T16:06:51.465088+00:00"
+      },
+      {
+        "sourceId": "source-26e7824ddbf3",
+        "checkedAt": "2026-12-28T16:05:50.350781+00:00"
+      },
+      {
+        "sourceId": "source-fc553af85e36",
+        "checkedAt": "2026-12-28T16:05:51.875287+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-british-columbia",
+    "checkedAt": "2026-12-28T16:19:40.707720+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-3dada773adec",
+        "checkedAt": "2026-12-28T16:06:29.674936+00:00"
+      },
+      {
+        "sourceId": "source-b3d990634f45",
+        "checkedAt": "2026-12-28T16:06:00.938231+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-cape-town",
+    "checkedAt": "2026-12-28T16:19:40.707777+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-34132fb1d163",
+      "source-71efdfb858a2",
+      "source-819437de9adb"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2dacb2da7a42",
+        "checkedAt": "2026-12-28T16:05:46.783200+00:00"
+      },
+      {
+        "sourceId": "source-34132fb1d163",
+        "checkedAt": "2026-12-28T16:06:01.998302+00:00"
+      },
+      {
+        "sourceId": "source-71efdfb858a2",
+        "checkedAt": "2026-12-28T16:06:18.208857+00:00"
+      },
+      {
+        "sourceId": "source-819437de9adb",
+        "checkedAt": "2026-12-28T16:05:48.393026+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-copenhagen",
+    "checkedAt": "2026-12-28T16:19:40.707840+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 7 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-20ba0b4f263a",
+      "source-560f07e8dbca",
+      "source-65f494a662b1",
+      "source-7e8fd4f50f65",
+      "source-ad10676e71e3",
+      "source-c126bd8cca0f",
+      "source-e53d348a56af",
+      "source-f3071427e999"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-20ba0b4f263a",
+        "checkedAt": "2026-12-28T16:05:49.284908+00:00"
+      },
+      {
+        "sourceId": "source-560f07e8dbca",
+        "checkedAt": "2026-12-28T16:07:38+00:00"
+      },
+      {
+        "sourceId": "source-65f494a662b1",
+        "checkedAt": "2026-12-28T16:06:01.761969+00:00"
+      },
+      {
+        "sourceId": "source-7e8fd4f50f65",
+        "checkedAt": "2026-12-28T16:06:37.442123+00:00"
+      },
+      {
+        "sourceId": "source-ad10676e71e3",
+        "checkedAt": "2026-12-28T16:06:02.173349+00:00"
+      },
+      {
+        "sourceId": "source-c126bd8cca0f",
+        "checkedAt": "2026-12-28T16:05:50.865317+00:00"
+      },
+      {
+        "sourceId": "source-e53d348a56af",
+        "checkedAt": "2026-12-28T16:06:02.755573+00:00"
+      },
+      {
+        "sourceId": "source-f3071427e999",
+        "checkedAt": "2026-12-28T16:06:34.325922+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-geneva",
+    "checkedAt": "2026-12-28T16:19:40.707908+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "3 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-28c97bf380a1",
+      "source-482d6595f95e",
+      "source-4f461de8cbad",
+      "source-79ac17e5ee0d",
+      "source-a0ab1a577282",
+      "source-e2ce2f6e02fa"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-28c97bf380a1",
+        "checkedAt": "2026-12-28T16:05:50.020793+00:00"
+      },
+      {
+        "sourceId": "source-482d6595f95e",
+        "checkedAt": "2026-12-28T16:05:39.360015+00:00"
+      },
+      {
+        "sourceId": "source-4f461de8cbad",
+        "checkedAt": "2026-12-28T16:05:40.862040+00:00"
+      },
+      {
+        "sourceId": "source-79ac17e5ee0d",
+        "checkedAt": "2026-12-28T16:07:03.799271+00:00"
+      },
+      {
+        "sourceId": "source-a3c2f20ad7b1",
+        "checkedAt": "2026-12-28T16:05:51.196521+00:00"
+      },
+      {
+        "sourceId": "source-e2ce2f6e02fa",
+        "checkedAt": "2026-12-28T16:05:42.315584+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-georgia-athens",
+    "checkedAt": "2026-12-28T16:19:40.707970+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-a0265ae196cd",
+        "checkedAt": "2026-12-28T16:05:57.978918+00:00"
+      },
+      {
+        "sourceId": "source-f194efc76b45",
+        "checkedAt": "2026-12-28T16:08:20+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-haifa",
+    "checkedAt": "2026-12-28T16:19:40.708034+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-12f6a3f844fe",
+      "source-1586983c8187",
+      "source-4f0e6e41aa51"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-12f6a3f844fe",
+        "checkedAt": "2026-12-28T16:05:44.308597+00:00"
+      },
+      {
+        "sourceId": "source-1586983c8187",
+        "checkedAt": "2026-12-28T16:05:41.509199+00:00"
+      },
+      {
+        "sourceId": "source-4f0e6e41aa51",
+        "checkedAt": "2026-12-28T16:05:38.688919+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-melbourne",
+    "checkedAt": "2026-12-28T16:19:40.708097+00:00",
+    "outcome": "blocked",
+    "coverage": "Attempted the listed sources. No usable recruitment content was obtained from those checks.",
+    "summary": "No new determination of availability. Existing evidence and deadlines are retained.",
+    "limitations": [
+      "The attempted sources need another check. No closure inferred."
+    ],
+    "directorySourceIds": [
+      "source-39d73d0166b6",
+      "source-6dc8aa51268d",
+      "source-e1c911449308"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-39d73d0166b6",
+        "checkedAt": "2026-12-28T16:05:38.649893+00:00"
+      },
+      {
+        "sourceId": "source-6dc8aa51268d",
+        "checkedAt": "2026-12-28T16:05:40.342577+00:00"
+      },
+      {
+        "sourceId": "source-e1c911449308",
+        "checkedAt": "2026-12-28T16:06:01.584738+00:00"
+      },
+      {
+        "sourceId": "source-e1f527cee680",
+        "checkedAt": "2026-12-28T16:05:36.915756+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-naples-federico-ii",
+    "checkedAt": "2026-12-28T16:19:40.708176+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 9 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "8 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-511ed0f051df",
+      "source-73d3f9f128c8",
+      "source-7bf52b9703d7",
+      "source-8134c947a191",
+      "source-89a12b9d835d",
+      "source-9df9323cffaf",
+      "source-c0e1208cba8b",
+      "source-da6ed0d0c8b1",
+      "source-e3b300a3a1de",
+      "source-f3f7bf018f58"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0da100ee63b6",
+        "checkedAt": "2026-12-28T16:05:29.099433+00:00"
+      },
+      {
+        "sourceId": "source-19a6034cd49f",
+        "checkedAt": "2026-12-28T16:05:23.889385+00:00"
+      },
+      {
+        "sourceId": "source-1b86a3b50509",
+        "checkedAt": "2026-12-28T16:05:27.416842+00:00"
+      },
+      {
+        "sourceId": "source-2e16662ca885",
+        "checkedAt": "2026-12-28T16:05:10.655440+00:00"
+      },
+      {
+        "sourceId": "source-4cba0c5ecc83",
+        "checkedAt": "2026-12-28T16:05:08.984469+00:00"
+      },
+      {
+        "sourceId": "source-6249d8ee7c6c",
+        "checkedAt": "2026-12-28T16:05:22.244686+00:00"
+      },
+      {
+        "sourceId": "source-6b8915f0e8aa",
+        "checkedAt": "2026-12-28T16:05:25.527888+00:00"
+      },
+      {
+        "sourceId": "source-7bf52b9703d7",
+        "checkedAt": "2026-12-28T16:05:12.343962+00:00"
+      },
+      {
+        "sourceId": "source-7f368a0cfb49",
+        "checkedAt": "2026-12-28T16:05:19.801282+00:00"
+      },
+      {
+        "sourceId": "source-8c1fbd8c4344",
+        "checkedAt": "2026-12-28T16:05:30.384191+00:00"
+      },
+      {
+        "sourceId": "source-99a53bcefc2b",
+        "checkedAt": "2026-12-28T16:05:31.595302+00:00"
+      },
+      {
+        "sourceId": "source-ac875b9d2225",
+        "checkedAt": "2026-12-28T16:05:13.585643+00:00"
+      },
+      {
+        "sourceId": "source-bb56d0925d54",
+        "checkedAt": "2026-12-28T16:05:17.569370+00:00"
+      },
+      {
+        "sourceId": "source-c437055ba275",
+        "checkedAt": "2026-12-28T16:05:32.829592+00:00"
+      },
+      {
+        "sourceId": "source-e0fee49c1285",
+        "checkedAt": "2026-12-28T16:05:15.169331+00:00"
+      },
+      {
+        "sourceId": "source-f495c996dde5",
+        "checkedAt": "2026-12-28T16:05:34.510399+00:00"
+      },
+      {
+        "sourceId": "source-fa6fae1f89a3",
+        "checkedAt": "2026-12-28T16:05:35.784323+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-nebraska-lincoln",
+    "checkedAt": "2026-12-28T16:19:40.708237+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-b9c65bf8d8ab",
+        "checkedAt": "2026-12-28T16:05:53.191740+00:00"
+      },
+      {
+        "sourceId": "source-d4389945a20f",
+        "checkedAt": "2026-12-28T16:05:58.580055+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-of-cagliari",
+    "checkedAt": "2026-12-28T16:19:40.708293+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-5f2763bec065",
+      "source-6f8979049a5a",
+      "source-96d71ffedaed",
+      "source-a87b4b592edb"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5f2763bec065",
+        "checkedAt": "2026-12-28T16:18:09.781790+00:00"
+      },
+      {
+        "sourceId": "source-6f8979049a5a",
+        "checkedAt": "2026-12-28T16:18:11.110536+00:00"
+      },
+      {
+        "sourceId": "source-96d71ffedaed",
+        "checkedAt": "2026-12-28T16:18:12.424130+00:00"
+      },
+      {
+        "sourceId": "source-a87b4b592edb",
+        "checkedAt": "2026-12-28T16:18:13.744977+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-of-cyprus",
+    "checkedAt": "2026-12-28T16:19:40.708354+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-f4d3688ba31b",
+        "checkedAt": "2026-12-28T16:06:12.033103+00:00"
+      },
+      {
+        "sourceId": "source-f7898e8d2b69",
+        "checkedAt": "2026-12-28T16:05:59.089188+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-of-florida",
+    "checkedAt": "2026-12-28T16:19:40.708422+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0fad04cf603a",
+      "source-181b4fcf0f3c",
+      "source-1ef98d66d22a",
+      "source-1f41292cf72b",
+      "source-67914975f6c3",
+      "source-a0dbe8d81c2b",
+      "source-bb2aaffab877",
+      "source-d095cca96d1a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0fad04cf603a",
+        "checkedAt": "2026-12-28T16:05:27.750482+00:00"
+      },
+      {
+        "sourceId": "source-1ef98d66d22a",
+        "checkedAt": "2026-12-28T16:07:25+00:00"
+      },
+      {
+        "sourceId": "source-1f41292cf72b",
+        "checkedAt": "2026-12-28T16:05:28.652419+00:00"
+      },
+      {
+        "sourceId": "source-429df7371393",
+        "checkedAt": "2026-12-28T16:07:33+00:00"
+      },
+      {
+        "sourceId": "source-67914975f6c3",
+        "checkedAt": "2026-12-28T16:05:22.944168+00:00"
+      },
+      {
+        "sourceId": "source-a0dbe8d81c2b",
+        "checkedAt": "2026-12-28T16:05:24.071520+00:00"
+      },
+      {
+        "sourceId": "source-d095cca96d1a",
+        "checkedAt": "2026-12-28T16:05:26.622609+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-of-houston",
+    "checkedAt": "2026-12-28T16:19:40.708485+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-10ab972596ca",
+      "source-5bc4995ee4b7",
+      "source-9521cfe88683",
+      "source-e485ec3ebefc"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-10ab972596ca",
+        "checkedAt": "2026-12-28T16:16:21+00:00"
+      },
+      {
+        "sourceId": "source-1cbb77ae56d2",
+        "checkedAt": "2026-12-28T16:05:34.166115+00:00"
+      },
+      {
+        "sourceId": "source-e485ec3ebefc",
+        "checkedAt": "2026-12-28T16:05:33.263400+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-of-kentucky",
+    "checkedAt": "2026-12-28T16:19:40.708551+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 4 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-209c7e441f91",
+      "source-3468f8d8c61c",
+      "source-36f796be2e22",
+      "source-37b33c2de390",
+      "source-579e32ceb35d",
+      "source-a4a6b32423df",
+      "source-aab1d139d6db",
+      "source-ad3687e3339a",
+      "source-c8ff19d82591",
+      "source-e628677692c2",
+      "source-e82fe1079737"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-209c7e441f91",
+        "checkedAt": "2026-12-28T16:05:28.965424+00:00"
+      },
+      {
+        "sourceId": "source-36f796be2e22",
+        "checkedAt": "2026-12-28T16:05:34.915525+00:00"
+      },
+      {
+        "sourceId": "source-37b33c2de390",
+        "checkedAt": "2026-12-28T16:07:29+00:00"
+      },
+      {
+        "sourceId": "source-7ffb63a49c0f",
+        "checkedAt": "2026-12-28T16:05:32.497485+00:00"
+      },
+      {
+        "sourceId": "source-aab1d139d6db",
+        "checkedAt": "2026-12-28T16:05:33.734743+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-of-liege",
+    "checkedAt": "2026-12-28T16:19:40.708613+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-8bfd170e1a54",
+        "checkedAt": "2026-12-28T16:05:58.394060+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-of-pittsburgh",
+    "checkedAt": "2026-12-28T16:19:40.708680+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-441a9face2b8",
+      "source-469f3bdb717f",
+      "source-7aef042c3788",
+      "source-d96821079d00",
+      "source-ebe3339fbcaa"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-130b8fa6d4f9",
+        "checkedAt": "2026-12-28T16:05:44.893859+00:00"
+      },
+      {
+        "sourceId": "source-441a9face2b8",
+        "checkedAt": "2026-12-28T16:05:31.652954+00:00"
+      },
+      {
+        "sourceId": "source-469f3bdb717f",
+        "checkedAt": "2026-12-28T16:05:56.185924+00:00"
+      },
+      {
+        "sourceId": "source-4ea9ca63e1af",
+        "checkedAt": "2026-12-28T16:05:39.302767+00:00"
+      },
+      {
+        "sourceId": "source-8fa790b8392b",
+        "checkedAt": "2026-12-28T16:07:54+00:00"
+      },
+      {
+        "sourceId": "source-ea60a2b57601",
+        "checkedAt": "2026-12-28T16:05:46.053460+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-of-tampa",
+    "checkedAt": "2026-12-28T16:19:40.708744+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-d46d4acd6f90"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-d46d4acd6f90",
+        "checkedAt": "2026-12-28T16:05:58.519773+00:00"
+      },
+      {
+        "sourceId": "source-e373999d09de",
+        "checkedAt": "2026-12-28T16:08:13+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-oviedo",
+    "checkedAt": "2026-12-28T16:19:40.708813+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 6 public sources.",
+    "summary": "Verified 2 faculty searches. Profesor Titular in Atomic, Molecular and Nuclear Physics (F018-390-DFA0790) · Profesor Titular in Theoretical Physics (F018-405-DFA0792)",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-5ef88a191519"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5ef88a191519",
+        "checkedAt": "2026-12-28T16:07:38+00:00"
+      },
+      {
+        "sourceId": "source-8be39dd38c44",
+        "checkedAt": "2026-12-28T16:05:47+00:00"
+      },
+      {
+        "sourceId": "source-92c781f669c1",
+        "checkedAt": "2026-12-28T16:07:54+00:00"
+      },
+      {
+        "sourceId": "source-b99729288284",
+        "checkedAt": "2026-12-28T16:06:16+00:00"
+      },
+      {
+        "sourceId": "source-e38864b4446d",
+        "checkedAt": "2026-12-28T16:07:53+00:00"
+      },
+      {
+        "sourceId": "source-f27d750a6e88",
+        "checkedAt": "2026-12-28T16:07:02+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-oxford",
+    "checkedAt": "2026-12-28T16:19:40.708882+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "6 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0861afe9c823",
+      "source-7c9d5657b176",
+      "source-81459c9f4c89",
+      "source-a5c235978264",
+      "source-bf0a004d510f",
+      "source-d17020f07949",
+      "source-dad30c150d92",
+      "source-e20c0258f84c",
+      "source-ee3e60faaf8a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0861afe9c823",
+        "checkedAt": "2026-12-28T16:05:43.286290+00:00"
+      },
+      {
+        "sourceId": "source-301440401ed3",
+        "checkedAt": "2026-12-28T16:05:32.122457+00:00"
+      },
+      {
+        "sourceId": "source-7c9d5657b176",
+        "checkedAt": "2026-12-28T16:07:06.814174+00:00"
+      },
+      {
+        "sourceId": "source-81459c9f4c89",
+        "checkedAt": "2026-12-28T16:05:59.651554+00:00"
+      },
+      {
+        "sourceId": "source-9c98d5f12f83",
+        "checkedAt": "2026-12-28T16:05:30.747309+00:00"
+      },
+      {
+        "sourceId": "source-d17020f07949",
+        "checkedAt": "2026-12-28T16:05:29.295250+00:00"
+      },
+      {
+        "sourceId": "source-dad30c150d92",
+        "checkedAt": "2026-12-28T16:05:44.498377+00:00"
+      },
+      {
+        "sourceId": "source-e20c0258f84c",
+        "checkedAt": "2026-12-28T16:07:08.324583+00:00"
+      },
+      {
+        "sourceId": "source-ee3e60faaf8a",
+        "checkedAt": "2026-12-28T16:05:41.905655+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-sao-paulo",
+    "checkedAt": "2026-12-28T16:19:40.708959+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 13 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-10cf3e15d283",
+      "source-259194fcc9bf",
+      "source-39a5633d4e9e",
+      "source-3ae745ca5e16",
+      "source-3c7eb8767682",
+      "source-42954feea8ce",
+      "source-477fae1a8145",
+      "source-493153e601d3",
+      "source-7eb77c7b3c38",
+      "source-8c7595772e35",
+      "source-8c8795b0b835",
+      "source-ca65d4da1c48",
+      "source-d001bba37d5a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-10cf3e15d283",
+        "checkedAt": "2026-12-28T16:05:13.793023+00:00"
+      },
+      {
+        "sourceId": "source-259194fcc9bf",
+        "checkedAt": "2026-12-28T16:05:22.215460+00:00"
+      },
+      {
+        "sourceId": "source-39a5633d4e9e",
+        "checkedAt": "2026-12-28T16:05:15.469724+00:00"
+      },
+      {
+        "sourceId": "source-3ae745ca5e16",
+        "checkedAt": "2026-12-28T16:05:12.167201+00:00"
+      },
+      {
+        "sourceId": "source-3c7eb8767682",
+        "checkedAt": "2026-12-28T16:05:51.336151+00:00"
+      },
+      {
+        "sourceId": "source-42954feea8ce",
+        "checkedAt": "2026-12-28T16:05:17.131915+00:00"
+      },
+      {
+        "sourceId": "source-493153e601d3",
+        "checkedAt": "2026-12-28T16:05:18.788702+00:00"
+      },
+      {
+        "sourceId": "source-578ff42dc80c",
+        "checkedAt": "2026-12-28T16:05:56.908317+00:00"
+      },
+      {
+        "sourceId": "source-7eb77c7b3c38",
+        "checkedAt": "2026-12-28T16:05:08.870516+00:00"
+      },
+      {
+        "sourceId": "source-8c7595772e35",
+        "checkedAt": "2026-12-28T16:05:20.488704+00:00"
+      },
+      {
+        "sourceId": "source-8c8795b0b835",
+        "checkedAt": "2026-12-28T16:06:02.866425+00:00"
+      },
+      {
+        "sourceId": "source-ca65d4da1c48",
+        "checkedAt": "2026-12-28T16:05:50.005418+00:00"
+      },
+      {
+        "sourceId": "source-d001bba37d5a",
+        "checkedAt": "2026-12-28T16:05:10.513001+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-tokyo-hongo",
+    "checkedAt": "2026-12-28T16:19:40.709021+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-61f5738c068f",
+      "source-71d80c1125a8"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-61f5738c068f",
+        "checkedAt": "2026-12-28T16:05:57.610786+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-tubingen",
+    "checkedAt": "2026-12-28T16:19:40.709082+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-704c2dd46d78"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-704c2dd46d78",
+        "checkedAt": "2026-12-28T16:05:50.025290+00:00"
+      },
+      {
+        "sourceId": "source-ad73d3470d5e",
+        "checkedAt": "2026-12-28T16:05:48.637745+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-warsaw",
+    "checkedAt": "2026-12-28T16:19:40.709159+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 12 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "4 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0f194786ad6f",
+      "source-1632b9ad7c40",
+      "source-3e33db7223bb",
+      "source-786ae6bab197",
+      "source-a1eee8c8d78f",
+      "source-a4f9a327d06f",
+      "source-e22455fcbaea"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0ab39be1f1a1",
+        "checkedAt": "2026-12-28T16:05:24.555953+00:00"
+      },
+      {
+        "sourceId": "source-0f194786ad6f",
+        "checkedAt": "2026-12-28T16:06:31.231465+00:00"
+      },
+      {
+        "sourceId": "source-1632b9ad7c40",
+        "checkedAt": "2026-12-28T16:06:49.939799+00:00"
+      },
+      {
+        "sourceId": "source-203e74960f63",
+        "checkedAt": "2026-12-28T16:05:15.033883+00:00"
+      },
+      {
+        "sourceId": "source-24fbdca47942",
+        "checkedAt": "2026-12-28T16:05:26.964859+00:00"
+      },
+      {
+        "sourceId": "source-28e5d65a654b",
+        "checkedAt": "2026-12-28T16:05:10.149855+00:00"
+      },
+      {
+        "sourceId": "source-353e3406aa2d",
+        "checkedAt": "2026-12-28T16:05:19.402852+00:00"
+      },
+      {
+        "sourceId": "source-3e33db7223bb",
+        "checkedAt": "2026-12-28T16:05:35.640873+00:00"
+      },
+      {
+        "sourceId": "source-46d5166f2a85",
+        "checkedAt": "2026-12-28T16:05:12.587234+00:00"
+      },
+      {
+        "sourceId": "source-5737c273b71c",
+        "checkedAt": "2026-12-28T16:05:31.844023+00:00"
+      },
+      {
+        "sourceId": "source-99c0587d5a62",
+        "checkedAt": "2026-12-28T16:05:21.819319+00:00"
+      },
+      {
+        "sourceId": "source-9edaee8c3573",
+        "checkedAt": "2026-12-28T16:05:29.590315+00:00"
+      },
+      {
+        "sourceId": "source-a1eee8c8d78f",
+        "checkedAt": "2026-12-28T16:05:37.975941+00:00"
+      },
+      {
+        "sourceId": "source-a4f9a327d06f",
+        "checkedAt": "2026-12-28T16:05:30.700488+00:00"
+      },
+      {
+        "sourceId": "source-ae909287852d",
+        "checkedAt": "2026-12-28T16:05:33.313243+00:00"
+      },
+      {
+        "sourceId": "source-b0c12091089e",
+        "checkedAt": "2026-12-28T16:05:17.215986+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-western-australia",
+    "checkedAt": "2026-12-28T16:19:40.709219+00:00",
+    "outcome": "blocked",
+    "coverage": "Attempted the listed sources. No usable recruitment content was obtained from those checks.",
+    "summary": "No new determination of availability. Existing evidence and deadlines are retained.",
+    "limitations": [
+      "The attempted sources need another check. No closure inferred."
+    ],
+    "directorySourceIds": [
+      "source-95c530ce4758"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-95c530ce4758",
+        "checkedAt": "2026-12-28T16:06:00.974526+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "university-western-cape",
+    "checkedAt": "2026-12-28T16:19:40.709275+00:00",
+    "outcome": "complete",
+    "coverage": "University of the Western Cape, View All Jobs, 1–8 of 8 results.",
+    "summary": "None of the eight displayed jobs is a new physics or astronomy faculty search.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "Coverage is limited to the specified vacancy lists on the dates checked."
+    ],
+    "directorySourceIds": [
+      "source-11c22a3c5fce"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-11c22a3c5fce",
+        "checkedAt": "2026-12-28T16:05:51.102741+00:00"
+      },
+      {
+        "sourceId": "source-e6f4aeae8f4e",
+        "checkedAt": "2026-12-28T16:05:49.191767+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-11c22a3c5fce"
+    ]
+  },
+  {
+    "institutionId": "university-zaragoza",
+    "checkedAt": "2026-12-28T16:19:40.709334+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 5 public sources.",
+    "summary": "Verified 1 faculty search. Profesor Titular in Atomic, Molecular and Nuclear Physics (2026346)",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-9cde28a4cef8"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-07c67b736e87",
+        "checkedAt": "2026-12-28T16:07:21+00:00"
+      },
+      {
+        "sourceId": "source-747b91a3778b",
+        "checkedAt": "2026-12-28T16:05:47+00:00"
+      },
+      {
+        "sourceId": "source-89eea5d050f7",
+        "checkedAt": "2026-12-28T16:06:16+00:00"
+      },
+      {
+        "sourceId": "source-9cde28a4cef8",
+        "checkedAt": "2026-12-28T16:06:16+00:00"
+      },
+      {
+        "sourceId": "source-a6bddc882acf",
+        "checkedAt": "2026-12-28T16:05:16+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "unsw-sydney",
+    "checkedAt": "2026-12-28T16:19:40.709396+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-843f93f794c7",
+        "checkedAt": "2026-12-28T16:05:58.114798+00:00"
+      },
+      {
+        "sourceId": "source-e552f23647b6",
+        "checkedAt": "2026-12-28T16:08:16+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "ustc-hefei",
+    "checkedAt": "2026-12-28T16:19:40.709459+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0f696514dba4"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0f696514dba4",
+        "checkedAt": "2026-12-28T16:05:55.874115+00:00"
+      },
+      {
+        "sourceId": "source-acc8a6c011e6",
+        "checkedAt": "2026-12-28T16:05:51.624990+00:00"
+      },
+      {
+        "sourceId": "source-cf8cf2117c2a",
+        "checkedAt": "2026-12-28T16:05:57.749236+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "ut-austin",
+    "checkedAt": "2026-12-28T16:19:40.709530+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 5 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "6 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0ce93ff7d632",
+      "source-4d47c0e1d054",
+      "source-5cfd36028bdc",
+      "source-5ed7eddddc25",
+      "source-6a89b4bce9a8",
+      "source-91d892746dd7",
+      "source-96474dc3f22f",
+      "source-bb64ee2ea52f",
+      "source-e5060b9e0326",
+      "source-f3922c55ae38"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-097e30cbc26f",
+        "checkedAt": "2026-12-28T16:07:21+00:00"
+      },
+      {
+        "sourceId": "source-0ce93ff7d632",
+        "checkedAt": "2026-12-28T16:05:26.076052+00:00"
+      },
+      {
+        "sourceId": "source-4d47c0e1d054",
+        "checkedAt": "2026-12-28T16:06:06.488696+00:00"
+      },
+      {
+        "sourceId": "source-5cfd36028bdc",
+        "checkedAt": "2026-12-28T16:07:38+00:00"
+      },
+      {
+        "sourceId": "source-6a89b4bce9a8",
+        "checkedAt": "2026-12-28T16:05:28.208240+00:00"
+      },
+      {
+        "sourceId": "source-79c7dec84d5c",
+        "checkedAt": "2026-12-28T16:12:33+00:00"
+      },
+      {
+        "sourceId": "source-915355a557a4",
+        "checkedAt": "2026-12-28T16:05:18.104695+00:00"
+      },
+      {
+        "sourceId": "source-96474dc3f22f",
+        "checkedAt": "2026-12-28T16:07:53+00:00"
+      },
+      {
+        "sourceId": "source-bb64ee2ea52f",
+        "checkedAt": "2026-12-28T16:05:29.240481+00:00"
+      },
+      {
+        "sourceId": "source-ddc92035ca2e",
+        "checkedAt": "2026-12-28T16:05:27.189940+00:00"
+      },
+      {
+        "sourceId": "source-fdac0eda3958",
+        "checkedAt": "2026-12-28T16:12:39+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "utsunomiya-university",
+    "checkedAt": "2026-12-28T16:19:40.709592+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-1a750e1437d9",
+      "source-2a1a47618b1c",
+      "source-c584b1c1ef61"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2a1a47618b1c",
+        "checkedAt": "2026-12-28T16:08:45.579286+00:00"
+      },
+      {
+        "sourceId": "source-c584b1c1ef61",
+        "checkedAt": "2026-12-28T16:06:00.547801+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "uw-bothell",
+    "checkedAt": "2026-12-28T16:19:40.709654+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-9630338036da",
+      "source-a69fd7446a5e"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-8878aba24048",
+        "checkedAt": "2026-12-28T16:05:16.260999+00:00"
+      },
+      {
+        "sourceId": "source-a69fd7446a5e",
+        "checkedAt": "2026-12-28T16:05:58.289950+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "uw-milwaukee",
+    "checkedAt": "2026-12-28T16:19:40.709715+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-e62ac87e5143",
+        "checkedAt": "2026-12-28T16:08:14+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "vanderbilt",
+    "checkedAt": "2026-12-28T16:19:40.709773+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-0ac2af8dbf23",
+      "source-1f5a44daae91",
+      "source-341497733aff",
+      "source-4909419cea97",
+      "source-4b3b4bc7495f",
+      "source-84d900fb89a3",
+      "source-afc6d7a9f201",
+      "source-f90ed5afaf23"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-0ff3b4d7bf37",
+        "checkedAt": "2026-12-28T16:05:07.947809+00:00"
+      },
+      {
+        "sourceId": "source-341497733aff",
+        "checkedAt": "2026-12-28T16:07:30+00:00"
+      },
+      {
+        "sourceId": "source-4909419cea97",
+        "checkedAt": "2026-12-28T16:07:32+00:00"
+      },
+      {
+        "sourceId": "source-4b3b4bc7495f",
+        "checkedAt": "2026-12-28T16:07:34+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "victoria",
+    "checkedAt": "2026-12-28T16:19:40.709830+00:00",
+    "outcome": "complete",
+    "coverage": "University of Victoria Faculty and Librarian Postings, all departments on one page.",
+    "summary": "One Physics and Astronomy listing links to the existing search under phys_270_163.",
+    "limitations": [
+      "Coverage is limited to the specified vacancy lists on the dates checked."
+    ],
+    "directorySourceIds": [
+      "source-85254c1f991f",
+      "source-de37bf41e003"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-85254c1f991f",
+        "checkedAt": "2026-12-28T16:05:47.073799+00:00"
+      },
+      {
+        "sourceId": "source-de37bf41e003",
+        "checkedAt": "2026-12-28T16:05:48.221029+00:00"
+      },
+      {
+        "sourceId": "source-eb6330222098",
+        "checkedAt": "2026-12-28T16:12:21+00:00"
+      }
+    ],
+    "requiredSourceIds": [
+      "source-de37bf41e003"
+    ]
+  },
+  {
+    "institutionId": "villanova",
+    "checkedAt": "2026-12-28T16:19:40.709890+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-1bb3b34b7872",
+      "source-3d2993ad1d2c",
+      "source-5f48455ab933",
+      "source-606cd3631958",
+      "source-8c1d953c7855",
+      "source-cbfe48ced7b0",
+      "source-f34e6544d485"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5f48455ab933",
+        "checkedAt": "2026-12-28T16:05:56.861078+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "virginia-tech",
+    "checkedAt": "2026-12-28T16:19:40.709950+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-41aa5e1068f7",
+      "source-4578744f4933",
+      "source-f48a04c8ec55"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-f48a04c8ec55",
+        "checkedAt": "2026-12-28T16:16:27+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "vu-amsterdam",
+    "checkedAt": "2026-12-28T16:19:40.710011+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-24760153663a",
+        "checkedAt": "2026-12-28T16:05:55.387663+00:00"
+      },
+      {
+        "sourceId": "source-76f5bfa3a595",
+        "checkedAt": "2026-12-28T16:05:57.542764+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "waterloo",
+    "checkedAt": "2026-12-28T16:19:40.710076+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "Verified 1 faculty search. Tenure-Track Faculty Position in Mathematical and Theoretical Physics",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-1030635d6b6a",
+        "checkedAt": "2026-12-28T16:12:00+00:00"
+      },
+      {
+        "sourceId": "source-1a7f6022bc7b",
+        "checkedAt": "2026-12-28T16:08:02.470947+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "william-and-mary",
+    "checkedAt": "2026-12-28T16:19:40.710145+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "2 additional or linked source checks were inconclusive. See the recorded access limitations for individual links.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-7a4c1547290b",
+      "source-7b517efd0c59",
+      "source-7bb80ee0b71f",
+      "source-88275453dab0",
+      "source-d09903e02575",
+      "source-e204f82ac576",
+      "source-f8e1657b9b86"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-7c18bfa63a51",
+        "checkedAt": "2026-12-28T16:05:57.481960+00:00"
+      },
+      {
+        "sourceId": "source-e204f82ac576",
+        "checkedAt": "2026-12-28T16:12:05+00:00"
+      },
+      {
+        "sourceId": "source-f8e1657b9b86",
+        "checkedAt": "2026-12-28T16:06:06.377137+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "wuppertal-gsi",
+    "checkedAt": "2026-12-28T16:19:40.710208+00:00",
+    "outcome": "partial",
+    "coverage": "Individual advertisements only. Checked 1 public source.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [],
+    "evidence": [
+      {
+        "sourceId": "source-2b8f5aee4832",
+        "checkedAt": "2026-12-28T16:05:45.822784+00:00"
+      },
+      {
+        "sourceId": "source-a3f1d7ec848e",
+        "checkedAt": "2026-12-28T16:05:57.725711+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "yantai-university",
+    "checkedAt": "2026-12-28T16:19:40.710266+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 2 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "One source check was inconclusive. See the recorded access limitation for that link.",
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-111b967692ad",
+      "source-2230db148b7e",
+      "source-2c519fd9e6b5",
+      "source-2ed4d1c5d8be",
+      "source-36aba8743bc2",
+      "source-4715586fb91c",
+      "source-7c6caec232f8",
+      "source-8422205415cb",
+      "source-86d7504ea09f",
+      "source-a0164923be2d",
+      "source-f88ceedaa55a"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-2ed4d1c5d8be",
+        "checkedAt": "2026-12-28T16:05:22.715806+00:00"
+      },
+      {
+        "sourceId": "source-4715586fb91c",
+        "checkedAt": "2026-12-28T16:05:33.199089+00:00"
+      },
+      {
+        "sourceId": "source-7c6caec232f8",
+        "checkedAt": "2026-12-28T16:06:03.610822+00:00"
+      }
+    ]
+  },
+  {
+    "institutionId": "zhejiang-university-c3a",
+    "checkedAt": "2026-12-28T16:19:40.710322+00:00",
+    "outcome": "partial",
+    "coverage": "Selected recruitment notices, listings or department pages. Checked 3 public sources.",
+    "summary": "The linked sources were screened for faculty openings and changes to existing searches.",
+    "limitations": [
+      "The wider institution and linked recruitment systems have not been fully reviewed."
+    ],
+    "directorySourceIds": [
+      "source-5eb775835fd4",
+      "source-8ab3d6801bcb"
+    ],
+    "evidence": [
+      {
+        "sourceId": "source-5eb775835fd4",
+        "checkedAt": "2026-12-28T16:05:52.250819+00:00"
+      },
+      {
+        "sourceId": "source-8ab3d6801bcb",
+        "checkedAt": "2026-12-28T16:05:54.292972+00:00"
+      },
+      {
+        "sourceId": "source-b137a9f39f0f",
+        "checkedAt": "2026-12-28T16:07:57+00:00"
+      }
+    ]
   }
 ]

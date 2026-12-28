@@ -1,0 +1,107 @@
+[
+  {
+    "id": "salamanca-g076-d07617",
+    "checkedOn": "2026-12-28",
+    "status": "out-of-scope",
+    "sourceUrls": [
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25693"
+    ],
+    "reason": "The chair in atomic, molecular and nuclear physics is explicitly an internal promotion competition under Annex I. No open faculty search."
+  },
+  {
+    "id": "elte-astro-overlap",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/5e6acde2",
+      "https://physics.elte.hu/en/content/tenure-track-assistant-professorship.t.54161"
+    ],
+    "reason": "The group-specific AAS call says December 31 is a submission deadline. The faculty call treats it as a priority date. Keep the original role and avoid counting a second search without clarification."
+  },
+  {
+    "id": "icrea-2027-calendar",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://www.icrea.cat/icrea-call/",
+      "https://www.einstein-teleskop.de/stellenangebote/"
+    ],
+    "reason": "The official site anticipates a call in experimental sciences and mathematics from the second half of January to early March. Check for exact dates next month and keep host commitments distinct."
+  },
+  {
+    "id": "uam-a1124cu",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://euraxess.ec.europa.eu/jobs/475462"
+    ],
+    "reason": "The broad astronomy notice still needs clear cycle and deadline evidence."
+  },
+  {
+    "id": "ustc-wilczek-32250",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/32250"
+    ],
+    "reason": "Tags include particle physics but the stated hiring priorities emphasize quantum information and many-body physics. Seek explicit scope evidence."
+  },
+  {
+    "id": "iop-cas-33547",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33547"
+    ],
+    "reason": "The advertised priorities emphasize condensed matter and optical physics. No targeted HEP route confirmed."
+  },
+  {
+    "id": "asu-quantum-33365",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33365"
+    ],
+    "reason": "Experimental quantum science and engineering, with no confirmed particle physics focus."
+  },
+  {
+    "id": "cern-th-sp-2026-68-ld",
+    "status": "out-of-scope",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://careers.cern/jobs/th-sp-2026-68-ld/"
+    ],
+    "reason": "Five-year staff appointment with possible extension. The advertisement does not establish a faculty or permanent appointment."
+  },
+  {
+    "id": "cnrs-multiple-hosts-2027",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://alice-collaboration.web.cern.ch/jobsinfo"
+    ],
+    "reason": "Retain the thirteen multi-host CNRS calls for review. No new single-campus assignment established by the ALICE board."
+  },
+  {
+    "id": "board-continuation-20261228",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://euraxess.ec.europa.eu/jobs/search",
+      "https://alice-collaboration.web.cern.ch/jobsinfo",
+      "https://aas.org/jobregister",
+      "https://www.einstein-teleskop.de/stellenangebote/"
+    ],
+    "reason": "Continue EURAXESS beyond page 1 and the ALICE archive beyond the repeated first page. Follow remaining AAS specialist and visiting entries, plus earlier Einstein Telescope entries."
+  },
+  {
+    "id": "lsu-theoretical-gravity-2027-check",
+    "status": "needs-review",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://lsu.wd1.myworkdayjobs.com/en-US/LSU/job/Open-Rank--Tenure-track-Assistant-Professor--Tenure-track-Associate-Professor-or-Professor--Theoretical-Gravity-Physics-_R00121003",
+      "https://lsu.wd1.myworkdayjobs.com/LSU/job/0202-JW-Nicholson-Hall/Open-Rank--Tenure-track-Assistant-Professor--Tenure-track-Associate-Professor-or-Professor--Theoretical-Gravity-Physics-_R00121003"
+    ],
+    "reason": "The Workday page was rate limited and the alternative public link supplied no usable text. The older Einstein Telescope notice cannot supersede the later LSU dates."
+  }
+]

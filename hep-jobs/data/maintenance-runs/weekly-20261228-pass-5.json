@@ -1,0 +1,251 @@
+{
+  "runId": "hep-jobs-20261228-pass-5",
+  "startedAt": "2026-12-28T16:18:08.615397+00:00",
+  "finishedAt": "2026-12-28T16:18:13.744977+00:00",
+  "summary": "Additional rotation through ICTP, Kavli IPMU, Berkeley and three Italian university directories. Scope and access limits are recorded per source.",
+  "checks": [
+    {
+      "sourceId": "source-0c5654de0fa7",
+      "checkedAt": "2026-12-28T16:18:09.738665+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://web.uniroma2.it/allegato/61395/contenuto/20262679"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:09.738665+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-21bb31731825",
+      "checkedAt": "2026-12-28T16:18:08.822781+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://inspirehep.net/api/jobs/3228576"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:08.822781+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-29d281c2334d",
+      "checkedAt": "2026-12-28T16:18:09.284329+00:00",
+      "outcome": "complete",
+      "evidenceUrls": [
+        "https://www.ictp.it/home/work-ictp"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:09.284329+00:00",
+      "httpStatus": 200,
+      "paginationComplete": true,
+      "coverage": "ICTP Work at ICTP, all international and local recruitment listings on the single page, screened for open HECAP research posts.",
+      "summary": "Open entries concerned rosters and technical assistance. No open HECAP research appointment appeared on this list."
+    },
+    {
+      "sourceId": "source-304cdbc6fe71",
+      "checkedAt": "2026-12-28T16:18:09.004707+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aprecruit.berkeley.edu/JPF05406"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:09.004707+00:00",
+      "httpStatus": 410,
+      "summary": "HTTP 410. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-470ca28cc990",
+      "checkedAt": "2026-12-28T16:18:11.419172+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://web.uniroma2.it/it/contenuto/20262679"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:11.419172+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-4f3e96e77a34",
+      "checkedAt": "2026-12-28T16:18:09.484955+00:00",
+      "outcome": "complete",
+      "evidenceUrls": [
+        "https://www.ipmu.jp/en/job-opportunities"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:09.484955+00:00",
+      "httpStatus": 200,
+      "paginationComplete": true,
+      "coverage": "Kavli IPMU Job Opportunities, entire Scientific Staff section on the unpaginated page.",
+      "summary": "The institute explicitly reports no current scientific staff openings. JSPS visiting and postdoctoral fellowships are separate."
+    },
+    {
+      "sourceId": "source-5ebc68afc5f1",
+      "checkedAt": "2026-12-28T16:18:10.250570+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aprecruit.berkeley.edu/JPF05223"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:10.250570+00:00",
+      "httpStatus": 200,
+      "summary": "JPF05223 opened and began reviewing in January 2026. Its 2027 final date does not establish a new call for this cycle.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-5f2763bec065",
+      "checkedAt": "2026-12-28T16:18:09.781790+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://personale.unica.it/docric/public/concorsi-ricercatori/ricercatrici/ricercatori-tenure-track/anno-2026/rttl-45d-0926"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:09.781790+00:00",
+      "httpStatus": 200,
+      "summary": "The public selection page for rttL_45D_0926 includes PHYS-01/A and committee information for the existing search.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-6f8979049a5a",
+      "checkedAt": "2026-12-28T16:18:11.110536+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://personale.unica.it/docric/public/concorsi-docenti/professoresse/professori-associate/associati/anno-2026"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:11.110536+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the retrieved page for relevant recruitment terms and date changes. No new vacancy established by this check.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-8a0873b46cb1",
+      "checkedAt": "2026-12-28T16:18:11.720390+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aprecruit.berkeley.edu/apply"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:11.720390+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the recruitment index for physics and astronomy. A January 2026 lecturer pool does not establish a new faculty search this cycle.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-8bd901e802da",
+      "checkedAt": "2026-12-28T16:18:12.975263+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aprecruit.berkeley.edu/JPF05460"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:12.975263+00:00",
+      "httpStatus": 410,
+      "summary": "HTTP 410. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-8e92f6ea73e6",
+      "checkedAt": "2026-12-28T16:18:09.692592+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://trasparenza.uniroma1.it/page/75/details/38748/2026pae010-procedura-selettiva-di-chiamata-per-n-1-posto-prof-di-ii-fascia-ai-sensi-dellart-18-comma-4-l-2402010-gsd-02phys-01-ssd-phys-01a-dipartimento-fisica-facolta-scienze-matematiche-fisiche-e-naturali.html"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:09.692592+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-96d71ffedaed",
+      "checkedAt": "2026-12-28T16:18:12.424130+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://personale.unica.it/docric/public/concorsi-ricercatori/ricercatrici/ricercatori-tenure-track/anno-2026"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:12.424130+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the retrieved page for relevant recruitment terms and date changes. No new vacancy established by this check.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-a87b4b592edb",
+      "checkedAt": "2026-12-28T16:18:13.744977+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://personale.unica.it/docric/public/concorsi-docenti/professoresse/professori-ordinarie/ordinari/anno-2026"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:13.744977+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the retrieved page for relevant recruitment terms and date changes. No new vacancy established by this check.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-ae29f2cd630f",
+      "checkedAt": "2026-12-28T16:18:09.144036+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://web.uniroma1.it/trasparenza/sites/default/files/2026PAE010_PHYS-01A_WEB.pdf"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:09.144036+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-b28ccc1834da",
+      "checkedAt": "2026-12-28T16:18:08.615397+00:00",
+      "outcome": "complete",
+      "evidenceUrls": [
+        "https://physics.berkeley.edu/welcome/employment"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:18:08.615397+00:00",
+      "httpStatus": 200,
+      "paginationComplete": true,
+      "coverage": "Berkeley Physics Employment, all three entries under Faculty Searches on one page.",
+      "summary": "Open Physics Field and AMO theory are already recorded. The other faculty listing covers condensed matter experiment."
+    }
+  ]
+}
