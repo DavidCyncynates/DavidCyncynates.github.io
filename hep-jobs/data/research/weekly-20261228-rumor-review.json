@@ -1,0 +1,87 @@
+{
+  "checkedOn": "2026-12-28",
+  "checks": [
+    {
+      "id": "north-america-hep-theory",
+      "url": "https://particle.physics.ucdavis.edu/rumor/doku.php?id=current",
+      "checkedAt": "2026-12-28T16:05:00.126657+00:00",
+      "timestampBasis": "direct-http-completion",
+      "outcome": "partial",
+      "summary": "The 2027 faculty page identifies December 15, 2026 as its last modification in the footer.",
+      "cycle": "2027",
+      "status": "current",
+      "sourceUpdatedOn": "2026-12-15",
+      "coverage": "Directory metadata, activity, cycle and move or cessation notices only."
+    },
+    {
+      "id": "uk-ireland-hep-theory",
+      "url": "https://particle.physics.ucdavis.edu/rumor/doku.php?id=currentuk",
+      "checkedAt": "2026-12-28T16:05:00.517710+00:00",
+      "timestampBasis": "direct-http-completion",
+      "outcome": "partial",
+      "summary": "The 2026-27 faculty page identifies November 30, 2026 as its last modification in the footer.",
+      "cycle": "2026–2027",
+      "status": "current",
+      "sourceUpdatedOn": "2026-11-30",
+      "coverage": "Directory metadata, activity, cycle and move or cessation notices only."
+    },
+    {
+      "id": "international-hep-experiment",
+      "url": "https://sites.google.com/site/hepexrumor/",
+      "checkedAt": "2026-12-28T16:05:00.783537+00:00",
+      "timestampBasis": "direct-http-completion",
+      "outcome": "partial",
+      "summary": "The 2026-2027 page explicitly gives December 11, 2026 as its last update.",
+      "cycle": "2026–2027",
+      "status": "current",
+      "sourceUpdatedOn": "2026-12-11",
+      "coverage": "Directory metadata, activity, cycle and move or cessation notices only."
+    },
+    {
+      "id": "germanic-nordic-hep-theory",
+      "url": "https://gasdrumor.bplaced.net/",
+      "checkedAt": "2026-12-28T16:05:01.149772+00:00",
+      "timestampBasis": "direct-http-completion",
+      "outcome": "failed",
+      "summary": "HTTPS certificate verification failed. The web reader also could not access this page.",
+      "cycle": null,
+      "status": "unverified",
+      "sourceUpdatedOn": null,
+      "coverage": "Directory metadata, activity, cycle and move or cessation notices only."
+    },
+    {
+      "id": "asia-hep-faculty",
+      "url": "https://sites.google.com/site/heprumorsasia/",
+      "checkedAt": "2026-12-28T16:05:01.321170+00:00",
+      "timestampBasis": "direct-http-completion",
+      "outcome": "partial",
+      "summary": "The site's July 4, 2024 notice explicitly ended new announcements and reports.",
+      "cycle": null,
+      "status": "archive",
+      "sourceUpdatedOn": null,
+      "coverage": "Directory metadata, activity, cycle and move or cessation notices only."
+    }
+  ],
+  "webReview": {
+    "checkedAt": "2026-12-28T16:04:29+00:00",
+    "timestampBasis": "actual-web-read-start",
+    "sourceIds": [
+      "north-america-hep-theory",
+      "uk-ireland-hep-theory",
+      "international-hep-experiment",
+      "germanic-nordic-hep-theory",
+      "asia-hep-faculty"
+    ],
+    "summary": "Four pages were accessible. The Germanic/Nordic page remained inaccessible on retry.",
+    "followUp": {
+      "checkedAt": "2026-12-28T16:05:07+00:00",
+      "timestampBasis": "actual-web-read-start",
+      "evidenceUrls": [
+        "https://sites.google.com/site/heprumorsasia/",
+        "https://sites.google.com/site/postdocrumor/"
+      ],
+      "summary": "Confirmed the Asian archive's July 4, 2024 cessation notice and that the community index still lists the Germanic/Nordic directory."
+    }
+  },
+  "summary": "Three current directories, one archive and one unverified link. No change to source URLs, status or published update dates. No individual hiring reports retained."
+}

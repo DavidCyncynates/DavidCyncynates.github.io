@@ -1,0 +1,1583 @@
+{
+  "runId": "hep-jobs-20261228-pass-2",
+  "startedAt": "2026-12-28T16:05:07.882827+00:00",
+  "finishedAt": "2026-12-28T16:16:27+00:00",
+  "checks": [
+    {
+      "sourceId": "aas-job-register",
+      "checkedAt": "2026-12-28T16:05:07.882827+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "scopeType": "board",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:05:07.882827+00:00",
+      "httpStatus": 403,
+      "summary": "HTTP 403. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "academic-jobs-online",
+      "checkedAt": "2026-12-28T16:07:08+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo"
+      ],
+      "scopeType": "board",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:08+00:00",
+      "summary": "Read the public AJO entry page. The separate physics board and linked advertisements were checked independently.",
+      "coverage": "Bounded board review. Continue with earlier entries, further result pages and individual notices."
+    },
+    {
+      "sourceId": "lisa-jobs",
+      "checkedAt": "2026-12-28T16:10:37+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.lisamission.org/fellowship-and-tenure-track-opportunities-in-gravitational-wave-physics-mallorca-spain/"
+      ],
+      "scopeType": "board",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:37+00:00",
+      "summary": "No readable source content returned. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-00ad4ca9db06",
+      "checkedAt": "2026-12-28T16:07:18+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/8aab65e9"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:18+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-15). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-02b3e5972587",
+      "checkedAt": "2026-12-28T16:07:19+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/29810"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:19+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-054d716c8de0",
+      "checkedAt": "2026-12-28T16:10:34+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://www.sg.unicamp.br/concursos/?processo=&status=abertos&titulo=concursos-para-professor-doutor&unidade=instituto-de-fisica-gleb-wataghin"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:34+00:00",
+      "summary": "No readable source content returned. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-097e30cbc26f",
+      "checkedAt": "2026-12-28T16:07:21+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/6b5e3745"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:21+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-02). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-0a4852140122",
+      "checkedAt": "2026-12-28T16:07:21+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/29808"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:21+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceReadAt": "2026-12-28T16:08:07+00:00",
+      "checkedAt": "2026-12-28T16:08:07+00:00",
+      "timestampBasis": "web-read-start",
+      "summary": "Capital Institute of Astronomy, Beijing Normal University. Faculty call in cosmology, dark matter and gravitational waves. AAS lists January 31, 2027 as the deadline.",
+      "method": "web",
+      "outcome": "partial",
+      "sourceId": "source-0b8c3b472106",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/c01e588e"
+      ],
+      "scopeType": "advertisement",
+      "coverage": "Individual public record or document. No directory-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-10ab972596ca",
+      "checkedAt": "2026-12-28T16:16:21+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://careers.uh.edu/jobs/assistant-professor-nuclear-theorist-houston-texas-united-states"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:16:21+00:00",
+      "summary": "The Houston employer notice states December 1 or until filled. Preserve the listed date without assuming closure.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-11f2528e107c",
+      "checkedAt": "2026-12-28T16:07:23+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32603"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:23+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-149cf53edc12",
+      "checkedAt": "2026-12-28T16:11:28.169302+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/AS/IoP"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:28.169302+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-1ce783ec4168",
+      "checkedAt": "2026-12-28T16:07:23+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33672"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:23+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-03-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-1ef98d66d22a",
+      "checkedAt": "2026-12-28T16:07:25+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/4b7a9ca7"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:25+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-1f81a82e3778",
+      "checkedAt": "2026-12-28T16:07:25+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/ebe9db3c"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:25+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-08). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-20b204f422a2",
+      "checkedAt": "2026-12-28T16:12:12.640488+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/James%20Madison%20University/Department%20of%20Physics%20and%20Astronomy"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:12:12.640488+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-23a161132ed8",
+      "checkedAt": "2026-12-28T16:07:27+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/15642220"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:27+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-01-18, 2027-06-30). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-2efacfd444d6",
+      "checkedAt": "2026-12-28T16:07:28+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33475"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:28+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-18). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-341497733aff",
+      "checkedAt": "2026-12-28T16:07:30+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32858"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:30+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-10-31, 2026-11-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-37b33c2de390",
+      "checkedAt": "2026-12-28T16:07:29+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32607"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:29+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-3846a27af989",
+      "checkedAt": "2026-12-28T16:05:16+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26850"
+      ],
+      "summary": "Internal promotion competition, excluded.",
+      "coverage": "One advertisement or document only.",
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion-to-second",
+      "sourceReadAt": "2026-12-28T16:05:16+00:00"
+    },
+    {
+      "sourceId": "source-3a195e767849",
+      "checkedAt": "2026-12-28T16:16:22+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://lsu.wd1.myworkdayjobs.com/en-US/LSU/job/Open-Rank--Tenure-track-Assistant-Professor--Tenure-track-Associate-Professor-or-Professor--Theoretical-Gravity-Physics-_R00121003"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:16:22+00:00",
+      "summary": "No readable source content returned. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-3b98e68ca141",
+      "checkedAt": "2026-12-28T16:11:51+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://phys.nycu.edu.tw/faculty-position-iop-nycu/"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:51+00:00",
+      "summary": "Checked the department call. The email alternative and priority review wording are separate from AJO availability.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-429df7371393",
+      "checkedAt": "2026-12-28T16:07:33+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/4b4a6355"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:33+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-20, 2026-12-21). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-485efd8b8f43",
+      "checkedAt": "2026-12-28T16:10:43.634016+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33375"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:43.634016+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-4909419cea97",
+      "checkedAt": "2026-12-28T16:07:32+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33110"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:32+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-30, 2026-12-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-4b3b4bc7495f",
+      "checkedAt": "2026-12-28T16:07:34+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33063"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:34+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-02-15). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-4d60f836977c",
+      "checkedAt": "2026-12-28T16:07:35+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/c5cf967e"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:35+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-02-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-50d7f6e05785",
+      "checkedAt": "2026-12-28T16:07:36+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32269"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:36+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-54d855791242",
+      "checkedAt": "2026-12-28T16:07:36+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/4706b5ad"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:36+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-01-04). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceReadAt": "2026-12-28T16:06:44.786565+00:00",
+      "checkedAt": "2026-12-28T16:06:44.833697+00:00",
+      "timestampBasis": "direct-http-start",
+      "summary": "HTTP Error 403: Forbidden. This attempt alone yielded no usable evidence.",
+      "method": "direct-http",
+      "outcome": "failed",
+      "sourceId": "source-55972746e29f",
+      "evidenceUrls": [
+        "https://mapcarta.com/W89910837"
+      ],
+      "scopeType": "geolocation",
+      "coverage": "No usable evidence from this attempt."
+    },
+    {
+      "sourceId": "source-55cfe726ce70",
+      "checkedAt": "2026-12-28T16:08:40+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/dadb98fa"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:40+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-560f07e8dbca",
+      "checkedAt": "2026-12-28T16:07:38+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/UCPH/NBI/ASTRO27PROF"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:38+00:00",
+      "summary": "The retrieved page includes terms related to the target fields. The bounded screen did not establish a new vacancy.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-5cfd36028bdc",
+      "checkedAt": "2026-12-28T16:07:38+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/2d1b76f2"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:38+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-16). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-5ef88a191519",
+      "checkedAt": "2026-12-28T16:07:38+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://concursosprofesorado.uniovi.es/"
+      ],
+      "summary": "Public university competition list confirms a separate 2026 I3/R3 titular round. Only the relevant titular links were examined.",
+      "coverage": "First recruitment or notice page only. No older pages checked.",
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion-to-second",
+      "sourceReadAt": "2026-12-28T16:07:38+00:00"
+    },
+    {
+      "sourceId": "source-61747b79380e",
+      "checkedAt": "2026-12-28T16:07:40+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33141"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:40+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-01-22). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-6247f6822e3e",
+      "checkedAt": "2026-12-28T16:11:47+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://main.tifr.res.in/maincampus/viewNoticeFile.php?f=T2VJdndNNzVhbGtHUEEzbXVxam9aQT09&s=WFdXaTkwL1ZDTGdxaHp6eHA1bkh1QT09"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:47+00:00",
+      "summary": "No readable source content returned. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-627a39eb7455",
+      "checkedAt": "2026-12-28T16:10:34.731893+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32675"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:34.731893+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-63c1ad45e132",
+      "checkedAt": "2026-12-28T16:07:40+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/99413277"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:40+00:00",
+      "summary": "The AAS notice still gives January 16 for screening. The Oklahoma department lists January 2. Both dates remain documented.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-6459831cd829",
+      "checkedAt": "2026-12-28T16:06:00+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://physics.snu.ac.kr/boards/notice?bbsidx=15538&fileidx=17779&md=down"
+      ],
+      "summary": "English attachment direct request returned HTTP 404. Korean notice remains available.",
+      "coverage": "One advertisement or document only.",
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion-to-second",
+      "sourceReadAt": null
+    },
+    {
+      "sourceId": "source-655be499317c",
+      "checkedAt": "2026-12-28T16:07:42+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32304"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:42+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-20). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-66c65c9ca632",
+      "checkedAt": "2026-12-28T16:07:42+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/e81809cf"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:42+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-01-15). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-6a6ed70bba78",
+      "checkedAt": "2026-12-28T16:11:10.376684+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32796"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:10.376684+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-6e66d942e5df",
+      "checkedAt": "2026-12-28T16:11:50+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.icrea.cat/icrea-call/"
+      ],
+      "scopeType": "board",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:50+00:00",
+      "summary": "The national site lists an approximate January–March 2027 window. This does not change any host deadlines.",
+      "coverage": "Bounded board review. Continue with earlier entries, further result pages and individual notices."
+    },
+    {
+      "sourceId": "source-702548789c63",
+      "checkedAt": "2026-12-28T16:07:44+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/a5ed92fc"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:44+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-08). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-7460f0c0b8fe",
+      "checkedAt": "2026-12-28T16:07:44+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33194"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:44+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-746beb9c0b1b",
+      "checkedAt": "2026-12-28T16:07:46+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32429"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:46+00:00",
+      "summary": "NCKU’s AJO channel is closed. Availability by email after the priority date remains unconfirmed.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-748b937d1a45",
+      "checkedAt": "2026-12-28T16:07:46+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32648"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:46+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-04). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-780cd7eefb80",
+      "checkedAt": "2026-12-28T16:07:49+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32595"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:49+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-10). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-79c7dec84d5c",
+      "checkedAt": "2026-12-28T16:07:55.970238+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33167"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:55.970238+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-7b75e6cb28cb",
+      "checkedAt": "2026-12-28T16:07:51+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/7bae1a14"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:51+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-7b7be7e8adb7",
+      "checkedAt": "2026-12-28T16:08:36+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/a04bc2f9"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:36+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-7fb26d1c42a0",
+      "checkedAt": "2026-12-28T16:08:36+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/a13d3a6d"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:36+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-854ee4afca98",
+      "checkedAt": "2026-12-28T16:11:19.275699+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32850"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:19.275699+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-8f18190062fd",
+      "checkedAt": "2026-12-28T16:08:04.862184+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33162"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:04.862184+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-8fa790b8392b",
+      "checkedAt": "2026-12-28T16:07:54+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/33a81251"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:54+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-90c3bbb6af96",
+      "checkedAt": "2026-12-28T16:10:27+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://euraxess.ec.europa.eu/jobs/search?page=2"
+      ],
+      "scopeType": "board",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:27+00:00",
+      "summary": "No readable source content returned. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceReadAt": "2026-12-28T16:08:21.015827+00:00",
+      "checkedAt": "2026-12-28T16:08:22.261920+00:00",
+      "timestampBasis": "direct-http-start",
+      "summary": "GeoNames cities15000 used for Waterloo, Beijing, Cambridge MA and Garching.",
+      "method": "direct-http",
+      "outcome": "partial",
+      "httpStatus": 200,
+      "sourceId": "source-9192eaa5e750",
+      "evidenceUrls": [
+        "https://download.geonames.org/export/dump/cities15000.zip"
+      ],
+      "scopeType": "geolocation",
+      "coverage": "Individual public record or document. No directory-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-948ae6a989f0",
+      "checkedAt": "2026-12-28T16:07:02+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://physics.snu.ac.kr/boards/notice?bbsidx=15538&md=v"
+      ],
+      "summary": "SNU notice 15538, one full-time experimental nuclear physicist. Applications from September 28, 2026 to February 26, 2027 at 17:00 Korea time. Recommendations accepted through March 4.",
+      "coverage": "One advertisement or document only.",
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion-to-second",
+      "sourceReadAt": "2026-12-28T16:07:02+00:00"
+    },
+    {
+      "sourceId": "source-96474dc3f22f",
+      "checkedAt": "2026-12-28T16:07:53+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/210c5bdf"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:53+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-10). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-9fa09d5669a0",
+      "checkedAt": "2026-12-28T16:11:54.849710+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32893"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:54.849710+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-a3cb874e429b",
+      "checkedAt": "2026-12-28T16:07:55+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/336dd705"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:55+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-01-05). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-a46de1f149ca",
+      "checkedAt": "2026-12-28T16:07:55+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/d5c0665c"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:55+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-a59d4a5d82d2",
+      "checkedAt": "2026-12-28T16:10:52.530542+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32680"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:52.530542+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-a6bddc882acf",
+      "checkedAt": "2026-12-28T16:05:16+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26213"
+      ],
+      "summary": "Annex I, 2026346, one university titular post in atomic, molecular and nuclear physics in the Department of Theoretical Physics. Reserved I3/R3 competition. Section 1.7 gives January 8–27, 2027.",
+      "coverage": "One advertisement or document only.",
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion-to-second",
+      "sourceReadAt": "2026-12-28T16:05:16+00:00"
+    },
+    {
+      "sourceId": "source-a756d912f3f6",
+      "checkedAt": "2026-12-28T16:08:12.351099+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32608"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:12.351099+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-a9a315d1ed79",
+      "checkedAt": "2026-12-28T16:09:30+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25693"
+      ],
+      "summary": "The chair in atomic, molecular and nuclear physics is explicitly an internal promotion competition under Annex I. No open faculty search.",
+      "coverage": "One advertisement or document only.",
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion-to-second",
+      "sourceReadAt": "2026-12-28T16:09:30+00:00"
+    },
+    {
+      "sourceId": "source-aa0037e237d6",
+      "checkedAt": "2026-12-28T16:10:26+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://euraxess.ec.europa.eu/jobs/search?page=1"
+      ],
+      "scopeType": "board",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:26+00:00",
+      "summary": "No readable source content returned. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-ad71bbd7dcee",
+      "checkedAt": "2026-12-28T16:08:33+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33224"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:33+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-aee46d7a713a",
+      "checkedAt": "2026-12-28T16:07:02+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.kek.jp/en/career/category/institute-of-particle-and-nuclear-studies"
+      ],
+      "summary": "Currently listed January 2027 deadlines belong to Researcher 26-6, 26-7 and 26-9. IPNS26-1 and IPNS26-2 already cataloged.",
+      "coverage": "First recruitment or notice page only. No older pages checked.",
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion-to-second",
+      "sourceReadAt": "2026-12-28T16:07:02+00:00"
+    },
+    {
+      "sourceId": "source-b137a9f39f0f",
+      "checkedAt": "2026-12-28T16:07:57+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/5ece8e9b"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:57+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-b2a6125e667e",
+      "checkedAt": "2026-12-28T16:10:33+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33547"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:33+00:00",
+      "summary": "The listed research priorities concentrate on condensed matter and related fields. No specific HEP call established.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-b49e390adb23",
+      "checkedAt": "2026-12-28T16:08:21.247918+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/29809"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:21.247918+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-b6cb1230f9ac",
+      "checkedAt": "2026-12-28T16:16:25+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://durham.taleo.net/careersection/du_ext/jobdetail.ftl?job=26000998&tz=GMT%2B01%3A00&tzname=Europe%2FLondon"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:16:25+00:00",
+      "summary": "No reliable vacancy or directory text in the response. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-b8fde9437aaf",
+      "checkedAt": "2026-12-28T16:07:59+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/0017344c"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:59+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-10-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-bfb03fd3ffd5",
+      "checkedAt": "2026-12-28T16:10:29+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/5e6acde2"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:29+00:00",
+      "summary": "The group-specific ELTE notice names December 31, 2026. Possible overlap with 54161 remains unresolved.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-bfda4ef37627",
+      "checkedAt": "2026-12-28T16:08:01+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/e39262d4"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:01+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-16). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-c344b1bc01f9",
+      "checkedAt": "2026-12-28T16:08:01+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/5b64bbe4"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:01+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-15). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-c50757653b30",
+      "checkedAt": "2026-12-28T16:11:01.430083+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33370"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:01.430083+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-c51e23c76cb0",
+      "checkedAt": "2026-12-28T16:08:30.143783+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33485"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:30.143783+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-c79ef0e4444c",
+      "checkedAt": "2026-12-28T16:08:25+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/50f1f8fa"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:25+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-12-13). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-c98e47e8a2f0",
+      "checkedAt": "2026-12-28T16:08:39.033575+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32898"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:39.033575+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-ca1372f393d9",
+      "checkedAt": "2026-12-28T16:10:35+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://binghamton.interviewexchange.com/jobofferdetails.jsp?JOBID=204910"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:35+00:00",
+      "summary": "No readable source content returned. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-cb80c27bcc17",
+      "checkedAt": "2026-12-28T16:12:03.745162+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo?joblst-0-0-2687-0-g-----"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:12:03.745162+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-cd17862a9593",
+      "checkedAt": "2026-12-28T16:08:47.929155+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33199"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:47.929155+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-ce0fd45b1c42",
+      "checkedAt": "2026-12-28T16:10:31+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32250"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:31+00:00",
+      "summary": "The theoretical physics notice emphasizes quantum information, cold atoms, many-body and statistical physics. HEP tags alone do not establish a suitable search.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-cf0a13e01f21",
+      "checkedAt": "2026-12-28T16:08:56.827389+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32892"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:56.827389+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-d523655dabc8",
+      "checkedAt": "2026-12-28T16:08:38+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/9ba8483a"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:38+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-d9818668a6ec",
+      "checkedAt": "2026-12-28T16:09:05.718616+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32618"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:09:05.718616+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-da1b6e0e084c",
+      "checkedAt": "2026-12-28T16:05:51.521470+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://careers.cern/jobs/th-sp-2026-68-ld/"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:05:51.521470+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-daade525bb22",
+      "checkedAt": "2026-12-28T16:09:14.612926+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32260"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:09:14.612926+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-db6aff234574",
+      "checkedAt": "2026-12-28T16:08:40+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/958b1d05"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:40+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-dbe71983fb4c",
+      "checkedAt": "2026-12-28T16:08:09+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/c8194620"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:09+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-02-01). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-dcd62b1d3882",
+      "checkedAt": "2026-12-28T16:09:23.505332+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32733"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:09:23.505332+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-de00024c8380",
+      "checkedAt": "2026-12-28T16:09:32.409918+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32889"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:09:32.409918+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-de60cbacd041",
+      "checkedAt": "2026-12-28T16:09:39.721955+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32960"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:09:39.721955+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-e204f82ac576",
+      "checkedAt": "2026-12-28T16:09:43.659684+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33132"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:09:43.659684+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-e373999d09de",
+      "checkedAt": "2026-12-28T16:08:13+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/55a13219"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:13+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-01-05). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-e552f23647b6",
+      "checkedAt": "2026-12-28T16:08:16+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/9558fd1c"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:16+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-e62ac87e5143",
+      "checkedAt": "2026-12-28T16:08:14+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/2702ed17"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:14+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-29, 2026-11-30). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-eb6330222098",
+      "checkedAt": "2026-12-28T16:09:50.227493+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33243"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:09:50.227493+00:00",
+      "httpStatus": 200,
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2027-01-04). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-ebf3564cec1e",
+      "checkedAt": "2026-12-28T16:09:59.140698+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33191"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:09:59.140698+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-f16c899bc6e3",
+      "checkedAt": "2026-12-28T16:10:08.035690+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/32629"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:08.035690+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-f194efc76b45",
+      "checkedAt": "2026-12-28T16:08:20+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/31ecfbb2"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:20+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-f27d750a6e88",
+      "checkedAt": "2026-12-28T16:05:17+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26852"
+      ],
+      "summary": "Twenty working days from publication under section 3.2. Employer portal confirms exact deadline.",
+      "coverage": "One advertisement or document only.",
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion-to-second",
+      "sourceReadAt": "2026-12-28T16:05:17+00:00"
+    },
+    {
+      "sourceId": "source-f3f2af2d0966",
+      "checkedAt": "2026-12-28T16:08:21+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/8852332e"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:21+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. Matched a recorded date (2026-11-16). Its existing meaning is retained.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-f48a04c8ec55",
+      "checkedAt": "2026-12-28T16:16:27+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://jobs.apply.vt.edu/jobs/tenure-track-faculty-position-in-theoretical-neutrino-physics-blacksburg-virginia-united-states"
+      ],
+      "scopeType": "vacancy-list",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:16:27+00:00",
+      "summary": "Virginia Tech gives November 9 as its consideration date. No new hard deadline established.",
+      "coverage": "Bounded screen of the returned page. Continue through linked calls, filters and any remaining pages."
+    },
+    {
+      "sourceId": "source-f59221c06ef0",
+      "checkedAt": "2026-12-28T16:11:37.062376+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo?joblst-0-0-2687-0-g-----="
+      ],
+      "scopeType": "vacancy-list",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:11:37.062376+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceId": "source-f6671273628b",
+      "checkedAt": "2026-12-28T16:10:16.932761+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33192"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:16.932761+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    },
+    {
+      "sourceReadAt": "2026-12-28T16:08:07+00:00",
+      "checkedAt": "2026-12-28T16:08:07+00:00",
+      "timestampBasis": "web-read-start",
+      "summary": "Smithsonian permanent-track astronomer search, including cosmology and high-energy astrophysics. December 4, 2026 is full consideration. No hard closure established.",
+      "method": "web",
+      "outcome": "partial",
+      "sourceId": "source-f9cefe30778f",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/23ebbde3"
+      ],
+      "scopeType": "advertisement",
+      "coverage": "Individual public record or document. No directory-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-facbcaed5541",
+      "checkedAt": "2026-12-28T16:08:23+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister/ad/87017bb4"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:08:23+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    },
+    {
+      "sourceId": "source-fdac0eda3958",
+      "checkedAt": "2026-12-28T16:10:25.840983+00:00",
+      "outcome": "failed",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33062"
+      ],
+      "scopeType": "advertisement",
+      "method": "direct-http",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:10:25.840983+00:00",
+      "summary": "Timed out waiting for the page. No change to previous facts.",
+      "coverage": "No usable evidence from this attempt. Retain for follow-up."
+    }
+  ],
+  "summary": "December 28 partial sweep of the 2026–27 faculty cycle. Attempts are grouped by source in chronological order, with further attempts recorded as separate passes. No global completeness claim."
+}

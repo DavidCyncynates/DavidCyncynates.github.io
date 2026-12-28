@@ -1,0 +1,36 @@
+{
+  "runId": "hep-jobs-20261228-pass-4",
+  "startedAt": "2026-12-28T16:07:07+00:00",
+  "finishedAt": "2026-12-28T16:12:49+00:00",
+  "checks": [
+    {
+      "sourceId": "aas-job-register",
+      "checkedAt": "2026-12-28T16:07:07+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://aas.org/jobregister"
+      ],
+      "scopeType": "board",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:07:07+00:00",
+      "summary": "Reviewed the faculty and visiting sections of the AAS Job Register. Follow up the specialist and earlier listings beyond the visible tables.",
+      "coverage": "Bounded board review. Continue with earlier entries, further result pages and individual notices."
+    },
+    {
+      "sourceId": "source-ad71bbd7dcee",
+      "checkedAt": "2026-12-28T16:12:49+00:00",
+      "outcome": "partial",
+      "evidenceUrls": [
+        "https://academicjobsonline.org/ajo/jobs/33224"
+      ],
+      "scopeType": "advertisement",
+      "method": "web-research",
+      "timestampBasis": "source-check-completion",
+      "sourceReadAt": "2026-12-28T16:12:49+00:00",
+      "summary": "Screened the returned posting for role, cycle and deadline changes. No revision established by this check.",
+      "coverage": "One notice or linked document. No institution-wide coverage inferred."
+    }
+  ],
+  "summary": "December 28 partial sweep of the 2026–27 faculty cycle. Attempts are grouped by source in chronological order, with further attempts recorded as separate passes. No global completeness claim."
+}

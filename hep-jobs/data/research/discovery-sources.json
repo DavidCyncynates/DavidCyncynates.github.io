@@ -11507,5 +11507,1179 @@
     "notes": [
       "Recorded during the December 21 source review. Check history and limitations are in the maintenance ledger."
     ]
+  },
+  {
+    "id": "source-07c67b736e87",
+    "url": "https://recursoshumanos.unizar.es/convocatorias/personal-de-cuerpos-docentes-universitarios/1250382",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-zaragoza"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-0b8c3b472106",
+    "url": "https://aas.org/jobregister/ad/c01e588e",
+    "kind": "advertisement",
+    "institutionIds": [
+      "beijing-normal"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-0f4135004277",
+    "url": "https://mapcarta.com/W436516340",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-1030635d6b6a",
+    "url": "https://uwaterloo.ca/applied-mathematics/department/career-opportunities",
+    "kind": "department",
+    "institutionIds": [
+      "waterloo"
+    ],
+    "countryCodes": [
+      "CA"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-19451360391a",
+    "url": "https://physics.nju.edu.cn/",
+    "kind": "department",
+    "institutionIds": [
+      "nanjing-university"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-1a7648c44be9",
+    "url": "https://inspirehep.net/api/jobs/3246590",
+    "kind": "advertisement",
+    "institutionIds": [
+      "northern-illinois"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-1a7f6022bc7b",
+    "url": "https://academicjobsonline.org/ajo/jobs/33497",
+    "kind": "advertisement",
+    "institutionIds": [
+      "waterloo"
+    ],
+    "countryCodes": [
+      "CA"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-1b1212d4823f",
+    "url": "https://careers.cern/jobs/?job_field=theoretical-physics",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-260eddc1b693",
+    "url": "https://www.usacitymap.com/university-of-cincinnati-blue-ash-college-201955-contact-details.html",
+    "kind": "geolocation",
+    "institutionIds": [
+      "uc-blue-ash"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-292ceac7b4c7",
+    "url": "https://physics.uos.ac.kr/faculty-of-particle-physics/",
+    "kind": "department",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-36614bbe6f2a",
+    "url": "https://lsu.wd1.myworkdayjobs.com/LSU/job/0202-JW-Nicholson-Hall/Open-Rank--Tenure-track-Assistant-Professor--Tenure-track-Associate-Professor-or-Professor--Theoretical-Gravity-Physics-_R00121003",
+    "kind": "advertisement",
+    "institutionIds": [
+      "louisiana-state-university"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-3846a27af989",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26850",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-3d44322e0173",
+    "url": "https://recruitment.eso.org/jobs/2026_0077",
+    "kind": "advertisement",
+    "institutionIds": [
+      "eso-garching"
+    ],
+    "countryCodes": [
+      "DE"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-3f94c4949b3a",
+    "url": "https://aas.org/jobregister/ad/dd23221d",
+    "kind": "advertisement",
+    "institutionIds": [
+      "eso-garching"
+    ],
+    "countryCodes": [
+      "DE"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-4c4e683207b6",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111708",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-4c658b6a7ddb",
+    "url": "https://inspirehep.net/jobs/3245576",
+    "kind": "advertisement",
+    "institutionIds": [
+      "nanjing-university"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-54f34cfa8479",
+    "url": "https://carnegieclassifications.acenet.edu/institution/university-of-cincinnati-blue-ash-college/",
+    "kind": "classification",
+    "institutionIds": [
+      "uc-blue-ash"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-55972746e29f",
+    "url": "https://mapcarta.com/W89910837",
+    "kind": "geolocation",
+    "institutionIds": [
+      "nanjing-university"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-585b9a8b83b6",
+    "url": "https://academicjobsonline.org/ajo/jobs/33436",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-58ddc47c7c83",
+    "url": "https://inspirehep.net/api/institutions/3070324",
+    "kind": "geolocation",
+    "institutionIds": [
+      "uc-blue-ash"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-5bad344c81c0",
+    "url": "https://mapcarta.com/W167605495",
+    "kind": "geolocation",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-5ef88a191519",
+    "url": "https://concursosprofesorado.uniovi.es/",
+    "kind": "recruitment",
+    "institutionIds": [
+      "university-oviedo"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-63b64a4d3d15",
+    "url": "https://inspirehep.net/api/jobs/3245576",
+    "kind": "advertisement",
+    "institutionIds": [
+      "nanjing-university"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-63dbb6477536",
+    "url": "https://inspirehep.net/api/jobs?size=100&page=1&sort=mostrecent",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-6459831cd829",
+    "url": "https://physics.snu.ac.kr/boards/notice?bbsidx=15538&fileidx=17779&md=down",
+    "kind": "advertisement",
+    "institutionIds": [
+      "seoul-national-university"
+    ],
+    "countryCodes": [
+      "KR"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-67083d463010",
+    "url": "https://aas.org/jobregister/ad/124749f3",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-693d08bfb28a",
+    "url": "https://academicjobsonline.org/ajo/jobs/33644",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-698435be25f6",
+    "url": "https://hep.cau.ac.kr/content/sub1",
+    "kind": "department",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-6ac5ae19ebc4",
+    "url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126101416",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-6e66d942e5df",
+    "url": "https://www.icrea.cat/icrea-call/",
+    "kind": "national-programme",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-706c01f59e66",
+    "url": "https://physics.snu.ac.kr/about/directions",
+    "kind": "geolocation",
+    "institutionIds": [
+      "seoul-national-university"
+    ],
+    "countryCodes": [
+      "KR"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-7330aef93733",
+    "url": "https://recruitment.eso.org/",
+    "kind": "recruitment",
+    "institutionIds": [
+      "eso-garching"
+    ],
+    "countryCodes": [
+      "DE"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-747b91a3778b",
+    "url": "https://fteorica.unizar.es/fisica-atomica-molecular-y-nuclear/area-nuclear",
+    "kind": "department",
+    "institutionIds": [
+      "university-zaragoza"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-777651c84503",
+    "url": "https://facultyrecruitment.snu.ac.kr/",
+    "kind": "recruitment",
+    "institutionIds": [
+      "seoul-national-university"
+    ],
+    "countryCodes": [
+      "KR"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-8286de8f7da6",
+    "url": "https://employment.niu.edu/postings/99403",
+    "kind": "advertisement",
+    "institutionIds": [
+      "northern-illinois"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-89eea5d050f7",
+    "url": "https://capa.unizar.es/",
+    "kind": "department",
+    "institutionIds": [
+      "university-zaragoza"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-8a76578ce6a4",
+    "url": "https://inspirehep.net/api/jobs/3247463",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uc-blue-ash"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-8be39dd38c44",
+    "url": "https://fisica.uniovi.es/investigacion",
+    "kind": "department",
+    "institutionIds": [
+      "university-oviedo"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-90c3bbb6af96",
+    "url": "https://euraxess.ec.europa.eu/jobs/search?page=2",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-9200ac449cd1",
+    "url": "https://astro.bnu.edu.cn/",
+    "kind": "department",
+    "institutionIds": [
+      "beijing-normal"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-92c781f669c1",
+    "url": "https://concursosprofesorado.uniovi.es/convocatorias-personal/detallesConvocatoria.xhtml?idConvocatoria=268",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-oviedo"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-943d0b1d5b54",
+    "url": "https://www.cfa.harvard.edu/opportunities",
+    "kind": "department",
+    "institutionIds": [
+      "smithsonian-astrophysical-observatory"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-9463a48b99d9",
+    "url": "https://inspirehep.net/api/jobs?size=300&page=1&sort=mostrecent&q=ranks%3AJUNIOR+OR+ranks%3ASENIOR",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-948ae6a989f0",
+    "url": "https://physics.snu.ac.kr/boards/notice?bbsidx=15538&md=v",
+    "kind": "advertisement",
+    "institutionIds": [
+      "seoul-national-university"
+    ],
+    "countryCodes": [
+      "KR"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-96a5a53018c6",
+    "url": "https://physics.snu.ac.kr/boards/notice",
+    "kind": "department",
+    "institutionIds": [
+      "seoul-national-university"
+    ],
+    "countryCodes": [
+      "KR"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-9b0917a7d3c8",
+    "url": "https://www.niu.edu/physics/",
+    "kind": "department",
+    "institutionIds": [
+      "northern-illinois"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-9cde28a4cef8",
+    "url": "https://recursoshumanos.unizar.es/servicio-pdi/oposiciones-concursos/convocatorias-concursos-acceso",
+    "kind": "recruitment",
+    "institutionIds": [
+      "university-zaragoza"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-a19727f794a4",
+    "url": "https://alice-collaboration.web.cern.ch/jobsinfo/?query-1-page=2",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-a6bddc882acf",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26213",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-zaragoza"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-a9a315d1ed79",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25693",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-aa0037e237d6",
+    "url": "https://euraxess.ec.europa.eu/jobs/search?page=1",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-ab88767db579",
+    "url": "https://bit.ly/4DhAwoK",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-adbd374c2e1e",
+    "url": "https://www.nju.edu.cn/info/1056/490441.htm",
+    "kind": "geolocation",
+    "institutionIds": [
+      "nanjing-university"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-aee46d7a713a",
+    "url": "https://www.kek.jp/en/career/category/institute-of-particle-and-nuclear-studies",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-b99729288284",
+    "url": "https://fpauo.grupos.uniovi.es/",
+    "kind": "department",
+    "institutionIds": [
+      "university-oviedo"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-cce856b6303d",
+    "url": "https://inspirehep.net/api/institutions/1620419",
+    "kind": "geolocation",
+    "institutionIds": [
+      "nanjing-university"
+    ],
+    "countryCodes": [
+      "CN"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-cee8f9faf17a",
+    "url": "https://carnegieclassifications.acenet.edu/institution/northern-illinois-university/",
+    "kind": "classification",
+    "institutionIds": [
+      "northern-illinois"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-d1e3ba459f77",
+    "url": "https://jobs.uc.edu/job/Visiting-Assistant-Professor%2C-Physics%2C-UC-Blue-Ash-College/104880-en_US/",
+    "kind": "advertisement",
+    "institutionIds": [
+      "uc-blue-ash"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-d36d70cbeb83",
+    "url": "https://academicjobsonline.org/ajo/jobs/33365",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-d3db1c06cb1b",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27381",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-e13e30c301fa",
+    "url": "https://www.ucblueash.edu/academics/departments/physics.html",
+    "kind": "department",
+    "institutionIds": [
+      "uc-blue-ash"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-e38864b4446d",
+    "url": "https://concursosprofesorado.uniovi.es/convocatorias-personal/detallesConvocatoria.xhtml?idConvocatoria=267",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-oviedo"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-e5c86d99eac7",
+    "url": "https://oldoga.snu.ac.kr/visit-oga",
+    "kind": "geolocation",
+    "institutionIds": [
+      "seoul-national-university"
+    ],
+    "countryCodes": [
+      "KR"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-e6d93b1e196a",
+    "url": "https://ciencias.unizar.es/institucional/localizacion",
+    "kind": "geolocation",
+    "institutionIds": [
+      "university-zaragoza"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-eb0540d2cd95",
+    "url": "https://alice-collaboration.web.cern.ch/jobsinfo?query-1-page=2",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-edd449b494b4",
+    "url": "https://www.gakushuin.ac.jp/univ/sci/phys/opening/gu_phys_koubo2026_1.pdf",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-f27d750a6e88",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26852",
+    "kind": "advertisement",
+    "institutionIds": [
+      "university-oviedo"
+    ],
+    "countryCodes": [
+      "ES"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-f7eae9cc2a35",
+    "url": "https://academicjobsonline.org/ajo/jobs/33043",
+    "kind": "advertisement",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-f9cefe30778f",
+    "url": "https://aas.org/jobregister/ad/23ebbde3",
+    "kind": "advertisement",
+    "institutionIds": [
+      "smithsonian-astrophysical-observatory"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-fd8d76519bcb",
+    "url": "https://inspirehep.net/api/institutions/1273516",
+    "kind": "geolocation",
+    "institutionIds": [
+      "northern-illinois"
+    ],
+    "countryCodes": [
+      "US"
+    ],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
+  },
+  {
+    "id": "source-fe04aeb83d24",
+    "url": "https://academicjobsonline.org/ajo/HEP/Physics",
+    "kind": "recruitment",
+    "institutionIds": [],
+    "countryCodes": [],
+    "discoveredOn": "2026-12-28",
+    "lastFullScan": null,
+    "cadenceDays": 7,
+    "checkState": "source-discovered",
+    "notes": [
+      "December 28 public source review. See the maintenance ledger for the outcome and scope."
+    ]
   }
 ]

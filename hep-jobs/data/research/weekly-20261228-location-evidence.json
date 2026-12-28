@@ -1,0 +1,198 @@
+{
+  "northern-illinois": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 41.933869,
+    "longitude": -88.766428,
+    "precision": "campus",
+    "sourceUrl": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+    "sourceDataset": "NCES IPEDS HD2024 institution directory",
+    "sourceYear": 2024,
+    "unitIds": [
+      147703
+    ],
+    "matchedOfficialNames": [
+      "Northern Illinois University"
+    ],
+    "sourceAttribution": "U.S. Department of Education, National Center for Education Statistics, IPEDS",
+    "notes": [
+      "Campus location from the NCES directory, matched by UNITID."
+    ]
+  },
+  "uc-blue-ash": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 39.234333,
+    "longitude": -84.399956,
+    "precision": "campus",
+    "sourceUrl": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+    "sourceDataset": "NCES IPEDS HD2024 institution directory",
+    "sourceYear": 2024,
+    "unitIds": [
+      201955
+    ],
+    "matchedOfficialNames": [
+      "University of Cincinnati-Blue Ash College"
+    ],
+    "sourceAttribution": "U.S. Department of Education, National Center for Education Statistics, IPEDS",
+    "notes": [
+      "Campus location from the NCES directory, matched by UNITID."
+    ]
+  },
+  "nanjing-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 32.11974,
+    "longitude": 118.95314,
+    "precision": "campus",
+    "sourceUrl": "https://mapcarta.com/W89910837",
+    "sourceDataset": "OpenStreetMap via Mapcarta, way 89910837",
+    "institutionSourceUrl": "https://www.nju.edu.cn/info/1056/490441.htm",
+    "sourceAttribution": "© OpenStreetMap contributors, via Mapcarta",
+    "sourceLicense": "ODbL 1.0",
+    "sourceLicenseUrl": "https://www.openstreetmap.org/copyright",
+    "profile": "university",
+    "profileSourceUrl": "https://www.nju.edu.cn/info/1056/490441.htm",
+    "notes": [
+      "Nanjing University identifies Xianlin Campus as the institute site. The point represents the campus."
+    ]
+  },
+  "waterloo": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 43.4668,
+    "longitude": -80.51639,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 6176823,
+    "matchedLocality": "Waterloo",
+    "institutionSourceUrl": "https://academicjobsonline.org/ajo/jobs/33497",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the locality in the employer advertisement."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://academicjobsonline.org/ajo/jobs/33497"
+  },
+  "beijing-normal": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 39.9075,
+    "longitude": 116.39723,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1816670,
+    "matchedLocality": "Beijing",
+    "institutionSourceUrl": "https://aas.org/jobregister/ad/c01e588e",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the locality in the employer advertisement."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://aas.org/jobregister/ad/c01e588e"
+  },
+  "smithsonian-astrophysical-observatory": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 42.3751,
+    "longitude": -71.10561,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 4931972,
+    "matchedLocality": "Cambridge",
+    "institutionSourceUrl": "https://aas.org/jobregister/ad/23ebbde3",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the locality in the employer advertisement."
+    ]
+  },
+  "eso-garching": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 48.24896,
+    "longitude": 11.65101,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 2922582,
+    "matchedLocality": "Garching",
+    "institutionSourceUrl": "https://recruitment.eso.org/jobs/2026_0077",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the locality in the employer advertisement."
+    ],
+    "profile": "research-institute",
+    "profileSourceUrl": "https://recruitment.eso.org/jobs/2026_0077"
+  },
+  "seoul-national-university": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 37.566,
+    "longitude": 126.9784,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 1835848,
+    "matchedLocality": "Seoul",
+    "institutionSourceUrl": "https://physics.snu.ac.kr/boards/notice?bbsidx=15538&md=v",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised university."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://physics.snu.ac.kr/boards/notice?bbsidx=15538&md=v"
+  },
+  "university-zaragoza": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 41.65606,
+    "longitude": -0.87734,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 3104324,
+    "matchedLocality": "Zaragoza",
+    "institutionSourceUrl": "https://recursoshumanos.unizar.es/convocatorias/personal-de-cuerpos-docentes-universitarios/1250382",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised university."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://recursoshumanos.unizar.es/convocatorias/personal-de-cuerpos-docentes-universitarios/1250382"
+  },
+  "university-oviedo": {
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "latitude": 43.36029,
+    "longitude": -5.84476,
+    "precision": "city",
+    "sourceUrl": "https://download.geonames.org/export/dump/cities15000.zip",
+    "sourceDataset": "GeoNames cities15000",
+    "geonameId": 3114711,
+    "matchedLocality": "Oviedo",
+    "institutionSourceUrl": "https://concursosprofesorado.uniovi.es/convocatorias-personal/detallesConvocatoria.xhtml?idConvocatoria=268",
+    "sourceAttribution": "GeoNames geographical database, https://www.geonames.org/",
+    "sourceLicense": "CC BY 4.0",
+    "sourceLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "notes": [
+      "Approximate city marker for the advertised university."
+    ],
+    "profile": "university",
+    "profileSourceUrl": "https://concursosprofesorado.uniovi.es/convocatorias-personal/detallesConvocatoria.xhtml?idConvocatoria=268"
+  }
+}

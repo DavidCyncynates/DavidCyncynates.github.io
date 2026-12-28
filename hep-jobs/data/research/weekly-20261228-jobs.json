@@ -1,0 +1,543 @@
+[
+  {
+    "id": "nju-sti-particle-faculty-2027",
+    "institutionId": "nanjing-university",
+    "institutionName": "Nanjing University",
+    "countryCode": "CN",
+    "city": "Nanjing",
+    "title": "Faculty Positions in Particle Physics and Technology",
+    "rank": [
+      "Assistant Professor",
+      "Associate Professor",
+      "Professor"
+    ],
+    "fields": [
+      "theoretical particle physics",
+      "experimental particle physics",
+      "particle astrophysics",
+      "detector instrumentation",
+      "accelerator physics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer announcement on INSPIRE dated December 21, 2026 for rolling review from January 15, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-15",
+        "kind": "review-start",
+        "description": "Applications reviewed on a rolling basis from this date until all positions are filled.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://inspirehep.net/api/jobs/3245576"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://inspirehep.net/jobs/3245576",
+      "https://inspirehep.net/api/jobs/3245576"
+    ],
+    "summary": "The Samuel Ting Institute and the School of Physics are recruiting at all ranks. Research includes neutrinos, collider physics, beyond the Standard Model theory, detectors and accelerator technology.",
+    "notes": [
+      "The announcement includes JUNO, BESIII, AMS-02, ATLAS and future collider projects."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://physics.nju.edu.cn/",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "niu-quantum-physics-99403",
+    "institutionId": "northern-illinois",
+    "institutionName": "Northern Illinois University",
+    "countryCode": "US",
+    "city": "DeKalb",
+    "title": "Assistant Professor of Physics in Experimental Quantum Physics",
+    "rank": [
+      "Assistant Professor"
+    ],
+    "fields": [
+      "quantum sensing",
+      "particle detectors",
+      "precision measurement",
+      "experimental quantum physics"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "NIU posted the faculty search on December 18, 2026 with a January 30, 2027 priority review date.",
+    "startDate": "August 16, 2027 (anticipated)",
+    "deadlines": [
+      {
+        "date": "2027-01-30",
+        "kind": "priority",
+        "description": "Full consideration and start of review. Applications accepted until filled.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://employment.niu.edu/postings/99403"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://employment.niu.edu/postings/99403",
+      "https://inspirehep.net/api/jobs/3246590"
+    ],
+    "summary": "Tenure-track experimental physics position covering quantum sensors and detectors for particle physics alongside other quantum technologies.",
+    "notes": [
+      "NIU prefers candidates who can work closely with Fermilab. A joint appointment would be sought separately."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://www.niu.edu/physics/",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "uc-blue-ash-visiting-104880",
+    "institutionId": "uc-blue-ash",
+    "institutionName": "University of Cincinnati-Blue Ash College",
+    "countryCode": "US",
+    "city": "Blue Ash",
+    "title": "Visiting Assistant Professor, Physics",
+    "rank": [
+      "Visiting Assistant Professor"
+    ],
+    "fields": [
+      "physics teaching",
+      "undergraduate physics"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer posting 104880 opened December 21, 2026 for review from January 15, 2027.",
+    "startDate": "August 15, 2027 (intended)",
+    "deadlines": [
+      {
+        "date": "2027-01-15",
+        "kind": "review-start",
+        "description": "Review begins on this date and continues until filled.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://jobs.uc.edu/job/Visiting-Assistant-Professor%2C-Physics%2C-UC-Blue-Ash-College/104880-en_US/"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://jobs.uc.edu/job/Visiting-Assistant-Professor%2C-Physics%2C-UC-Blue-Ash-College/104880-en_US/",
+      "https://inspirehep.net/api/jobs/3247463"
+    ],
+    "summary": "Visiting teaching position in undergraduate physics at the Blue Ash campus. The standard teaching load is 12 credit hours per term.",
+    "notes": [
+      "Broad physics appointment with no specific high-energy research requirement."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "waterloo-applied-mathematics-33497",
+    "institutionId": "waterloo",
+    "institutionName": "University of Waterloo",
+    "countryCode": "CA",
+    "city": "Waterloo",
+    "title": "Tenure-Track Faculty Position in Mathematical and Theoretical Physics",
+    "rank": [
+      "Assistant Professor",
+      "Associate Professor",
+      "Professor"
+    ],
+    "fields": [
+      "general relativity",
+      "quantum field theory",
+      "quantum gravity",
+      "cosmology",
+      "quantum information"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "AJO 33497 was posted November 20, 2026 with review beginning January 31, 2027.",
+    "startDate": "July 1, 2027",
+    "deadlines": [
+      {
+        "date": "2027-01-31",
+        "kind": "review-start",
+        "description": "The employer states that review begins on this date and applications continue until filled.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://academicjobsonline.org/ajo/jobs/33497"
+      }
+    ],
+    "openUntilFilled": true,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://academicjobsonline.org/ajo/jobs/33497"
+    ],
+    "summary": "Applied Mathematics invites applications in theoretical physics, including general relativity, quantum field theory, quantum gravity and cosmology.",
+    "notes": [
+      "The expected rank is Assistant Professor. Higher ranks may be considered in exceptional cases.",
+      "The notice lists a January 31 application date. The department explicitly accepts later applications until the position is filled."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "bnu-capital-astronomy-2027",
+    "institutionId": "beijing-normal",
+    "institutionName": "Beijing Normal University",
+    "countryCode": "CN",
+    "city": "Beijing",
+    "title": "Faculty Positions in Astronomy and Astrophysics",
+    "rank": [
+      "Faculty"
+    ],
+    "fields": [
+      "cosmology",
+      "dark matter",
+      "dark energy",
+      "gravitational waves",
+      "multi-messenger astrophysics"
+    ],
+    "scope": "core",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "Employer-submitted AAS posting dated October 26, 2026 lists a January 31, 2027 application deadline.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-31",
+        "kind": "hard",
+        "description": "Application deadline given in the AAS advertisement. No cutoff time stated.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://aas.org/jobregister/ad/c01e588e"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/c01e588e"
+    ],
+    "summary": "The Capital Institute of Astronomy at Xicheng Campus seeks faculty to lead research teams in areas including cosmology, dark matter, dark energy and gravitational waves.",
+    "notes": [
+      "Only the faculty route is included. The same notice also advertises a young scholars program and postdoctoral roles."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": []
+  },
+  {
+    "id": "smithsonian-permanent-astronomer-2026",
+    "institutionId": "smithsonian-astrophysical-observatory",
+    "institutionName": "Smithsonian Astrophysical Observatory",
+    "countryCode": "US",
+    "city": "Cambridge",
+    "title": "Permanent Track Research Astronomer",
+    "rank": [
+      "Permanent-track Research Astronomer"
+    ],
+    "fields": [
+      "astrophysics",
+      "cosmology",
+      "high-energy astrophysics"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "AAS advertisement published September 22, 2026 with December 4, 2026 full consideration.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2026-12-04",
+        "kind": "priority",
+        "description": "The advertisement body specifies full consideration for applications received by this date. Later availability is uncertain.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://aas.org/jobregister/ad/23ebbde3"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://aas.org/jobregister/ad/23ebbde3"
+    ],
+    "summary": "The Smithsonian Astrophysical Observatory invites research astronomers across astrophysics, including cosmology and high-energy astrophysics, on its permanent track.",
+    "notes": [
+      "Initial four-year appointment followed by consideration for permanent appointment. The employer compares the track to a tenure-track assistant professorship."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://www.cfa.harvard.edu/opportunities",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "eso-elt-deputy-2026-0077",
+    "institutionId": "eso-garching",
+    "institutionName": "European Southern Observatory",
+    "countryCode": "DE",
+    "city": "Garching",
+    "title": "ELT Deputy Programme Scientist",
+    "rank": [
+      "Deputy Programme Scientist"
+    ],
+    "fields": [
+      "astrophysics",
+      "astronomical instrumentation",
+      "optical and infrared astronomy"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The November 25, 2026 AAS advertisement and ESO 2026_0077 specify January 19, 2027 as the deadline.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-19",
+        "kind": "hard",
+        "description": "Application deadline given by ESO. No cutoff time stated.",
+        "time": null,
+        "timezone": null,
+        "sourceUrl": "https://recruitment.eso.org/jobs/2026_0077"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://recruitment.eso.org/jobs/2026_0077",
+      "https://aas.org/jobregister/ad/dd23221d"
+    ],
+    "summary": "The deputy programme scientist joins the ESO Astronomy Faculty, dividing time between ELT programme duties and astronomical research.",
+    "notes": [
+      "Initial three-year appointment with possible extensions. Based in Garching with regular duty travel."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer or employer-submitted call reviewed for role, application cycle and deadline terms.",
+    "institutionSources": [
+      {
+        "url": "https://recruitment.eso.org/",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "snu-nuclear-experiment-15538",
+    "institutionId": "seoul-national-university",
+    "institutionName": "Seoul National University",
+    "countryCode": "KR",
+    "city": "Seoul",
+    "title": "Full-time Faculty in Experimental Nuclear Physics",
+    "rank": [
+      "Full-time faculty"
+    ],
+    "fields": [
+      "experimental nuclear physics"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The September 30, 2026 departmental notice accepts applications from September 28, 2026 through February 26, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-02-26",
+        "kind": "hard",
+        "description": "Online application deadline in Korea time.",
+        "sourceUrl": "https://physics.snu.ac.kr/boards/notice?bbsidx=15538&md=v",
+        "time": "17:00",
+        "timezone": "Asia/Seoul"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://physics.snu.ac.kr/boards/notice?bbsidx=15538&md=v"
+    ],
+    "summary": "One full-time post in experimental nuclear physics in the Department of Physics and Astronomy.",
+    "notes": [
+      "Recommendation letters are accepted through March 4, 2027. The application itself is due February 26."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer advertisement reviewed for the field, application cycle and deadline.",
+    "institutionSources": [
+      {
+        "url": "https://physics.snu.ac.kr/boards/notice",
+        "kind": "department",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "zaragoza-atomic-nuclear-2026346",
+    "institutionId": "university-zaragoza",
+    "institutionName": "University of Zaragoza",
+    "countryCode": "ES",
+    "city": "Zaragoza",
+    "title": "Profesor Titular in Atomic, Molecular and Nuclear Physics (2026346)",
+    "rank": [
+      "Profesor Titular de Universidad"
+    ],
+    "fields": [
+      "atomic, molecular and nuclear physics"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The December 14, 2026 university posting lists an application window of January 8–27, 2027.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-01-27",
+        "kind": "hard",
+        "description": "Final application date. Applications open January 8, 2027.",
+        "sourceUrl": "https://recursoshumanos.unizar.es/convocatorias/personal-de-cuerpos-docentes-universitarios/1250382"
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://recursoshumanos.unizar.es/convocatorias/personal-de-cuerpos-docentes-universitarios/1250382",
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26213"
+    ],
+    "summary": "The Department of Theoretical Physics advertises one position in the Faculty of Sciences under the 15% I3/R3 reserved quota.",
+    "notes": [
+      "Applications open on January 8, 2027. The post is reserved for applicants with I3/R3 certification.",
+      "See Annex I, competition 2026346. The call covers the broader nuclear field without specifying a particle physics project."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer advertisement reviewed for the field, application cycle and deadline.",
+    "institutionSources": [
+      {
+        "url": "https://recursoshumanos.unizar.es/servicio-pdi/oposiciones-concursos/convocatorias-concursos-acceso",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "oviedo-atomic-nuclear-dfa0790",
+    "institutionId": "university-oviedo",
+    "institutionName": "University of Oviedo",
+    "countryCode": "ES",
+    "city": "Oviedo",
+    "title": "Profesor Titular in Atomic, Molecular and Nuclear Physics (F018-390-DFA0790)",
+    "rank": [
+      "Profesor Titular de Universidad"
+    ],
+    "fields": [
+      "atomic, molecular and nuclear physics"
+    ],
+    "scope": "adjacent",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The employer portal lists applications from December 23, 2026 through February 3, 2027 for the December 22 BOE notice.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-02-03",
+        "kind": "hard",
+        "description": "The university gives 23:59 as the closing time without specifying a time zone.",
+        "sourceUrl": "https://concursosprofesorado.uniovi.es/convocatorias-personal/detallesConvocatoria.xhtml?idConvocatoria=268",
+        "time": "23:59",
+        "timezone": null
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://concursosprofesorado.uniovi.es/convocatorias-personal/detallesConvocatoria.xhtml?idConvocatoria=268",
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26852"
+    ],
+    "summary": "Competition 6 in the Department of Physics offers one post in atomic, molecular and nuclear physics for applicants holding I3/R3 certification.",
+    "notes": [
+      "This broader call does not specify a high-energy project. The competition is conducted in Spanish."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer advertisement reviewed for the field, application cycle and deadline.",
+    "institutionSources": [
+      {
+        "url": "https://concursosprofesorado.uniovi.es/",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  },
+  {
+    "id": "oviedo-theoretical-dfa0792",
+    "institutionId": "university-oviedo",
+    "institutionName": "University of Oviedo",
+    "countryCode": "ES",
+    "city": "Oviedo",
+    "title": "Profesor Titular in Theoretical Physics (F018-405-DFA0792)",
+    "rank": [
+      "Profesor Titular de Universidad"
+    ],
+    "fields": [
+      "theoretical physics"
+    ],
+    "scope": "broad-physics",
+    "kind": "formal-vacancy",
+    "cycle": "2026-2027",
+    "cycleEvidence": "The employer portal lists applications from December 23, 2026 through February 3, 2027 for the December 22 BOE notice.",
+    "startDate": null,
+    "deadlines": [
+      {
+        "date": "2027-02-03",
+        "kind": "hard",
+        "description": "The university gives 23:59 as the closing time without specifying a time zone.",
+        "sourceUrl": "https://concursosprofesorado.uniovi.es/convocatorias-personal/detallesConvocatoria.xhtml?idConvocatoria=268",
+        "time": "23:59",
+        "timezone": null
+      }
+    ],
+    "openUntilFilled": null,
+    "verification": "verified",
+    "checkedOn": "2026-12-28",
+    "sourceUrls": [
+      "https://concursosprofesorado.uniovi.es/convocatorias-personal/detallesConvocatoria.xhtml?idConvocatoria=268",
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26852"
+    ],
+    "summary": "Competition 8 in the Department of Physics offers one post in theoretical physics for applicants holding I3/R3 certification.",
+    "notes": [
+      "This broader call does not specify a high-energy project. The competition is conducted in Spanish."
+    ],
+    "discovery": "weekly-public-source-sweep",
+    "verificationBasis": "Employer advertisement reviewed for the field, application cycle and deadline.",
+    "institutionSources": [
+      {
+        "url": "https://concursosprofesorado.uniovi.es/",
+        "kind": "recruitment",
+        "verified": true
+      }
+    ]
+  }
+]

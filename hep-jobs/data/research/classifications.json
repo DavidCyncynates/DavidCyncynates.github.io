@@ -683,5 +683,33 @@
     "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications Public Data File; research2025 field.",
     "sourceLicense": "CC BY-NC-SA 4.0",
     "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
+  },
+  {
+    "institutionName": "Northern Illinois University",
+    "matchedOfficialName": "Northern Illinois University",
+    "unitId": 147703,
+    "designation": "R2",
+    "year": 2025,
+    "sourceUrl": "https://carnegieclassifications.acenet.edu/institution/northern-illinois-university/",
+    "checkedOn": "2026-12-28",
+    "notes": [],
+    "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications, campus profile research2025 field.",
+    "sourceLicense": "CC BY-NC-SA 4.0",
+    "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
+  },
+  {
+    "institutionName": "University of Cincinnati-Blue Ash College",
+    "matchedOfficialName": "University of Cincinnati-Blue Ash College",
+    "unitId": 201955,
+    "designation": "none",
+    "year": 2025,
+    "sourceUrl": "https://carnegieclassifications.acenet.edu/institution/university-of-cincinnati-blue-ash-college/",
+    "checkedOn": "2026-12-28",
+    "notes": [
+      "Campus-specific research designation field is unclassified."
+    ],
+    "sourceAttribution": "American Council on Education and Carnegie Foundation, 2025 Carnegie Classifications, campus profile research2025 field.",
+    "sourceLicense": "CC BY-NC-SA 4.0",
+    "sourceLicenseUrl": "https://carnegieclassifications.acenet.edu/data-center/"
   }
 ]
